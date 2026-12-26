@@ -5,7 +5,7 @@
     {
       "id": "lore_0001",
       "ts": "2026-12-26T10:17:50Z",
-      "status": "pending",
+      "status": "applied",
       "submitted_by": "lore-chat",
       "type": "world_law",
       "title": "Buzul Ötesi Varoluş Yasası ve World Terror (Halkaların Kökeni)",
@@ -30,7 +30,9 @@
             "summary": "İlk adı bilinmeyen kadim bir mucidin her şeye kadir cihazı yok edilmeye çalışılırken hasar görüp yıkıcı World Terror'a dönüşmüştür. Ateşlendiğinde Buzul Ötesi dünya saniyenin onda biri hızında dışarı itilir; evren boşluğu anında yeni ve farklı yeryüzüyle doldurur, dışa savrulan eski çağ dünyası parçalanıp dış halka olarak sabitlenir. Her halka bir önceki çağın enkazıdır; dış halkalarda kimsenin sağ kalmadığı düşünülür (en azından öyle bilinir). Bu sırrı evrende bilenlerin sayısı beşi geçmez."
           }
         ]
-      }
+      },
+      "applied_at": "2026-12-26T10:34:41Z",
+      "map_note": "Bölüm 1.6 (Buzul Ötesi Varoluş) ve 1.7 (World Terror) harita karolarına dokunulmadan canlı kulliyat.html ve index.html Kozmoloji penceresine yüklendi (FTPS bayt eşleşmesi doğrulandı)."
     }
   ]
 }

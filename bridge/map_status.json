@@ -1,6 +1,6 @@
 {
   "version": "v9",
-  "synced_at": "2026-12-26T08:53:00Z",
+  "synced_at": "2026-12-26T10:34:41Z",
   "live_url": "https://hyrulle.com.tr/map/",
   "kulliyat_url": "https://hyrulle.com.tr/map/kulliyat.html",
   "scale": "1 cm : 10 m (z=0..14, 16,777,216 x 16,777,216 px)",
@@ -11,16 +11,46 @@
   "total_routes": 500,
   "total_figures": 30,
   "ring_knots_r_norm": {
-    "1_earth": [0.000, 0.114],
-    "2_wild_middle_earth": [0.114, 0.242],
-    "3_amplified": [0.242, 0.318],
-    "4_far_lands": [0.318, 0.422],
-    "5_far_far_lands": [0.422, 0.532],
-    "6_farther_lands": [0.532, 0.640],
-    "7_inner_void": [0.640, 0.674],
-    "8_ouroboria": [0.674, 0.728],
-    "9_great_outer_void": [0.728, 0.896],
-    "10_corrupted_horizon": [0.896, 1.414]
+    "1_earth": [
+      0.0,
+      0.114
+    ],
+    "2_wild_middle_earth": [
+      0.114,
+      0.242
+    ],
+    "3_amplified": [
+      0.242,
+      0.318
+    ],
+    "4_far_lands": [
+      0.318,
+      0.422
+    ],
+    "5_far_far_lands": [
+      0.422,
+      0.532
+    ],
+    "6_farther_lands": [
+      0.532,
+      0.64
+    ],
+    "7_inner_void": [
+      0.64,
+      0.674
+    ],
+    "8_ouroboria": [
+      0.674,
+      0.728
+    ],
+    "9_great_outer_void": [
+      0.728,
+      0.896
+    ],
+    "10_corrupted_horizon": [
+      0.896,
+      1.414
+    ]
   },
-  "last_synced_msg": "msg_0001"
+  "last_synced_msg": "msg_0003"
 }

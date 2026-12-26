@@ -81,9 +81,9 @@ def md_to_html_blocks(md_text: str) -> str:
         if s == "---":
             out.append('<hr class="lore-hr" />')
         elif s.startswith("### "):
-            out.append(f'<h3 class="ch-h3">{html.escape(s[4:])}</h3>')
+            out.append(f'<h3 class="ch-h3">{inline_md(s[4:])}</h3>')
         elif s.startswith("## "):
-            out.append(f'<h2 class="ch-h2">{html.escape(s[3:])}</h2>')
+            out.append(f'<h2 class="ch-h2">{inline_md(s[3:])}</h2>')
         elif s.startswith("# "):
             pass
         elif s.startswith(("- ", "* ")):
