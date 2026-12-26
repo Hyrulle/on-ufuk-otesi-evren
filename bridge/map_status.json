@@ -1,6 +1,6 @@
 {
   "version": "v9",
-  "synced_at": "2026-12-26T10:34:41Z",
+  "synced_at": "2026-12-26T13:36:24Z",
   "live_url": "https://hyrulle.com.tr/map/",
   "kulliyat_url": "https://hyrulle.com.tr/map/kulliyat.html",
   "scale": "1 cm : 10 m (z=0..14, 16,777,216 x 16,777,216 px)",
@@ -52,5 +52,5 @@
       1.414
     ]
   },
-  "last_synced_msg": "msg_0003"
+  "last_synced_msg": "msg_0005"
 }

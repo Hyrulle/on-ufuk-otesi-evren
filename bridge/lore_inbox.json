@@ -37,7 +37,7 @@
     {
       "id": "lore_0002",
       "ts": "2026-12-26T13:25:24Z",
-      "status": "pending",
+      "status": "applied",
       "submitted_by": "lore-chat",
       "type": "world_law",
       "title": "Derin Kozmoloji: 3-Kademeli Çürüme, Gizli 1. Halka, World Terror Makro-Kronolojisi, 5 Sır Taşıyıcısı & Alt-Tabaka",
@@ -59,7 +59,9 @@
           "UNIVERSE_RULES.md — Bölüm 1 tablosu (1. ve 2. Halka) ve Bölüm 4 genişletildi",
           "08_yan_evren_kronikleri_ve_mikro_hikayeler.md — Bölüm 1.1, 1.2, 1.5, 2.6 uyumlaştırıldı; 1.6 ve 1.7 genişletildi; 1.8 (Altı Ebedî Zindan & Şenlik Laneti), 1.9 (Beş Sır Taşıyıcısı & Boş Kitap), 1.10 (Gizli Sağ Kalanlar & Alt-Tabaka) ve 2.8 (Kayıp-Nefes Mührü, Kül-Çukuru & Dört-Uygarlık Savaşı) eklendi."
         ]
-      }
+      },
+      "applied_at": "2026-12-26T13:36:24Z",
+      "map_note": "Derin Kozmoloji (Gizli 1. Halka, 3-Kademeli Çürüme, Bölüm 1.6-1.10 & 2.8) harita karolarına dokunulmadan canlı kulliyat.html ve index.html Kozmoloji penceresine FTPS ile yüklendi ve bayt-bayt doğrulandı."
     }
   ]
 }
