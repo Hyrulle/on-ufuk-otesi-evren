@@ -53,6 +53,22 @@ Dış halkalardaki coğrafi anomaliler rastgele büyüler değil, evrenin geomet
 4. **Tek-Eksen Düzleşmesi ve Kuantum Uzay-Adımı Ayrışması (6. Halka — `R = 0.478 → 0.536`, Farther Lands):** Tek eksende kilitlenen yeryüzü, cetvelle çizilmiş dümdüz taş-kum geçitlerine dönüşür; bu geçitlere kurulan mekanizmalar uzay tekrarıyla yan yana yüze kadar kopyalanır. Bir adım ötede uzay dokusunun kendisi çizgiler halinde kopar: önce paralel **Barkod Şeritleri**, ardından enine yarılmış **Tarak Yarımadaları** ve boşlukta asılı siyah **Taban-Kayası Dişleri** oluşur. Kuşağın sonunda bütün okyanus 360 derecelik görkemli bir çağlayan halinde İç Hiçlik'e dökülür.
 5. **Büyük Dış Hiçlik ve Öklid-Dışı Bozuk Yaratılış (7.–10. Halkalar — `R = 0.536 → 1.414`):** Yedinci Halka'nın **İç Hiçlik** uçurumu ile Sekizinci Halka'daki yüzen beyaz kuvars ve altın metropol **Ouroboria** geride bırakıldığında, harita yarıçapının tam dörtte birini yutan **Büyük Dış Hiçlik** (`R = 0.636 → 0.886`) başlar. Burada yön çizgileri kopuk yaylara ve **Tanımsız Boşluk Tekilliklerine** ayrışır. Onuncu Halka'nın dokuz dev ufuk diyarında ise Öklid geometrisi çöker: logaritmik sarmal kıtalar, kızıl-damar alt-boyut kemerleri, ışığı yutan rün-damarlı kumaş çölleri, ters şelaleli asılı anti-okyanuslar, taşlaşmış dev ellerle dolu derin yarıklar ve tüm halkaların altındaki **Derin Ocak**'a inen sarmal merdivenler evrenin son sınırını mühürler.
 
+### 1.6. Buzul Ötesi Varoluş, Yaşlanmazlık ve Bozulmayan Bedenler Yasası
+Büyük Buzul Duvarı’nın ötesine geçildiğinde, 1. Halka’nın (Ana Dünya) alışıldık yaşam ve ölüm yasaları hükmünü yitirir. Buzul Ötesi’nde zaman insan bedenini çökertmez; bu topraklarda **kimse yaşlanarak ölmez.** Ancak ölümsüzlük, ölümden muafiyet değildir — savaş, felaket veya şiddetle son bulan bir can söndüğünde dahi beden, Ana Dünya’daki gibi toprağa karışıp dağılmaz; ölülerin naaşları **uzun yıllar, hatta çağlar boyunca çürümeden** kalır.
+
+Buzul Ötesi’nin nüfusu, sıradan bir soy yürüyüşüyle çoğalmaz. Bu diyarlarda insanlar normal dünyadaki gibi üremez; **doğum oranları akıl almaz derecede, yok denecek kadar düşüktür.** Bunun yerine Buzul Ötesi’ndeki insanlar iki gizemli yoldan biriyle dünyaya gelir: Ya Ana Dünya’da ömrünü tamamlayan ruhlar Buzul Ötesi’nde yeniden bedenlenerek (**reenkarne olarak**) uyanır, ya da evren, kendi dengesindeki eksikleri kapatmak için yeni varlıkları doğrudan var eder. Ne var ki bu kozmik akışın **%97’si yine 1. Halka’da** gerçekleşir; Buzul Ötesi’nde var edilmek ya da orada yeniden uyanmak, evrenin en nadir kaderlerinden biridir.
+
+### 1.7. *World Terror* ve Eşmerkezli Halkaların Doğuşu (Beş Kişilik Yasaklı Hakikat)
+On eşmerkezli halkanın ardındaki asıl hakikat, tarihin en karanlık sırrıdır — **bütün evrende bu gerçeği bilenlerin sayısı beşi geçmez.**
+
+Halkaların doğuşuna yol açan şey, adı bilinmeyen kadim bir mucidin ellerinden çıkmış devasa bir mekanizmadır. Başlangıçta her şeye kadir bir kudrete sahip olan bu cihazın ilk ve gerçek adı çağların külü içinde tamamen silinmiştir. Kötü niyetli ellerin eline geçmemesi için onu yok etmeye çalışanlar, cihazı parçalayamadılar; ancak verdikleri onarılamaz hasar, onun yaratıcı ve mutlak gücünü saf, dizginlenemez bir yıkıma dönüştürdü. O günden sonra bu ucube, tarihin en korkunç adıyla anıldı: **World Terror.**
+
+*World Terror* her ateşlendiğinde, Büyük Buzul Duvarı’nın ötesindeki tüm dünya **saniyenin onda biri kadar kısa bir anda** korkunç bir itme kuvvetiyle dışarıya doğru savrulur. Merkezde açılan devasa hiçlik boşluğunu gören evren, kendi bütünlüğünü yitirmemek için anında yeni bir yeryüzü yaratarak o boşluğu doldurur — ve her yeni yaratımda kıtalar, dağlar ve denizler bambaşka biçimlerde doğar.
+
+Dışarıya fırlatılan eski dünya ise o akıl almaz kuvvetin altında paramparça olur; yeryüzü yarılır, bükülür ve evrenin dengesi sarsılır. Evren, tamamen yok olmamak için kendini yeniden düzenleyip bu parçalanmış enkazı dışa doğru katmanlar hâlinde sabitler. İşte bugünkü eşmerkezli halkalar bu felaketlerin izleridir: **Her halka, bir önceki çağdan geriye kalan enkazdır.** Hemen her çağ büyük bir savaş ve yıkımla son bulmuş, her seferinde yeni bir dünya doğarken eskisi dışarıya itilmiştir.
+
+*World Terror* çalıştırıldığında, dış halkalara savrulan topraklarda tek bir canlının bile sağ kalamayacağı kabul edilir — *en azından bilinen hikâye böyledir...*
+
 ---
 
 ## Bölüm II — Yedi Büyük Tarih Çağı: Orta Dünya'dan Derin Ocak'a Yan Evren Kronikleri

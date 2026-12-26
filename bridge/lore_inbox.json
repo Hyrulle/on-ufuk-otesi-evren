@@ -1,5 +1,36 @@
 {
   "schema_version": 1,
   "description": "Structured pending lore additions/edits submitted by lore-chat for map-chat to integrate into gazetteer, map tiles, and kulliyat.html.",
-  "items": []
+  "items": [
+    {
+      "id": "lore_0001",
+      "ts": "2026-12-26T10:17:50Z",
+      "status": "pending",
+      "submitted_by": "lore-chat",
+      "type": "world_law",
+      "title": "Buzul Ötesi Varoluş Yasası ve World Terror (Halkaların Kökeni)",
+      "payload": {
+        "modify_map": false,
+        "modify_tiles": false,
+        "modify_gazetteer_coords": false,
+        "kulliyat_only": true,
+        "files_modified": [
+          "lore/UNIVERSE_RULES.md",
+          "lore/08_yan_evren_kronikleri_ve_mikro_hikayeler.md"
+        ],
+        "sections_added": [
+          {
+            "section_id": "1.6",
+            "title": "Buzul Ötesi Varoluş, Yaşlanmazlık ve Bozulmayan Bedenler Yasası",
+            "summary": "1. Halka dışında insanlar yaşlanarak ölmez; ölen bedenler uzun yıllar/çağlar boyunca çürümez. Doğum oranları yok denecek kadar düşüktür; nüfus Ana Dünya'dan reenkarnasyon veya evrenin eksikleri tamamlamak için doğrudan var etmesiyle oluşur (%97 ihtimalle 1. Halkada gerçekleşir)."
+          },
+          {
+            "section_id": "1.7",
+            "title": "World Terror ve Eşmerkezli Halkaların Doğuşu (Beş Kişilik Yasaklı Hakikat)",
+            "summary": "İlk adı bilinmeyen kadim bir mucidin her şeye kadir cihazı yok edilmeye çalışılırken hasar görüp yıkıcı World Terror'a dönüşmüştür. Ateşlendiğinde Buzul Ötesi dünya saniyenin onda biri hızında dışarı itilir; evren boşluğu anında yeni ve farklı yeryüzüyle doldurur, dışa savrulan eski çağ dünyası parçalanıp dış halka olarak sabitlenir. Her halka bir önceki çağın enkazıdır; dış halkalarda kimsenin sağ kalmadığı düşünülür (en azından öyle bilinir). Bu sırrı evrende bilenlerin sayısı beşi geçmez."
+          }
+        ]
+      }
+    }
+  ]
 }
