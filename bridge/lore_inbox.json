@@ -33,6 +33,33 @@
       },
       "applied_at": "2026-12-26T10:34:41Z",
       "map_note": "Bölüm 1.6 (Buzul Ötesi Varoluş) ve 1.7 (World Terror) harita karolarına dokunulmadan canlı kulliyat.html ve index.html Kozmoloji penceresine yüklendi (FTPS bayt eşleşmesi doğrulandı)."
+    },
+    {
+      "id": "lore_0002",
+      "ts": "2026-12-26T13:25:24Z",
+      "status": "pending",
+      "submitted_by": "lore-chat",
+      "type": "world_law",
+      "title": "Derin Kozmoloji: 3-Kademeli Çürüme, Gizli 1. Halka, World Terror Makro-Kronolojisi, 5 Sır Taşıyıcısı & Alt-Tabaka",
+      "payload": {
+        "modify_map": false,
+        "modify_tiles": false,
+        "modify_gazetteer_coords": false,
+        "kulliyat_only": true,
+        "files_modified": [
+          "lore/UNIVERSE_RULES.md",
+          "lore/08_yan_evren_kronikleri_ve_mikro_hikayeler.md"
+        ],
+        "canon_revisions": [
+          "1. Halka özel ve gizli merkezdir; Buzul Ötesi halkları orayı bilmez ve Kuzey Kutbu gibi donmuş buzullar sanır, bu yüzden 2. Halka'ya Ana Dünya / Ana Kıta derler.",
+          "Üç-Kademeli Beden Çürüme Yasası: Tek parça ve açıkta/taş-buz-mahzen üzerindeyse hiç çürümez; parçalandıysa 80-90 yılda çürür; parçalanmamış hâlde topraktaysa 120-200 yıl sonra toprağa karışır.",
+          "Bölüm 1.1 ve 2.6 yolculuk ifadeleri yaşlanmazlıkla uyumlu hâle getirildi; Bölüm 1.2 ve 1.6 Tek Yönlü Kozmik Vana ile, Bölüm 1.5 ve 1.7 Scholia kuramı vs. World Terror hakikati olarak bağlandı."
+        ],
+        "sections_added_or_expanded": [
+          "UNIVERSE_RULES.md — Bölüm 1 tablosu (1. ve 2. Halka) ve Bölüm 4 genişletildi",
+          "08_yan_evren_kronikleri_ve_mikro_hikayeler.md — Bölüm 1.1, 1.2, 1.5, 2.6 uyumlaştırıldı; 1.6 ve 1.7 genişletildi; 1.8 (Altı Ebedî Zindan & Şenlik Laneti), 1.9 (Beş Sır Taşıyıcısı & Boş Kitap), 1.10 (Gizli Sağ Kalanlar & Alt-Tabaka) ve 2.8 (Kayıp-Nefes Mührü, Kül-Çukuru & Dört-Uygarlık Savaşı) eklendi."
+        ]
+      }
     }
   ]
 }
