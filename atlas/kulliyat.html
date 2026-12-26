@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#07111f" />
+  <title>On Ufuk Ötesi — Külliyat, Harita Paftaları, Vahşi Orta Dünya Harabeleri ve 635 Yerleşim</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2307152b' stroke='%23e8d97c' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%231b5e9e' stroke='%23e8d97c' stroke-width='1.6'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #060e1a;
+      --card: rgba(14, 27, 46, 0.88);
+      --card-hi: rgba(22, 41, 68, 0.96);
+      --brass: #e8d482;
+      --amber: #e2a45c;
+      --border: rgba(232, 212, 130, 0.24);
+      --text: #eef3f8;
+      --muted: #9ab0c8;
+      --cyan: #67d4ea;
+      --target: 36px;
+    }
+    @media (pointer: coarse) { :root { --target: 44px; } }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { container-type: scroll-state; scroll-padding-top: 72px; }
+    .thin-scroll { scrollbar-width: thin; scrollbar-color: rgba(200, 174, 72, 0.38) transparent; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.72; font-size: clamp(14.5px, 14px + 0.2vw, 16px);
+      overflow-wrap: break-word;
+      -webkit-font-smoothing: antialiased;
+    }
+    :focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      display: flex; align-items: center; gap: 10px;
+      padding: max(8px, env(safe-area-inset-top, 0px)) max(14px, env(safe-area-inset-right, 0px)) 8px max(14px, env(safe-area-inset-left, 0px));
+      background: rgba(8, 17, 30, 0.90); border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      transition: transform 200ms ease;
+    }
+    @container scroll-state((scrolled: bottom) and (scrollable: top)) {
+      .topbar { transform: translateY(-100%); }
+    }
+    .topbar.is-hidden:not(:focus-within) { transform: translateY(-100%); }
+    .topbar:focus-within { transform: none; }
+    .topbar-crest {
+      display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0;
+    }
+    .topbar h1 {
+      margin: 0; font-size: 13.5px; color: var(--brass); font-family: Georgia, serif;
+      letter-spacing: 0.07em; white-space: nowrap;
+    }
+    .nav-btns {
+      display: flex; flex-wrap: nowrap; align-items: center; gap: 6px;
+      overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+      min-width: 0; flex: 1; justify-content: flex-end;
+    }
+    .nav-btns::-webkit-scrollbar { display: none; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      min-height: var(--target); padding: 6px 12px; flex-shrink: 0; white-space: nowrap;
+      border-radius: 999px; border: 1px solid var(--border); background: var(--card);
+      color: var(--text); text-decoration: none; font-size: 12.5px; font-weight: 600; cursor: pointer;
+      transition: background 140ms ease, border-color 140ms ease, color 140ms ease;
+    }
+    .btn:hover { background: var(--card-hi); border-color: var(--brass); color: var(--brass); }
+    .btn-gold { background: rgba(200, 174, 72, 0.22); border-color: var(--brass); color: var(--brass); }
+    .wrap {
+      max-width: 1240px; margin: 0 auto;
+      padding: 20px max(14px, env(safe-area-inset-right, 0px)) calc(56px + env(safe-area-inset-bottom, 0px)) max(14px, env(safe-area-inset-left, 0px));
+    }
+    .hero-card {
+      background: linear-gradient(160deg, rgba(16, 33, 58, 0.94), rgba(9, 20, 37, 0.94));
+      border: 1px solid var(--border); border-radius: 16px;
+      padding: clamp(16px, 3vw, 26px); margin-bottom: 24px;
+    }
+    .hero-card h2 {
+      margin: 0 0 8px; color: var(--brass); font-family: Georgia, serif;
+      font-size: clamp(1.25rem, 1.05rem + 1vw, 1.75rem); text-wrap: balance;
+    }
+    .hero-card p { text-wrap: pretty; }
+    .metrics-strip { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .metric-pill {
+      padding: 6px 12px; border-radius: 999px; background: rgba(6, 14, 26, 0.78);
+      border: 1px solid rgba(103, 212, 234, 0.28); font-size: 12px; color: var(--cyan);
+    }
+    .plates-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 275px), 1fr));
+      gap: 14px; margin: 16px 0 30px;
+    }
+    .plate-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px; overflow: hidden;
+      display: flex; flex-direction: column;
+    }
+    .plate-card img { width: 100%; aspect-ratio: 16/10; object-fit: cover; display: block; }
+    .plate-meta { padding: 13px 14px; font-size: 13px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
+    .plate-meta strong { display: block; color: var(--brass); margin-bottom: 3px; text-wrap: balance; }
+    .chapter-box {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+      padding: clamp(16px, 3vw, 28px); margin-bottom: 28px;
+    }
+    .ch-h2 {
+      color: var(--brass); font-family: Georgia, serif;
+      font-size: clamp(1.15rem, 1rem + 0.75vw, 1.45rem);
+      margin: 26px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px;
+      text-wrap: balance; scroll-margin-top: 72px;
+    }
+    .ch-h2:first-child { margin-top: 0; }
+    .ch-h3 { color: var(--cyan); font-size: 16px; margin: 20px 0 8px; text-wrap: balance; }
+    .ch-p, .ch-bullet { margin: 0 0 13px; color: #e3ecf6; text-wrap: pretty; }
+    .lore-hr { border: 0; border-top: 1px solid var(--border); margin: 26px 0; }
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0 18px; border-radius: 10px; }
+    .lore-table { width: 100%; min-width: 540px; border-collapse: collapse; font-size: 13.5px; }
+    .lore-table th { text-align: left; padding: 9px 11px; background: rgba(200,174,72,0.16); color: var(--brass); border: 1px solid var(--border); }
+    .lore-table td { padding: 8px 11px; border: 1px solid rgba(154,176,200,0.18); color: #e3ecf6; vertical-align: top; }
+    .lore-table tbody tr:nth-child(even) { background: rgba(6,14,26,0.45); }
+    code { background: rgba(6, 13, 24, 0.8); padding: 2px 6px; border-radius: 5px; color: var(--cyan); font-size: 0.92em; overflow-wrap: anywhere; }
+    .ring-section { margin-top: 30px; }
+    .ring-ribbon {
+      background: linear-gradient(90deg, rgba(200,174,72,0.16), rgba(14,27,46,0.92));
+      border: 1px solid var(--border); border-radius: 14px; padding: clamp(14px, 2.5vw, 20px); margin-bottom: 14px;
+    }
+    .ring-ribbon h3 { margin: 0 0 6px; color: var(--brass); font-size: clamp(1rem, 0.95rem + 0.4vw, 1.2rem); }
+    .poi-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 12px; }
+    .poi-card {
+      background: var(--card); border: 1px solid rgba(154,176,200,0.18); border-radius: 13px;
+      padding: 14px 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+    }
+    .poi-card.famous-card { border-color: rgba(232, 212, 130, 0.44); }
+    .poi-card.enigma-card { border-color: rgba(103, 212, 234, 0.36); }
+    .poi-card h4 { margin: 4px 0 2px; font-size: 15px; color: var(--brass); text-wrap: balance; }
+    .poi-sub { font-size: 11.5px; color: var(--muted); font-family: ui-monospace, monospace; }
+    .poi-story { font-size: 13.5px; color: #e5eef8; margin: 6px 0 0; text-wrap: pretty; }
+    .clue-row { margin-top: 7px; display: flex; flex-direction: column; gap: 6px; }
+    section[id] { scroll-margin-top: 68px; }
+    @media (max-width: 720px) {
+      .topbar h1 { display: none; }
+      .nav-btns { justify-content: flex-start; }
+    }
+  </style>
+</head>
+<body class="thin-scroll">
+  <header class="topbar">
+    <div class="topbar-crest">
+      <a class="btn btn-gold" href="./">← Harita</a>
+      <h1>ON UFUK ÖTESİ · KÜLLİYAT</h1>
+    </div>
+    <nav class="nav-btns" aria-label="Külliyat bölümleri">
+      <a class="btn" href="#yakin-paftalar">Paftalar</a>
+      <a class="btn" href="#vahsi-harabeler">48 Harabe</a>
+      <a class="btn" href="#farlands-lor">Far Lands</a>
+      <a class="btn" href="#sahsiyetler">30 Gizem</a>
+      <a class="btn" href="#paftalar">Bölgeler</a>
+      <a class="btn" href="#tarih">Kozmoloji</a>
+      <a class="btn" href="#fihrist">635 Yerleşim</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero-card">
+      <h2>On Eşmerkezli Halka — Kadim Dünya Atlası ve Külliyat</h2>
+      <p style="margin:0;color:var(--muted);">Merkezdeki Günümüz Dünyası'ndan Buzul Duvarı'na; tektonik sıradağlar, kadim ormanlar, 52 doğal iç göl ve 48 yıkılmış harabe şehirle dolu Vahşi Orta Dünya'dan keskin kırılmalı uzatılmış Far Lands kuşaklarına (+36 yeni kronik), Ouroboria Altın Akropolü'nden Büyük Dış Hiçlik'teki 14 dev yaratık iskeletine, 500 kervan-geçit hattına ve Bozuk Ufuk'a uzanan 1 cm : 10 metre ölçekli eksiksiz dünya kroniği.</p>
+      <div class="metrics-strip">
+        <span class="metric-pill">On Eşmerkezli Halka · 1 cm : 10 m Yüzey Ölçeği</span>
+        <span class="metric-pill">48 Yıkılmış Harabe Şehir &amp; 52 Doğal İç Göl</span>
+        <span class="metric-pill">Uzatılmış Keskin Far Lands · 36 Derin Kronik</span>
+        <span class="metric-pill">635 İsimli Diyar &amp; 30 Gizemli Şahsiyet</span>
+      </div>
+    </section>
+
+    <section id="yakin-paftalar">
+      <h2 class="ch-h2">Seçkin Bölge ve Mimari Şehir Yakın Paftaları</h2>
+      <div class="plates-grid">
+        <article class="plate-card">
+          <a href="./public/plate_v9_01_aurelia_10m.webp?v=901" target="_blank" rel="noopener"><img src="./public/plate_v9_01_aurelia_10m.webp?v=901" alt="Aurelia — Taç-Ocak İmparatorluk Başkenti (1 cm : 10 m)" loading="lazy" /></a>
+          <div class="plate-meta">
+            <div>
+              <strong>Aurelia — Taç-Ocak İmparatorluk Başkenti (1 cm : 10 m)</strong>
+              <div class="poi-sub" style="color:var(--cyan);">2. Halka · Aurelia</div>
+              <p class="poi-story" style="font-size:12.5px;">Haç planlı baş-katedral, çift kuleli sur kapıları, amfitiyatro, L/U/T avlulu konaklar ve kiremitli çatılarıyla 1 cm : 10 m ölçeğinde başkent dokusu.</p>
+            </div>
+            <a class="btn" href="./#poi=r2_aurelia&z=3600">Haritada Keşfet →</a>
+          </div>
+        </article>
+        <article class="plate-card">
+          <a href="./public/plate_v9_02_wild_forest_road_ruin.webp?v=901" target="_blank" rel="noopener"><img src="./public/plate_v9_02_wild_forest_road_ruin.webp?v=901" alt="Vahşi Orta Dünya — Harabe Şehir, Kadim Orman ve İç Göl" loading="lazy" /></a>
+          <div class="plate-meta">
+            <div>
+              <strong>Vahşi Orta Dünya — Harabe Şehir, Kadim Orman ve İç Göl</strong>
+              <div class="poi-sub" style="color:var(--cyan);">2. Halka · Yıkık Gölhisar</div>
+              <p class="poi-story" style="font-size:12.5px;">Gedikli taş surlar, odaları seçilen çatısız harabe konaklar, moloz yığınları, avluların içine büyümüş kadim çam-meşe ormanları ve doğal iç göl kıyısı.</p>
+            </div>
+            <a class="btn" href="./#poi=ruin_r2_eldermere&z=2200">Haritada Keşfet →</a>
+          </div>
+        </article>
+        <article class="plate-card">
+          <a href="./public/plate_v9_03_mountain_depths_10m.webp?v=901" target="_blank" rel="noopener"><img src="./public/plate_v9_03_mountain_depths_10m.webp?v=901" alt="Tektonik Sıradağ Derinlikleri — Vadiler, Kaya Katmanları ve Buzul Yarıkları" loading="lazy" /></a>
+          <div class="plate-meta">
+            <div>
+              <strong>Tektonik Sıradağ Derinlikleri — Vadiler, Kaya Katmanları ve Buzul Yarıkları</strong>
+              <div class="poi-sub" style="color:var(--cyan);">2. Halka · Sıradağ Kuşağı</div>
+              <p class="poi-story" style="font-size:12.5px;">Yönlü gölge dökümlü sarp dağ vadileri, oyulmuş buzul çanakları, tabakalı granit kaya katmanları ve tektonik fay kırıkları.</p>
+            </div>
+            <a class="btn" href="./#poi=r2_karstheim&z=1800">Haritada Keşfet →</a>
+          </div>
+        </article>
+        <article class="plate-card">
+          <a href="./public/plate_v9_04_farlands_caverns_10m.webp?v=901" target="_blank" rel="noopener"><img src="./public/plate_v9_04_farlands_caverns_10m.webp?v=901" alt="Far Lands Boşlukları — Çok Katlı Petek Kuyuları ve Taş Köprüler" loading="lazy" /></a>
+          <div class="plate-meta">
+            <div>
+              <strong>Far Lands Boşlukları — Çok Katlı Petek Kuyuları ve Taş Köprüler</strong>
+              <div class="poi-sub" style="color:var(--cyan);">4. Halka · Kuzey Far Lands</div>
+              <p class="poi-story" style="font-size:12.5px;">Keskin 90° petek duvarları, kademeli iç kaya basamakları, karanlık uçurum boşlukları ve boşlukları aşan dar taş geçitler.</p>
+            </div>
+            <a class="btn" href="./#poi=fl4_northern_breach&z=1800">Haritada Keşfet →</a>
+          </div>
+        </article>
+        <article class="plate-card">
+          <a href="./public/plate_v9_05_farfarlands_sine_voids.webp?v=901" target="_blank" rel="noopener"><img src="./public/plate_v9_05_farfarlands_sine_voids.webp?v=901" alt="Far Far Lands — Basamaklı Sinüs Kanyonları ve Spagetti Yarıkları" loading="lazy" /></a>
+          <div class="plate-meta">
+            <div>
+              <strong>Far Far Lands — Basamaklı Sinüs Kanyonları ve Spagetti Yarıkları</strong>
+              <div class="poi-sub" style="color:var(--cyan);">5. Halka · Şerit Denizi</div>
+              <p class="poi-story" style="font-size:12.5px;">Basamaklı sinüs sırtları arasındaki karanlık geçitler, keskin spagetti kaya şeritleri ve batık kiklop sütunları.</p>
+            </div>
+            <a class="btn" href="./#poi=fl5_sine_monastery&z=1400">Haritada Keşfet →</a>
+          </div>
+        </article>
+        <article class="plate-card">
+          <a href="./public/plate_v9_06_ouroboria_acropolis.webp?v=901" target="_blank" rel="noopener"><img src="./public/plate_v9_06_ouroboria_acropolis.webp?v=901" alt="Ouroboria — İlk Mimarların Yüzen Altın Akropolü" loading="lazy" /></a>
+          <div class="plate-meta">
+            <div>
+              <strong>Ouroboria — İlk Mimarların Yüzen Altın Akropolü</strong>
+              <div class="poi-sub" style="color:var(--cyan);">8. Halka · Ouroboria</div>
+              <p class="poi-story" style="font-size:12.5px;">Dış Hiçlik üzerinde asılı mermer-altın başkent, çok direkli liman kalyonları ve rıhtım iskeleleri.</p>
+            </div>
+            <a class="btn" href="./#poi=r8_imperial_acropolis&z=2200">Haritada Keşfet →</a>
+          </div>
+        </article>
+        <article class="plate-card">
+          <a href="./public/plate_v9_07_outer_void_skeletons.webp?v=901" target="_blank" rel="noopener"><img src="./public/plate_v9_07_outer_void_skeletons.webp?v=901" alt="Büyük Dış Hiçlik — 14 Dev Yaratık İskeleti" loading="lazy" /></a>
+          <div class="plate-meta">
+            <div>
+              <strong>Büyük Dış Hiçlik — 14 Dev Yaratık İskeleti</strong>
+              <div class="poi-sub" style="color:var(--cyan);">9. Halka · Büyük Dış Hiçlik</div>
+              <p class="poi-story" style="font-size:12.5px;">Karanlık dış okyanus boyunca yarı-batık uzanan devasa omurga ve kaburga kafesleri.</p>
+            </div>
+            <a class="btn" href="./#poi=r9_first_leviathan&z=68">Haritada Keşfet →</a>
+          </div>
+        </article>
+        <article class="plate-card">
+          <a href="./public/plate_v9_08_crimson_maw_spirals.webp?v=901" target="_blank" rel="noopener"><img src="./public/plate_v9_08_crimson_maw_spirals.webp?v=901" alt="Bozuk Ufuk — Dişli Kızıl Yarık ve Rünlü Sarmallar" loading="lazy" /></a>
+          <div class="plate-meta">
+            <div>
+              <strong>Bozuk Ufuk — Dişli Kızıl Yarık ve Rünlü Sarmallar</strong>
+              <div class="poi-sub" style="color:var(--cyan);">10. Halka · Bozuk Ufuk</div>
+              <p class="poi-story" style="font-size:12.5px;">Bozuk Ufuk sınırındaki dişli kızıl uçurum ve hiperbolik rün köprüleri.</p>
+            </div>
+            <a class="btn" href="./#poi=r10_maw_crimson_abyss&z=68">Haritada Keşfet →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="vahsi-harabeler">
+      <h2 class="ch-h2">Vahşi Orta Dünya — Kadim Ormanlar, 52 İç Göl ve 48 Yıkılmış Harabe Şehir</h2>
+      <p class="ch-p">Buzul Duvarı ile Yükseltilmiş Kuşak arasında uzanan Orta Dünya artık yalnızca yaşayan başkentlerden ibaret değildir: tektonik dağ silsilelerinin, kadim karaçam ve meşe ormanlarının, 52 doğal iç gölün koynunda gedikli taş surları, devrilmiş kuleleri ve avlularında ağaçlar yeşermiş 48 terk edilmiş harabe şehir kalıcı olarak haritaya işlenmiştir.</p>
+      <div class="poi-grid">
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.157, θ=-104.0°)</div>
+            <h4>Yıkık Gölhisar Harabeleri</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Bir zamanlar kuzey ormanlarının göl kıyısındaki en görkemli beyaz taş kentiydi; bugün yosun tutmuş yarık surları ve çökmüş gözetleme kulelerinin arasından asırlık meşeler fışkırır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_eldermere&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.203, θ=-73.5°)</div>
+            <h4>Yosun-Kapı Eski Kalesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Kuzeydoğu çam ormanlarının derinliklerinde surları yarı yarıya göçmüş kadim bir sınır kalesi; kırık kemerlerinin altında paslanmış kalkanlar ve susmuş nöbet çanları yatar.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_mossgate&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.161, θ=-59.5°)</div>
+            <h4>Külvadi Çökmüş Kenti</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Eski bakır dökümhanelerinin büyük bir orman yangınıyla terk edilmesinden kalan harabe şehir; dev çark temelleri bugün gümüş huş ağaçlarının kökleriyle sarılmıştır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_ashenvale&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.212, θ=-35.5°)</div>
+            <h4>Batık Sazgöl Harabesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Buzul gölünün yükselmesiyle yarısı sular altında kalan eski lonca şehri; durgun günlerde su yüzeyinin hemen altında kırık mermer sokak taşları seçilir.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_tarnholm&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.211, θ=-17.0°)</div>
+            <h4>Kırık Kumtaç Öreni</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Kumtaşı imparatorluğundan yüzyıllar önce kurulup kurumuş bir nehir yatağı başında çöken göçebe başkenti; rüzgâr, çatısız kemerlerin içinde hâlâ flüt gibi ıslık çalar.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_dunecrown&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.155, θ=-9.9°)</div>
+            <h4>Kırık Su-Kemeri Harabesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Elli kilometrelik antik su kemerinin orta sütunları yıkılınca terk edilen vaha şehri; devrik kemer taşlarının arasında yaban incirleri ve kervan ateşlerinin izleri kalmıştır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_redarches&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.225, θ=16.0°)</div>
+            <h4>Eski Tuz-Burç Harabesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Tuzlu göl kıyısındaki yıkık gümrük hisarı; yarısı çökmüş deniz fenerinin kulesinde bugün yalnızca vahşi deniz kartalları yuva kurar.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_saltkeep&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.165, θ=42.0°)</div>
+            <h4>Köz-Salon Yıkıntıları</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Bazalt yaylalarının eski demirci başkenti; kubbeleri çökmüş büyük döküm salonunun ortasında hâlâ ılık kükürt buharı tüter.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_cinderhall&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.214, θ=65.5°)</div>
+            <h4>Karaçay Eski Hisarı</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Kara çam ormanıyla çevrili soğuk bir krater gölünün kıyısında yıkılmış nöbetçi şehri; köprü ayakları suya gömülmüş, iç avlusunu eğreltiotları kaplamıştır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_blackbrook&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.165, θ=84.5°)</div>
+            <h4>Eğrelti-Gözü Ören Yeri</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Güney orman krallıklarının unutulmuş sınır kenti; sarmaşıkların tırmandığı kırık burçları ve yarı gömülü taş sunaklarıyla vahşi doğanın geri aldığı bir anıttır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_fernwatch&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.207, θ=105.5°)</div>
+            <h4>Söğütgöl Yıkık Manastırı</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Söğüt ağaçlarıyla örtülü sisli göl adasındaki çökmüş kütüphane şehri; su basmış mahzenlerde balmumu mühürlü harita rulolarının saklı olduğuna inanılır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_willowmere&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.169, θ=128.5°)</div>
+            <h4>Dikenli-Sur Harabesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Dikenli karaçalıların tüm dış surlarını sardığı eski derebeylik merkezi; göçmüş ana kapının iki yanında hâlâ yontma aslan başları durur.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_thornwall&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.208, θ=146.0°)</div>
+            <h4>Sis-Geçidi Eski Kenti</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">İki vahşi orman nehrinin birleştiği yerde kurulu yıkık ticaret kenti; ahşap rıhtımları çürüyüp suya gömülmüş, taş bedesteni yosunla örtülmüştür.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_mistford&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.161, θ=164.0°)</div>
+            <h4>Oyuk-Kule Yıkıntısı</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Karst mağaralarının ağzına kurulmuş eski rüzgâr kulesi kenti; çökmüş kubbesi yüzünden rüzgâr esti mi kilometrelerce öteden duyulan derin bir uğultu çıkarır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_hollowspire&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.203, θ=-156.0°)</div>
+            <h4>Bozkaya Eski Hisarı</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Batı kayalıklarının sisli yamacındaki terk edilmiş taş kale-şehir; yıkık duvarları boyunca eski gözetleme ateşlerinin siyah is lekeleri hâlâ seçilir.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_greycrag&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.161, θ=-132.0°)</div>
+            <h4>Meşetaç Harabe Kenti</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Kadim kara ormanın kalbinde, surlarının içinden dev çınarların büyüdüğü unutulmuş bir krallık başkenti; yalnızca avcılar ve gezgin haritacılar yolunu bilir.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_oakencrown&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.212, θ=-120.0°)</div>
+            <h4>Kuzgun-Kapı Yıkıntısı</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Sınır Sıradağları&#x27;na tırmanan eski taş yolun bekçisi olan yıkık garnizon; kulelerinin üst katları çığlarla kopup vadiye yuvarlanmıştır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_ravengate&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.178, θ=-82.0°)</div>
+            <h4>Gümüş-Batak Harabesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Gümüş sisli bataklık gölünün kıyısında kazıklar üzerine kurulup çökmüş balıkçı şehri; kırık taş iskeleleri ve yosunlu kilise duvarı ayakta kalmıştır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_silverfen&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.177, θ=-29.0°)</div>
+            <h4>Eski Kehribar-Hisar</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Çam reçinesi ve kehribar ticaretiyle zenginleşip bilinmeyen bir kuraklıkla boşalan eski duvarlı kasaba; çatısız avlularında dev taş değirmen taşları yatar.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_amberhold&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.195, θ=-4.0°)</div>
+            <h4>Demirdere Yıkık Ocağı</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Nehir çarklarıyla çalışan eski demirci şehri; taş bent yıkılınca dere yatağı şehrin ana caddesini ikiye bölmüş ve evleri yosunlu adacıklara çevirmiştir.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_ironbrook&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.174, θ=46.0°)</div>
+            <h4>Alaca-Burç Harabesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Sönmüş volkanik gölün kuzey yamacındaki siyah taş harabe; yıkık kulelerinden biri hâlâ göl sularının içine eğilmiş halde durur.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_duskspire&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.191, θ=79.0°)</div>
+            <h4>Böğürtlen-Kale Öreni</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Vahşi orman yollarının kesiştiği yerde yıkılmış kervan kalesi; taş surlarının yarısı toprağa gömülmüş, ahır avlusu sık çamlığa dönüşmüştür.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_briarhold&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.170, θ=108.0°)</div>
+            <h4>Gölge-Göl Yıkık Kasabası</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Orman gölünün güney burnunda terk edilmiş eski taş kasaba; çökük liman kemerlerinin altında berrak su içinde eski taş sütunlar parlar.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_lakeshadow&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.195, θ=158.0°)</div>
+            <h4>Taş-Geçit Eski Kenti</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Yedi kemerli köprüsünün yalnızca üç kemeri ayakta kalmış eski sınır kenti; çevresindeki vahşi orman duvar taşlarının arasından sızar.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_stoneford&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.174, θ=-158.0°)</div>
+            <h4>Ayaz-Vadi Harabesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Yüksek yayla gölünün kenarındaki eski taş manastır-şehir; kırık çan kulesi ve buzlu taş avlularıyla sessiz bir dağ yıkıntısıdır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_frostvale&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.195, θ=-112.0°)</div>
+            <h4>Sedir-Sur Yıkıntısı</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Dev sedir ormanının yuttuğu antik taş surlar; kentin ortasındaki meydan bugün berrak bir kaynak göletine dönüşmüştür.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_cedarwall&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.154, θ=-43.5°)</div>
+            <h4>Bakır-Gözcü Harabesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">İç Deniz kıyısındaki eski gözetleme kalesi; yeşil oksitli bakır kubbesi çökmüş, duvar taşları kıyı çakıllarına karışmıştır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_copperwatch&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 2 · YIKILMIŞ HARABE ŞEHİR · (R=0.152, θ=140.0°)</div>
+            <h4>Kamışlı-Liman Öreni</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Geniş kamışlık gölünün ağzındaki eski kayıkçı şehri; kırık rıhtım kazıkları ve yosunlu ambar duvarları vahşi kuşlara yuva olmuştur.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r2_reedhaven&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 3 · YIKILMIŞ HARABE ŞEHİR · (R=0.274, θ=-120.0°)</div>
+            <h4>Bulut-Gözü Yıkık Kalesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Amplified dağlarının üç bin arşınlık kaya çıkıntısında yıkılmış eski gözetleme kenti; kırık taş köprüleri sisli uçurumun üzerinde boşluğa uzanır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r3_skycrag&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 3 · YIKILMIŞ HARABE ŞEHİR · (R=0.293, θ=-69.0°)</div>
+            <h4>Kartalkaya Harabe Hisarı</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Sarp çam yamaçlarının tepesinde göçmüş eski dağ krallığı kalesi; yıkık surlarının ardında berrak bir dağ gölü parlar.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r3_eaglecrag&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 3 · YIKILMIŞ HARABE ŞEHİR · (R=0.270, θ=-46.5°)</div>
+            <h4>Yel-Kovuğu Eski Kenti</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">İki dev kaya iğnesinin arasına sıkışıp terk edilmiş rüzgâr-değirmeni kenti; kırık taş pervaneler hâlâ fırtınalarda gıcırdar.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r3_windhollow&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 3 · YIKILMIŞ HARABE ŞEHİR · (R=0.295, θ=-24.0°)</div>
+            <h4>Aşıboyası-Kule Harabesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Kızıl kanyon gölünün üstündeki teraslarda çökmüş antik şehir; kırık sütunlu avluları vahşi dağ keçilerinin barınağı olmuştur.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r3_ochrespire&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 3 · YIKILMIŞ HARABE ŞEHİR · (R=0.275, θ=6.0°)</div>
+            <h4>Fırtına-Terası Yıkıntısı</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Yıldırım düşen yüksek platoda surları yarılmış eski kule-şehir; taş sokaklarında yağmur sularıyla dolmuş berrak göletler oluşmuştur.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r3_stormterrace&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 3 · YIKILMIŞ HARABE ŞEHİR · (R=0.297, θ=34.0°)</div>
+            <h4>Yosun-Kemer Harabesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Dev mantar ve çam ormanlarının kapladığı eski geçit kenti; kırık taş kemerlerinden aşağı ince şelaleler dökülür.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r3_mossarch&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 3 · YIKILMIŞ HARABE ŞEHİR · (R=0.272, θ=74.0°)</div>
+            <h4>Bazalt-Taç Yıkıntısı</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Kül vadisinin üstündeki siyah bazalt sırtında çökmüş kadim hisar; iç avlusunda devrik obelisk parçaları bulunur.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r3_basaltcrown&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 3 · YIKILMIŞ HARABE ŞEHİR · (R=0.293, θ=88.0°)</div>
+            <h4>Kanyon-Hisar Öreni</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Derin dağ nehrinin iki yakasına kurulu yıkık asma-köprü kenti; köprü halatları koptuğundan beri iki yaka birbirinden ebediyen ayrılmıştır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r3_canyonkeep&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 3 · YIKILMIŞ HARABE ŞEHİR · (R=0.271, θ=120.5°)</div>
+            <h4>Kızıl-Orman Harabesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Kızıl yapraklı vahşi ormanın yuttuğu antik taş manastır; yıkık kubbesinin ortasından göğe uzanan tek bir dev çam yükselir.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r3_redcanopy&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 3 · YIKILMIŞ HARABE ŞEHİR · (R=0.297, θ=160.0°)</div>
+            <h4>Cam-Havza Yıkık Kenti</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Camlaşmış eski krater gölünün kıyısındaki terk edilmiş gözlemevi kenti; kırık kubbe kaburgaları güneş ışığında parlar.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r3_glassbasin&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 3 · YIKILMIŞ HARABE ŞEHİR · (R=0.271, θ=174.0°)</div>
+            <h4>Sis-Köprü Harabesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Dağ gölleri zincirini aşan yıkık kemer köprü ve başındaki terk edilmiş han-şehir; sisli sabahlarda yalnızca kırık kule uçları görünür.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r3_mistbridge&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 3 · YIKILMIŞ HARABE ŞEHİR · (R=0.293, θ=-152.0°)</div>
+            <h4>Buzkaya Yıkık Hisarı</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Buzul göllerinin çevrelediği yüksek sarp kayalıkta donmuş antik kale; yıkık duvarları boyunca mavi buz sarkıtları sarkar.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r3_frostcrag&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 3 · YIKILMIŞ HARABE ŞEHİR · (R=0.269, θ=-128.0°)</div>
+            <h4>Çam-Oyuğu Eski Kenti</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Sık karaçam ormanıyla sarılı derin vadi gölünün kıyısındaki harabe şehir; yosunlu sokak taşları hâlâ eski kervan yoluna bağlanır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r3_pinehollow&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 3 · YIKILMIŞ HARABE ŞEHİR · (R=0.301, θ=-94.5°)</div>
+            <h4>Demir-Kule Yıkıntısı</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Kuzey Farlands geçidine bakan en eski demir-taş gözetleme kalesi; duvarları yüzlerce yıl önce bilinmeyen bir sarsıntıyla çatlamıştır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r3_ironspire&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 3 · YIKILMIŞ HARABE ŞEHİR · (R=0.279, θ=-58.0°)</div>
+            <h4>Dağgölü-Nöbet Harabesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Berrak mavi dağ gölünün ortasındaki kayalık adada yıkılmış eski sığınak; kırık iskelesinden göl tabanındaki eski sütunlar görünür.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r3_tarnwatch&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 3 · YIKILMIŞ HARABE ŞEHİR · (R=0.287, θ=30.0°)</div>
+            <h4>Kül-Köprü Ören Yeri</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Carnelian pençe kayalıklarına bakan eski kervan konağı harabesi; kızıl kaya gölgeleri gün boyu yıkık avlunun üzerinden kayar.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r3_ashbridge&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 3 · YIKILMIŞ HARABE ŞEHİR · (R=0.275, θ=142.0°)</div>
+            <h4>Yeşil-Uçurum Harabesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Şelalelerin döküldüğü zümrüt yamaçta sarmaşıklarla kaplı eski taş kent; teras duvarları hâlâ dimdik ayakta ama tüm çatıları göçmüştür.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r3_greencliff&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 3 · YIKILMIŞ HARABE ŞEHİR · (R=0.287, θ=-177.8°)</div>
+            <h4>Kayrak-Hisar Harabesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Gri kayrak taşından örülmüş eski sınır hisarı; devrik kule taşları vadideki vahşi orman patikasını kısmen kapatmıştır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r3_slatehold&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 3 · YIKILMIŞ HARABE ŞEHİR · (R=0.279, θ=-12.5°)</div>
+            <h4>Kehribargöl Öreni</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Sarı-yeşil mineral gölünün kıyısında çökmüş eski kervansaray şehri; yarık kubbelerinin gölgesi gün batımında göl sularını altın rengine boyar.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r3_amberlake&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 3 · YIKILMIŞ HARABE ŞEHİR · (R=0.279, θ=102.0°)</div>
+            <h4>Yaban-Burç Harabesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Wild Middle-earth Overgrown Ruined City</div>
+            <p class="poi-story">Vahşi orman ve çağlayanların ortasında yükselen tek ayakta kalmış kulesiyle bilinen eski kent yıkıntısı; etrafını sık gürgen ormanı sarmıştır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=ruin_r3_wildspire&z=220">Harabe Şehre Yakınlaş →</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="farlands-lor">
+      <h2 class="ch-h2">Uzatılmış Keskin Far Lands Kuşağı — 36 Derin Lor Kronik Noktası</h2>
+      <p class="ch-p">Klasik Far Lands (4. Halka), Far Far Lands (5. Halka) ve Farther Lands (6. Halka) genişletilmiş ve keskin 90° kırılmalı petek duvarları, basamaklı kanyon sırtları ve cetvel yarımadalarıyla baştan işlenmiştir. Bu devasa kırılma kuşağında yankı manastırları, bükülmüş sarnıç kuleleri, sinüs dalgası geçitleri ve kayıp keşif kampları yer alır.</p>
+      <div class="poi-grid">
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 4 · HONEYCOMB MONASTERY · (R=0.359, θ=-108.0°)</div>
+            <h4>Balpeteği Yankı Manastırı</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 4 Fracture Region</div>
+            <p class="poi-story">Altmış milyon kilometrelik Far Lands duvarının ilk mağara kemerlerine oyulmuş yedi katlı manastır. Keşişler, uzay-dokusu uğultusunun taş tünellerde oluşturduğu bas armonileri bronz borularla kaydederek duvarın nefes alışını ölçer.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl4_honeycomb_abbey&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 4 · THE COMPASS GRAVEYARD · (R=0.347, θ=-64.0°)</div>
+            <h4>Pusula Mezarlığı Koyu</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 4 Fracture Region</div>
+            <p class="poi-story">Kuzeydoğu fiyortlarında manyetik kuzeyin her yüz adımda bir ters döndüğü sisli koy. Yıllarca süren seferlerden dönen eski gemilerin bozulmuş pirinç pusulaları buradaki taş yığınlarına adak olarak bırakılmıştır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl4_compass_graveyard&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 4 · THE NINE-ARCH STRATUM · (R=0.388, θ=-28.0°)</div>
+            <h4>Dokuz-Kemerli Katman Viyadüğü</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 4 Fracture Region</div>
+            <p class="poi-story">İki devasa petek-kaya uçurumunu birbirine bağlayan kadim taş viyadük. Köprünün orta ayağı, yerçekiminin hafifçe yana eğildiği bir kırılma fayının tam üzerinde durduğu için yürüyenler duvar kenarına yaslanarak geçer.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl4_stratum_viaduct&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 4 · PETRIFIED SALT CARAVAN · (R=0.370, θ=18.0°)</div>
+            <h4>Taşlaşmış Tuz Kervanı Durağı</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 4 Fracture Region</div>
+            <p class="poi-story">Doğu petek geçitlerinde altmış yıl önce kaybolan büyük tuz kervanının bulunduğu yıkık konak. Arabaların ahşap tekerlekleri kireçli mağara sularıyla tamamen beyaz taşa dönüşmüş, fener zincirleri hâlâ rüzgârda salınır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl4_fossil_salt_camp&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 4 · BELFRY OF SEVEN ECHOES · (R=0.396, θ=58.0°)</div>
+            <h4>Yedi-Yankı Çan Kulesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 4 Fracture Region</div>
+            <p class="poi-story">Duvarın güneydoğu yarığında tek bir çan vuruşunun yedi farklı saniyede ve yedi farklı tonda geri döndüğü taş kule. Eski haritacılar bu gecikme sürelerini ölçerek arkadaki Beşinci Halka&#x27;nın uzaklığını ilk kez tahmin etmiştir.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl4_echo_bell_tower&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 4 · LICHEN FJORD HARBOR · (R=0.341, θ=116.5°)</div>
+            <h4>Liken Fiyort Limanı</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 4 Fracture Region</div>
+            <p class="poi-story">İnsanlığın bildiği en uzak güneybatı fiyort sığınağı. Yosunlu kayalıkların içine gizlenmiş taş rıhtımlar, onyıllık keşif gemilerinin omurgalarını onaran son fenerli limandır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl4_lichen_harbor&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 4 · THE HOLLOW SANDSTONE NAVE · (R=0.381, θ=162.0°)</div>
+            <h4>Oyuk Kumtaşı Katedrali</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 4 Fracture Region</div>
+            <p class="poi-story">Batı Far Lands&#x27;in akışkan kumtaşı duvarının içinde doğal erozyonla açılmış üç yüz metre yüksekliğindeki devasa kubbe. İçerideki sütunlara hangi krallığa ait olduğu bilinmeyen çift-halkalı yıldız haritaları kazınmıştır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl4_sandstone_cathedral&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 4 · THE SIXTIETH-MILLION WATCH · (R=0.354, θ=-142.0°)</div>
+            <h4>Altmış-Milyonuncu Fersah Gözcüleri</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 4 Fracture Region</div>
+            <p class="poi-story">Orta Dünya kartograflarının &#x27;buradan ötesi yalnızca boşluktur&#x27; diye işaretlediği son taş kule. Kulenin seyir defterinde duvarın ardında deniz yerine dalgalanan yeşil toprak şeritleri görüldüğüne dair silik bir not vardır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl4_horizon_watchpost&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 4 · WEEPING BASALT GALLERIES · (R=0.404, θ=-82.0°)</div>
+            <h4>Ağlayan Bazalt Galerileri</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 4 Fracture Region</div>
+            <p class="poi-story">Tavanından hiç durmadan gümüşi mineral suları damlayan kilometrelerce uzunluktaki doğal petek tüneller. Su damlaları tabanda ince kristal ağaçlar oluşturmuş, aralarında eski kaşiflerin taş mezarları kalmıştır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl4_weeping_basalt&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 4 · FRACTURE-LINE OBSERVATORY · (R=0.375, θ=-4.0°)</div>
+            <h4>Kırılma-Hattı Rasathanesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 4 Fracture Region</div>
+            <p class="poi-story">Gökyüzündeki yıldızların duvarın hemen ötesinde hafifçe çift göründüğü yüksek kaya burnundaki kubbeli rasathane. Bakır mercekleri, uzay-dokusu kırılmasının kırk derece doğuda nasıl kıvrıldığını kaydeder.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl4_fracture_observatory&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 4 · THE THOUSAND SUNKEN STEPS · (R=0.343, θ=78.0°)</div>
+            <h4>Bin Batık Basamak İskelesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 4 Fracture Region</div>
+            <p class="poi-story">Güney Far Lands kıyı sularından başlayıp duvarın zirvesine kadar tırmanan yosunlu taş merdivenler. Basamakların alt yarısı gelgit sularının altında, üst yarısı ise duvarın içine açılan karanlık kemerlerde kaybolur.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl4_sunken_steps&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 4 · IRON-LANTERN BREACH · (R=0.393, θ=134.0°)</div>
+            <h4>Demir-Fener Yarığı</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 4 Fracture Region</div>
+            <p class="poi-story">Batı ve güney petek duvarlarını ikiye bölen dar doğal kanyon geçidi. Uçurumun iki duvarına çakılı yüzlerce demir fener, duvarı aşmaya cesaret eden nadir keşif kollarına yol gösterir.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl4_iron_lantern_pass&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 5 · THE HARMONIC RIDGE ABBEY · (R=0.467, θ=-118.0°)</div>
+            <h4>Sinüs-Sırtı Harmoni Manastırı</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 5 Fracture Region</div>
+            <p class="poi-story">Kusursuz sinüs dalgaları halinde kıvrılan toprak sırtlarının zirvesine kurulu taş manastır. Her vadi ile tepe arasındaki mesafe tam üç bin adımdır; rüzgâr bu dalgalı vadilerden geçerken koro gibi tek bir nota çıkarır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl5_sine_monastery&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 5 · THE BRAIDED-STRAND TOLL · (R=0.494, θ=-74.0°)</div>
+            <h4>Örgülü-İplik Geçiş Kulesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 5 Fracture Region</div>
+            <p class="poi-story">Birbirine dolanmış ince spagetti kara şeritlerinin tek bir taş düğümde birleştiği köprü kalesi. Kule yıkılmaya yüz tutsa da şeritler arasındaki derin turkuaz boğazı aşmanın tek kuru yolu burasıdır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl5_spaghetti_toll&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 5 · WEST COLONNADE SHALLOWS · (R=0.453, θ=142.0°)</div>
+            <h4>Batı Sütunlu Sığlıklar</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 5 Fracture Region</div>
+            <p class="poi-story">Güneydoğudaki Batık Kiklop Sütunları&#x27;nın batıdaki ikiz yankısı; diz boyu berrak suların ortasında yüzlerce oyma kare taş sütun ufka kadar düzenli sıralar halinde uzanır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl5_tidal_colonade_w&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 5 · ISLE OF REPEATING FOOTSTEPS · (R=0.487, θ=-33.5°)</div>
+            <h4>Tekrarlanan Ayak İzleri Adası</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 5 Fracture Region</div>
+            <p class="poi-story">Zaman yankılarının en yoğun hissedildiği küçük şerit adası. Kumlu kıyıda yürüyen bir kaşifin ayak izleri, kendisinden üç dakika önce aynı noktadan geçen görünmez ikizinin izleriyle üst üste biner.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl5_chronicle_islet&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 5 · THE BROKEN WAVE-VIADUCT · (R=0.483, θ=8.0°)</div>
+            <h4>Kırık Dalga-Su Kemeri</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 5 Fracture Region</div>
+            <p class="poi-story">Sinüs dalgası tepelerini birbirine bağlamak için kadim çağlarda örülmüş ama orta kemerleri boşluğa çökmüş devasa taş su kemeri. Kemer taşlarında Orta Dünya&#x27;daki hiçbir alfabeye benzemeyen spiral mühürler vardır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl5_drifting_aqueduct&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 5 · CITADEL OF THE SEVEN RIBBONS · (R=0.471, θ=66.0°)</div>
+            <h4>Yedi-Şerit Hisarı</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 5 Fracture Region</div>
+            <p class="poi-story">Yedi paralel kara şeridini enlemesine kesen devasa bazalt köprü-kale. Altından geçen şerit-deniz akıntıları o kadar hızlıdır ki tekneler yalnızca halat makaralarıyla çekilerek geçebilir.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl5_ribbon_citadel&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 5 · BEACON OF THE SECOND HORIZON · (R=0.444, θ=172.0°)</div>
+            <h4>İkinci Ufuk Feneri</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 5 Fracture Region</div>
+            <p class="poi-story">Dördüncü Halka&#x27;yı aşıp geri dönemeyen ilk keşif filosunun gemi kerestelerinden ve kırık aynalardan kurduğu kırık deniz feneri. Aynası güneşsiz sisli günlerde bile kuzeye doğru soluk bir ışık yansıtır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl5_forgotten_lighthouse&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 5 · SPIRAL-REED LAGOON · (R=0.503, θ=117.0°)</div>
+            <h4>Sarmal-Kamış Lagünü</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 5 Fracture Region</div>
+            <p class="poi-story">İki spagetti yarımadasının kıvrılıp kapattığı zümrüt iç lagün. Kıyısındaki yıkık taş evlerin temellerinde fosilleşmiş dev kabuklular ve kırık gökyüzü küreleri bulunur.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl5_spiral_reed_lagoon&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 5 · HALL OF TILTED MONOLITHS · (R=0.465, θ=-158.0°)</div>
+            <h4>Eğik Monolitler Galerisi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 5 Fracture Region</div>
+            <p class="poi-story">Otuz derece doğuya yatmış kırk dokuz dev bazalt sütunun oluşturduğu kadim geçit. Sütunların gölgeleri öğle vaktinde birbirine değerek yerde kusursuz bir pusula gülü çizer.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl5_monolith_gallery&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 5 · THE SILENT AIRSHIP DRYDOCK · (R=0.500, θ=-86.0°)</div>
+            <h4>Sessiz Hava-Gemisi Tersanesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 5 Fracture Region</div>
+            <p class="poi-story">İnsanlığın hiç bilmediği bir çağda spagetti kayalıklarının tepesine kurulmuş dev taş kızak. Kırık pirinç vinçleri ve boş bağlama halatları hâlâ gökyüzüne doğru uzanır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl5_silent_drydock&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 5 · THE FROZEN-BLOOM TERRACES · (R=0.451, θ=2.0°)</div>
+            <h4>Donuk-Çiçek Terasları</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 5 Fracture Region</div>
+            <p class="poi-story">Yüzyıllardır tek bir yaprağı bile dökülmeyen taşlaşmış kiraz ve elma ağaçlarıyla dolu sinüs-vadi terası. Dalların arasında eski bir haritacının taşlaşmış çadır direkleri durur.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl5_echo_orchard&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 5 · THE AMBER FILAMENT CAUSEWAY · (R=0.492, θ=44.5°)</div>
+            <h4>Kehribar-İplik Geçidi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 5 Fracture Region</div>
+            <p class="poi-story">İnce şerit kayalıklarının kehribar damarlarıyla parladığı dar doğal köprü. Geçit boyunca dizili kırık taş sütunlar, buranın bir zamanlar Ouroboria&#x27;ya giden en eski hac yolu olduğunu fısıldar.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl5_amber_filament&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 6 · THE COMB-TOOTH CITADEL · (R=0.574, θ=-117.0°)</div>
+            <h4>Tarak-Dişi Kalesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 6 Fracture Region</div>
+            <p class="poi-story">Paralel tarak şeritlerinin üçüncü ve dördüncü dişlerini birbirine bağlayan asma taş kale. Her gece şeritler arasındaki dar boşluklardan yukarı doğru soğuk mavi sis yükselir.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl6_comb_watch&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 6 · THE CATARACT RIM BASTION · (R=0.620, θ=-65.5°)</div>
+            <h4>Çağlayan-Eşiği Burcu</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 6 Fracture Region</div>
+            <p class="poi-story">Dünya okyanusunun İç Hiçlik&#x27;e döküldüğü 360 derecelik beyaz şelale dudağının tam üzerinde yükselen son taş burç. Uğultusu o kadar şiddetlidir ki nöbetçiler yalnızca el işaretleri ve renkli fenerlerle anlaşır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl6_cataract_keep&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 6 · THE PARALLEL RUIN · (R=0.569, θ=-17.0°)</div>
+            <h4>Cetvel-Hattı Harabe Kenti</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 6 Fracture Region</div>
+            <p class="poi-story">Uzay-dokusu tek eksende kilitlendiği için bütün sokakları ve yıkık duvarları kusursuz paralel çizgiler halinde kilometrelerce uzanan ürkütücü eski şehir.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl6_ruler_ruin&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 6 · TENDRIL-CLIFF LANTERN WAY · (R=0.593, θ=-139.0°)</div>
+            <h4>Sarmaşık-Uçurum Fener Yolu</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 6 Fracture Region</div>
+            <p class="poi-story">Kuzeybatının camgöbeği sisli sarkan sarmaşık uçurumlarına demir halkalarla asılmış yürüyüş köprüsü. Aşağıdaki uçurumdan sarkan dev taş köklerin uçları hiçliğe kadar uzanır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl6_tendril_lanterns&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 6 · ARCHIVE OF BROKEN COORDINATES · (R=0.586, θ=36.0°)</div>
+            <h4>Kırık Koordinatlar Arşivi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 6 Fracture Region</div>
+            <p class="poi-story">Barkod şeritlerinin üzerine oturtulmuş eski gökbilim arşivi; her ikinci oda boşluğa açıldığı için koridorlar yalnızca dar taş kemerlerle birbirine tutunur.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl6_stripe_archive&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 6 · VIADUCT OF THE OUTER VEIL · (R=0.610, θ=77.0°)</div>
+            <h4>Üçüncü Perde Viyadüğü</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 6 Fracture Region</div>
+            <p class="poi-story">Altıncı Halka&#x27;nın güney çağlayanından İç Hiçlik&#x27;in Kromatik Prizma Kafesi&#x27;ne bakan son anıtsal taş köprü başı; köprü kemerlerinde prizma ışıkları gökkuşağı gibi yansır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl6_mist_viaduct&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 6 · THE HALF-STEP HERMITAGE · (R=0.566, θ=116.0°)</div>
+            <h4>Yarım-Adım İnziva Kulesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 6 Fracture Region</div>
+            <p class="poi-story">Kuantum uzay-adımı ayrışmasının başladığı sınırda tek bir ince kaya şeridine tünemiş yıkık keşiş kulesi. Merdivenleri bir basamak dolu, bir basamak boş olacak biçimde taşla örülmüştür.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl6_phase_hermitage&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 6 · WEST CATARACT SKY-PIER · (R=0.615, θ=166.0°)</div>
+            <h4>Batı Çağlayan Gök-İskelesi</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 6 Fracture Region</div>
+            <p class="poi-story">Çağlayan uçurumundan boşluğa doğru elli metre taşan devasa bazalt iskele. Bir zamanlar İç Hiçlik&#x27;i süzülerek geçen yelkenli planörlerin kalkış noktasıydı.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl6_void_pier_w&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 6 · THE HUNDRED-BELL COLONNADE · (R=0.574, θ=-167.0°)</div>
+            <h4>Yüz-Çanlı Sütun Yolu</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 6 Fracture Region</div>
+            <p class="poi-story">Tek bir bronz nöbet çanının uzay tekrarlamasıyla aynı eksende yüz kez kopyalanarak oluşturduğu iki kilometrelik simetrik harabe galeri.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl6_duplicating_bell&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 6 · EMERALD-MIST PRECIPICE · (R=0.601, θ=-132.0°)</div>
+            <h4>Zümrüt-Sis Uçurumu</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 6 Fracture Region</div>
+            <p class="poi-story">Turkuaz sis bulutlarının içinden yükselen sarp kaya çıkıntısındaki çökmüş taş rasathane; duvar taşlarına kazılı derin oyuklarda hâlâ yağmur suyu parlar.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl6_emerald_precipice&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 6 · THE BLACK-TEETH ESCARPMENT · (R=0.616, θ=-106.0°)</div>
+            <h4>Kara-Dişler Taban Uçurumu</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 6 Fracture Region</div>
+            <p class="poi-story">Kuzey çağlayanının hemen gerisinde taban kayasının siyah dişler halinde havada asılı kaldığı son kara eşiği. Eski seyyahlar buradan kuzeye bakanların Büyük Dış Hiçlik&#x27;teki dev iskeletleri seçebildiğini yazar.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl6_bedrock_teeth_n&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+        <article class="poi-card">
+          <div>
+            <div class="poi-sub">Halka 6 · CAMP OF THE LAST CARTOGRAPHER · (R=0.586, θ=113.0°)</div>
+            <h4>Son Haritacının Kampı</h4>
+            <div class="poi-sub" style="color:var(--cyan);">Extended Farlands Ring 6 Fracture Region</div>
+            <p class="poi-story">Altıncı Halka&#x27;nın güney şeritlerinde terk edilmiş taş duvarlı keşif kampı. Masasının üzerinde yarım kalmış bir bakır küre ve &#x27;Duvarın sonu yok, yalnızca şekil değiştiriyor&#x27; yazılı bir levha kalmıştır.</p>
+          </div>
+          <div><a class="btn" href="./#poi=fl6_last_cartographer&z=48">Uzatılmış Far Lands'te Gör →</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="sahsiyetler">
+      <h2 class="ch-h2">30 Gizemli Şahsiyet — Kayıp Efsaneler ve Hiç Duyulmamış İsimler</h2>
+      <div id="figuresMount" class="poi-grid"></div>
+    </section>
+
+    <section id="paftalar">
+      <h2 class="ch-h2">Dört Ana Bölge Genel Paftaları</h2>
+      <div class="plates-grid">
+        <article class="plate-card">
+          <a href="./public/plate_01_8k.webp?v=901" target="_blank" rel="noopener"><img src="./public/plate_01_8k.webp?v=901" alt="Pafta I: 1. ve 2. Halkalar" loading="lazy" /></a>
+          <div class="plate-meta"><div><strong>Pafta I — 1. ve 2. Halkalar</strong>Günümüz Dünyası, Dört Buzul Kapısı, Tektonik Sıradağlar, Vahşi Orta Dünya Ormanları, 52 İç Göl ve 48 Yıkılmış Harabe Şehir.</div></div>
+        </article>
+        <article class="plate-card">
+          <a href="./public/plate_02_8k.webp?v=901" target="_blank" rel="noopener"><img src="./public/plate_02_8k.webp?v=901" alt="Pafta II: 3-6. Halkalar" loading="lazy" /></a>
+          <div class="plate-meta"><div><strong>Pafta II — 3–6. Halkalar</strong>Amplified Kızıl Pençe Kayalıkları ve Uzatılmış Keskin Far Lands — Petek Duvarları, Basamaklı Sırtlar, Spagetti Kıyıları ve Batık Sütunlar.</div></div>
+        </article>
+        <article class="plate-card">
+          <a href="./public/plate_03_8k.webp?v=901" target="_blank" rel="noopener"><img src="./public/plate_03_8k.webp?v=901" alt="Pafta III: 7. ve 8. Halkalar" loading="lazy" /></a>
+          <div class="plate-meta"><div><strong>Pafta III — 7. ve 8. Halkalar</strong>Kromatik Prizma Kırılma Eşiği, Yüz-Namlulu Yörünge Bataryası ve Ouroboria Yüzen Akropolü.</div></div>
+        </article>
+        <article class="plate-card">
+          <a href="./public/plate_04_8k.webp?v=901" target="_blank" rel="noopener"><img src="./public/plate_04_8k.webp?v=901" alt="Pafta IV: 9. ve 10. Halkalar" loading="lazy" /></a>
+          <div class="plate-meta"><div><strong>Pafta IV — 9. ve 10. Halkalar</strong>14 Dev Yaratık İskeletli Büyük Dış Hiçlik, Taşlaşmış Eller Vadisi, Rünlü Sarmal Köprüler ve Kızıl Spagetti Yarığı.</div></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="tarih" class="chapter-box">
+      <h2 class="ch-h2">Bölüm I — On Eşmerkezli Ufkun Kozmolojisi, Ölçeği ve Metafizik Yasaları</h2>
+<h3 class="ch-h3">1.1. Merkezden Sonsuzluğa: Akıl Almaz Gezegen Ölçeği ve Boyutsal Katlama Kapıları</h3>
+<p class="ch-p">Eski çağlarda Birinci Halka&#x27;nın iç denizlerinde yaşayan haritacılar, üzerinde yelken açtıkları okyanusların kendi üzerine kapanan yalıtılmış bir küreden ibaret olduğunu varsayardı. Kuzey Kutbu&#x27;ndan güneye doğru çizilen meridyenlerin Antarktika&#x27;nın buz sahanlığında sonlandığına inanılırdı; oysa buzul sahanlığı bir kıta değil, günümüz dünyasını çepeçevre kuşatan yüzlerce arşın yüksekliğindeki <strong>Büyük Buzul Duvarı</strong>&#x27;nın (<code>THE ICE WALL</code>) iç yamacıydı. Yalnızca dört derin buzul fiyordu —kuzeyde <strong>Yılan Kapısı</strong> (<code>THE SERPENT&#x27;S GATE</code>), doğuda <strong>Leviathan Kapısı</strong> (<code>THE LEVIATHAN&#x27;S GATE</code>), güneybatıda <strong>Gözcü Kapısı</strong> (<code>THE SENTINEL&#x27;S GATE</code>) ve batı-kuzeybatıda <strong>Kaplan Kapısı</strong> (<code>THE TIGER&#x27;S GATE</code>)— bu aşılmaz buz surunu boydan boya delerek dış okyanusların tuzlu akıntılarını içeri taşır.</p>
+<p class="ch-p">Bu dört boğazdan dışarı çıkıldığı anda evrenin gerçek büyüklüğü zihinleri sarsar. Harita üzerinde eşit kalınlıkta görünmeleri sizi aldatmasın: bu atlas logaritmik bir projeksiyon kullanır. <strong>Birinci Halka</strong> (<code>0 → 20.000 km</code> yarıçap) bildiğimiz günümüz Dünyası&#x27;dır. <strong>İkinci Halka — Orta Dünya</strong> (<code>20.000 → 240.000 km</code>), on iki dev kıtası ve aylar süren açık deniz seferleriyle başlı başına devasa bir dünyadır. <strong>Üçüncü Halka — Yükseltilmiş Kuşak (<code>Amplified</code>)</strong> ise <code>240.000 → 8.500.000 km</code> boyunca uzanır; sıradan kalyonlarla ya da buharlı zırhlılarla bu kuşağın merkezine varmak tek bir insan ömrüne sığmaz. Bu yüzden büyük başkentler ve sınır kaleleri, <strong>Kızıl-Damar Alt-Boyutu</strong> (<code>1:32</code> uzay-katlama tünelleri) içinden yolu kısaltan anıtsal <strong>Boyutsal Katlama Kapıları</strong> inşa etmiştir; uzak seferler ancak bu kızıl kemerlerin arasından geçilerek yıllar yerine haftalara indirilebilir.</p>
+<p class="ch-p"><strong>Dördüncü Halka — Far Lands</strong> ise merkezden yaklaşık <strong><code>62.000.000 km</code></strong> uzaktadır. Özel <strong>Uzay-Büküm Sürgüleri</strong> ve yasaklı katlama röleleri olmadan oraya ulaşmak kuşaklar boyu süren <strong><code>40 ila 80 yıllık</code> (<code>onyıllar</code>)</strong> bir sefer gerektirir. Orta Dünya halkları, efsanelerde ve gökbilim arşivlerinde Far Lands&#x27;in gökyüzünü yaran delikli taş duvarını <em>evrenin mutlak sonu</em> olarak bilirler; <strong>ancak onun ötesinde (5. Halkadan 10. Halkaya kadar uzanan <code>62.000.000 → 210.000.000+ km</code> kuşaklarda) ne bulunduğunu insanlık bilmez.</strong> Bu atlasın dış halkaları, yalnızca karaya vuran mühürlü kara-kutu kayıtları, geri dönmüş tekil faz-sondaları ve kayıp kaşiflerin şifreli defterlerinden derlenmiş yasaklı bir kayıttır.</p>
+<h3 class="ch-h3">1.2. Tek-Nefes Yasası (Kalıcı Ölüm) ve Geri Dönüşsüzlük İlkesi</h3>
+<p class="ch-p">Buzul Duvarı&#x27;nın ötesindeki tüm halkalarda —İkinci Halka&#x27;nın krallıklarından Onuncu Halka&#x27;nın karanlık uçurumlarına kadar— varoluşu belirleyen en sert yasa <strong>Tek-Nefes Yasası</strong>&#x27;dır. Merkez Dünya&#x27;nın mitlerinde anlatılan yeniden doğuş ya da ikinci şans bu sularda geçmez: kalbi duran, Hiçlik&#x27;e düşen, yörünge bombardımanında buharlaşan ya da bir zindan tuzağında ezilen her fani, ardında yalnızca paslanan zırhını ve yarım kalmış seyir defterini bırakarak tarihten kalıcı olarak silinir.</p>
+<p class="ch-p">Tek-Nefes Yasası, Orta Dünya&#x27;nın bütün şehir mimarisini, diplomasisini ve savaş doktrinini kökünden biçimlendirmiştir. Tek bir keskin nişancı atışının ya da gizli bir mekanik tetikleyicinin koca bir hanedanı bitirebildiği bir dünyada hükümdarlar açık meydanlarda değil, mor-damarlı obsidyen mahzenlerin veya bulut sınırındaki gizli platformların ardında hüküm sürer. Şehirler yalnızca taş surlarla değil; uzay-yoğunluğu kilidi hendekleri, geri çekilebilir erimiş lav perdeleri, sahte başkent cepheleri ve rakibin iradesini rehin alan kuantum bağ-küreleriyle korunur.</p>
+<h3 class="ch-h3">1.3. Kuantum Bağ-Küreleri ve Manyetik Durgunluk Sütunları</h3>
+<p class="ch-p">Orta Dünya&#x27;nın siyasi tarihini değiştiren en korkunç icat ne barut ne de çeliktir; iyonize cıva-aether akışıyla çalışan <strong>Kuantum Bağ-Küreleri ve Durgunluk Sütunları</strong>&#x27;dır (<code>Stasis Chambers</code>). Bir yolcunun kanıyla eşlediği faz-küresi, yükselen manyetik kabarcıklı cam sütunlarda asılı tutulduğu sürece konumunu kilitli saklar. Sütunun ağzındaki elektromanyetik mühür kapağı tek bir kızıl-aether sinyaliyle kapandığı anda küre çöker; sahibi milyonlarca kilometre ötede, okyanus ortasında ya da kuşatma altındaki bir kalede olsa bile göz açıp kapayıncaya dek o karanlık odaya geri çekilir.</p>
+<p class="ch-p">Önceleri kaşiflerin boyutsal seferlerden sağ dönmek için kurduğu bu kurtarma düzenekleri, İkinci Çağ&#x27;da <strong>Görünmez Sendika</strong> tarafından tarihin en acımasız şantaj ağına dönüştürülmüştür. Kumtaşı çöllerinin altındaki meşaleli katakomplarda yüzlerce lonca liderinin ve komutanın bağ-küresi, dar su kemerleri boyunca yüzdürülerek duvara gömülü <strong>İnfaz Fırlatıcısı</strong>&#x27;na bağlanmıştır. İtaatsizlik eden bir komutanın adı okunduğunda tek bir şalter iner; kemerden fırlayan küre sahibini doğrudan bazalt tabanın altındaki Hiçlik yarığına çekerdi. Bugün bile Yedinci Halka&#x27;daki <strong>Sahipsiz Durgunluk İskelesi</strong>&#x27;nde (<code>ORPHAN STASIS PIER</code>), efendisi çoktan ölmüş yalnız bir küre kimsenin kapatmayacağı bir mühür kapağının altında sonsuza dek süzülmeye devam eder.</p>
+<h3 class="ch-h3">1.4. Uzay-Yoğunluğu Kilidi (Bilişsel Tekillik Hendekleri)</h3>
+<p class="ch-p">Orta Dünya ve Yükseltilmiş Kuşak&#x27;taki süper-hapishanelerin temel savunması fiziksel taş duvarlardan ziyade, yerel uzay-zamanın taşıma kapasitesini aşırı yükleyen <strong>Uzay-Yoğunluğu Kilidi</strong>&#x27;dir. Mimarlar binlerce rezonans kristalini, iç içe bükülmüş kuantum rün silindirlerini ve sıkıştırılmış ağır çekim çekirdeklerini tek bir dar yeraltı mahzenine gömdüklerinde, o noktanın çevresindeki uzay dokusu ağırlaşıp bükülür. Yaklaşan herhangi bir canlının duyuları anında kararır, pusulalar parçalanır ve zihin zamanın dışına savrulur.</p>
+<p class="ch-p">Kuzeybatı açıklarındaki <strong>Üç-Halkalı Mor-Obsidyen Zindanı</strong> (<code>TRIPLE-WARD PANOPTICON</code>), bu doktrinin zirvesidir: üç eşmerkezli surun arasındaki deniz hendekleri görünürde sakin kanallardır, ancak gizli kızıl-aether bobinleri devreye girdiğinde hendek tabanındaki ağır çekim silindirleri yukarı yükselir ve ada yaklaşılamaz bir bilişsel uçuruma dönüşür. Bu tür bir kilidi aşmanın tek yolu kaba kuvvet değil, gerilim sınırlarını dışarıdan inceleyip yükü parça parça tahliye eden cerrahi faz-boşaltım tünelleridir.</p>
+<h3 class="ch-h3">1.5. Uzay-Dokusu Çözülmesinin Beş Basamağı: 3. Halkadan 10. Halkaya</h3>
+<p class="ch-p">Dış halkalardaki coğrafi anomaliler rastgele büyüler değil, evrenin geometrik dokusunun merkezden uzaklaştıkça geçirdiği beş ardışık fiziksel kırılma evresidir:</p>
+<p class="ch-p">1. <strong>Dikey Genlik Patlaması (3. Halka — <code>R = 0.272 → 0.360</code>, Amplified):</strong> Sınır Sıradağları aşıldığında yerçekimi-kabuk dengesi kopar. Dağlar deniz seviyesinden tek nefeste stratosfer tavanına (<code>12.000 m</code>) yükselir; terakota yaylalar köklerinden koparak gökyüzünde asılı kalır ve altlarındaki sıcak denizi koyu gölgelerle dondurur. Kuşağın dış kıyılarında kıtalar ve nehirler cetvelle kesilmiş gibi düz faz-kayması fayları halinde yana kaymaya başlar.</p>
+<p class="ch-p">2. <strong>Altmış İki Milyon Kilometrelik Mutlak Ufuk (4. Halka — <code>R = 0.360 → 0.412</code>, Klasik Far Lands):</strong> Evrensel uzay-dokusu harmoniklerinin eşiği aşmasıyla dört ana yönde bazalt kabuk tabanından stratosfer tavanına yükselen, içi su basmış sonsuz balpeteği tünelleriyle delik deşik yekpare bir taş-yosun duvarı dikilir. İki eksenin aynı anda kırıldığı <code>45°</code>&#x27;lik dört köşede ise duvar yerini üst üste binmiş altı devasa yatay kara tabakasına (<strong>Altı-Katlı Köşe Yığınları</strong>) bırakır. Bu eşikte alt-uzay cep kovanları içindekileri boşaltıp silinir; plazma itki kapsülleri ateşlenmez olur.</p>
+<p class="ch-p">3. <strong>Toprak-Ayrışması, Dikey Monolitler ve Zaman Yankıları (5. Halka — <code>R = 0.412 → 0.478</code>, Far Far Lands):</strong> Duvarın hemen arkasında —insanlığın hiç bilmediği topraklarda— arazi derin bir kobalt okyanusuna çöker ve sündürülmüş <strong>Şerit Kıtalar</strong> ile <strong>Örülü Sinüs Yarımadaları</strong> uzanır. Yamaçları cetvel-düzü gri çakıl kuşakları keser; çekim-dengesi noktasında ise okyanustan bıçak gibi dik on beş <strong>Dikey Monolit Platosu</strong> yükselir. Nedensellik yorulur: eski şehirlerin yarı saydam <strong>Zaman Yankıları</strong>, aynı günü sessizce tekrarlar.</p>
+<p class="ch-p">4. <strong>Tek-Eksen Düzleşmesi ve Kuantum Uzay-Adımı Ayrışması (6. Halka — <code>R = 0.478 → 0.536</code>, Farther Lands):</strong> Tek eksende kilitlenen yeryüzü, cetvelle çizilmiş dümdüz taş-kum geçitlerine dönüşür; bu geçitlere kurulan mekanizmalar uzay tekrarıyla yan yana yüze kadar kopyalanır. Bir adım ötede uzay dokusunun kendisi çizgiler halinde kopar: önce paralel <strong>Barkod Şeritleri</strong>, ardından enine yarılmış <strong>Tarak Yarımadaları</strong> ve boşlukta asılı siyah <strong>Taban-Kayası Dişleri</strong> oluşur. Kuşağın sonunda bütün okyanus 360 derecelik görkemli bir çağlayan halinde İç Hiçlik&#x27;e dökülür.</p>
+<p class="ch-p">5. <strong>Büyük Dış Hiçlik ve Öklid-Dışı Bozuk Yaratılış (7.–10. Halkalar — <code>R = 0.536 → 1.414</code>):</strong> Yedinci Halka&#x27;nın <strong>İç Hiçlik</strong> uçurumu ile Sekizinci Halka&#x27;daki yüzen beyaz kuvars ve altın metropol <strong>Ouroboria</strong> geride bırakıldığında, harita yarıçapının tam dörtte birini yutan <strong>Büyük Dış Hiçlik</strong> (<code>R = 0.636 → 0.886</code>) başlar. Burada yön çizgileri kopuk yaylara ve <strong>Tanımsız Boşluk Tekilliklerine</strong> ayrışır. Onuncu Halka&#x27;nın dokuz dev ufuk diyarında ise Öklid geometrisi çöker: logaritmik sarmal kıtalar, kızıl-damar alt-boyut kemerleri, ışığı yutan rün-damarlı kumaş çölleri, ters şelaleli asılı anti-okyanuslar, taşlaşmış dev ellerle dolu derin yarıklar ve tüm halkaların altındaki <strong>Derin Ocak</strong>&#x27;a inen sarmal merdivenler evrenin son sınırını mühürler.</p>
+<hr class="lore-hr" />
+<h2 class="ch-h2">Bölüm II — Yedi Büyük Tarih Çağı: Orta Dünya&#x27;dan Derin Ocak&#x27;a Yan Evren Kronikleri</h2>
+<h3 class="ch-h3">2.1. Birinci Çağ — Buzul Kapılarının Açılışı, Beş Kamufle Harika ve Yörünge Camlaşması</h3>
+<p class="ch-p">Buzul Duvarı&#x27;nın dört fiyort kapısından çıkan ilk öncü filolar, İkinci Halka&#x27;nın uçsuz bucaksız iç denizlerine ulaştıklarında on iki bakir kıtayla karşılaştı. Kuzeydeki ılıman <strong>Aurelia</strong> ovalarında ilk ocaklar yakılırken, doğudaki <strong>Heliopolis</strong> kumullarında kervan ve manyetik ray hatları çizildi. Ancak erken dönemin en parlak beş başmimarı, yeraltında maddeyi çoğaltan yasaklı <strong>Gerçeklik-Baskılayıcı</strong> reaktörler kurmaya girişti. Bu makineleri rakip krallıklardan saklamak için yeryüzüne yalnızca estetik birer anıt gibi görünen <strong>Beş Kamufle Harika</strong> inşa ettiler: güney savanlarında bulutlara asılı <strong>Asma Savan Bahçeleri</strong>, doğu çölünde sekiz bazalt çakal heykelinin beklediği <strong>Sekiz-Çakallı Altın Piramit</strong>, batı kayalıklarında rüzgâra eğilmiş <strong>Pelerinli Bilge Heykeli</strong>, güneydoğu sazlıklarında parlayan <strong>Fenerli Bataklık Konağı</strong> ve kuzey buzullarında yükselen <strong>Donmuş Sütun Sarayı</strong>.</p>
+<p class="ch-p">Sır, Altın Piramit&#x27;in altındaki ayna-küp reaktörünün yerel zamanı ağırlaştırmasıyla açığa çıktı. Altı-onlarca yıl sürecek uzak seferleri aşabilen ilk öncü astronom loncası, bu beş reaktörün gezegen dokusunu yırtacağından korkarak tarihin ilk yörünge bombardımanını ateşledi. Gökyüzünden dikey inen plazma-barut sütunları Beş Harika&#x27;nın üçünü kraterlere gömdü; batıdaki Üçüncü Halka açıklarında denize düşen sapmış atışlar ise kumu eriterek <strong>Vitrifia</strong> (<code>ATOLLS OF ORBITAL GLASS</code>) adı verilen dört kusursuz cam krater atolünü yarattı.</p>
+<h3 class="ch-h3">2.2. İkinci Çağ — Görünmez Sendika, Dört-Diskli Çukur ve Kumtaşı Katakompları</h3>
+<p class="ch-p">Yörünge yıkımının yarattığı otorite boşluğunda, açıkça taç giymek yerine gölgelerden hüküm süren <strong>Görünmez Sendika</strong> yükseldi. Merkezlerini <strong>Verdict Mesa</strong>&#x27;nın batı yaylasında, derin bazalt kabuk tabanına kadar oyulmuş silindirik bir uçurum olan <strong>Dört-Diskli Katman Çukuru</strong>&#x27;na (<code>THE TIERED ABYSS</code>) kurdular. Dört dev taş payandanın boşlukta taşıdığı dört yatay halka-disk, Sendika&#x27;nın katı kast piramidini simgeliyordu: en üstteki paslı bakır halkada sokak muhbirleri, ikinci gümüş halkada vergi tahsildarları, üçüncü altın halkada zırhlı infazcılar, en dipteki karanlık bazalt diskte ise isimleri yalnızca tek bir baş harfle anılan maskeli konsey üyeleri toplanırdı.</p>
+<p class="ch-p">Sendika&#x27;nın gerçek gücü iki tekelden geliyordu: birincisi, Orta Dünya&#x27;daki tüm bakır-tüf <strong>Kadim Reaktör Mahzenleri</strong>&#x27;ni sistemli biçimde parçalayıp ağır çekim çekirdeklerini yalnızca kendi kasalarında saklamaları (yalnızca efsanevi dış çöldeki <strong>Son Reaktör Kumulu</strong> bu yıkımdan kurtulabilmiştir); ikincisi ise doğu çöllerinin altındaki <strong>Kumtaşı Katakompları ve Kuantum Bağ-Küre Kemeri</strong>&#x27;ydi. Alevli huş mangallarıyla aydınlanan bu yeraltı koridorlarında yüzlerce esirin bağ-küresi cıva-su oluklarında yüzdürülüyor, en küçük itaatsizlikte duvara gömülü fırlatıcıyla Hiçlik yarığına çekiliyordu. Saltanat, genç bir suikastçının <strong>Sarmaşıklı Şelale</strong> (<code>VINE-VEIL FALLS</code>) ardındaki şifreli mağaradan ve yaylı tuzaktan sağ çıkıp katakompların ana su bendini patlatmasıyla tek bir gecede çöktü.</p>
+<h3 class="ch-h3">2.3. Üçüncü Çağ — Büyük Kıtlık Kışı, Kaçakçı Boğazı ve Hava Gemileri İç Savaşı</h3>
+<p class="ch-p">Sendika&#x27;nın çöküşünü izleyen barış umudu, Orta Dünya&#x27;nın gıda ambarı <strong>Brinewatch</strong> üzerindeki iktidar kavgasıyla yerle bir oldu. Kıtaların tahıl ve balık arzının yüzde seksenini tek başına sağlayan Brinewatch deltası, 360 derece döner savunma feneriyle korunuyordu. Yeni kurulan <strong>Taç Koalisyonu</strong>&#x27;na karşı ayaklanan <strong>Buhar-Çark İsyancıları</strong>, başkenti kılıçla değil açlıkla teslim almak için tarihin en acımasız ablukasını başlattı: tüm buğday terasları yakıldı (<strong>Büyük Çiftlik Savaşı</strong>), tahıl gemileri batırıldı ve komutanlar düşürülen her muhafız başına ağır gümüş ödül dağıttı.</p>
+<p class="ch-p">Ablukanın en karanlık gecesinde, otuz saniyelik yıldırım baskını sırasında genç bir denizci son iki tohum ustasını Brinewatch Feneri&#x27;nin en tepesindeki cam ışık kubbesine gizleyerek kıtaların tarım soyunu mutlak yok oluştan kurtardı; kaçak erzak sandıkları ise <strong>Kaçakçı Boğazı Köprüsü</strong>&#x27;nün altındaki karanlık su kemerlerinden <strong>Yunus-Akıntısı Deniz Otoyolu</strong> boyunca <strong>Virelia</strong>&#x27;ya taşındı. Savaşın kırılma anı ise tam bir trajediydi: <strong>Brasshaven</strong> semalarında barış görüşmesine giden iki müttefik kolordunun üzerinde beliren meçhul bir keşif zeplini, aşağıya ardı ardına yangın varilleri bıraktı. İki ordu birbirine saldırdı; yarımadanın yarısı harabeye dönerken vurulan dev hava gemisi sığ mercan kayalıklarına çakıldı.</p>
+<h3 class="ch-h3">2.4. Dördüncü Çağ — Çifte-Araf: Ejder-Çenesi Lav Zindanı ve Üç-Halkalı Obsidyen Firarı</h3>
+<p class="ch-p">İç savaşın galipleri, esir düşen muhalifleri ve tehlikeli ustaları Tek-Nefes Yasası&#x27;nı bizzat çiğnemeden etkisiz bırakmak için süper-zindanlar çağı başlattı. Güneydoğudaki volkanik <strong>Pyroclast</strong> kalderasında iki katmanlı bir dehşet inşa edildi: üstte kaynayan lav denizinin ortasından yükselen bazalt <strong>Ejder-Çenesi Lav Zindanı</strong> (<code>DRAGON-JAW PENITENTIARY</code>) ve hemen bitişiğindeki <strong>Antik Cüruf Ocakları</strong>. Mahkûmlar burada bir yandan <strong>Kül-Loncası Karaborsacıları</strong>&#x27;nın yürüttüğü yeraltı pazarında hayatta kalmaya çalışır, bir yandan da <em>&quot;bin cüruf toplayan özgür kalır&quot;</em> yalanıyla kazma sallardı. Çıkış kapısının aslında dipsiz bir Hiçlik kuyusu olduğu anlaşıldığında, bin madenci tahta iskele kalaslarından sandallar çatıp boşluk uçurumuna atlayarak tarihin en cüretkâr toplu firarını gerçekleştirdi.</p>
+<p class="ch-p">Aynı dönemde Kuzeybatı denizinde yükselen <strong>Üç-Halkalı Mor-Obsidyen Zindanı</strong>&#x27;na (<code>TRIPLE-WARD PANOPTICON</code>) kapatılan başstratejist, uzay-yoğunluğu kilidi hendekleriyle dünyadan tamamen koparıldı. Ne var ki mahkûm, havalandırma avlusundaki soluk taş karoları yüksekten okunacak bir Mors şifresi gibi dizerek gökyüzünden geçen müttefikine gizli bir mesaj iletti; dışarıdan sürülen manyetik ray katarı ve önceden saklanmış durgunluk düzeneğiyle imkânsız sayılan üç halkalı mühür kırıldı.</p>
+<h3 class="ch-h3">2.5. Beşinci Çağ — Çalıntı-Tahıl Ambarı İhaneti, Üç Cepheli Ufuk Savaşı ve Yörünge Bataryaları</h3>
+<p class="ch-p">Kıtlığın hâlâ sürdüğü yıllarda <strong>Pyroclast</strong>&#x27;ın Bazalt Hükümdarı müttefiklerine kendi halkının da açlıktan kırıldığını söylüyordu. Ancak <strong>Magma Kalesi</strong>&#x27;nin mühürlü mahzen kapısı kırıldığında korkunç gerçek ortaya çıktı: tavana kadar yığılmış binlerce çuval çalıntı altın buğday! Sırrı açığa çıkan hükümdar, en sadık çocukluk dostunu çuvalların önünde infaz ederek <em>&quot;Sadakat yalnızca hayal gücünün bir ürünüdür&quot;</em> sözünü tarihe kazıdı ve barış elçisi olarak gelen İkinci Kral&#x27;ı çekim-çekirdekli fırtına çekiciyle ezdi.</p>
+<p class="ch-p">Bu cinayet Orta Dünya&#x27;yı aşan <strong>Üç Cepheli Ufuk Savaşı</strong>&#x27;nı ateşledi. Kuzeyde <strong>Altı-Gün Savaşı Amfitiyatrosu</strong>&#x27;nda iki bin beş yüz kişilik Nizam Ordusu dört eski düşmanın ittifakıyla durdurulurken, güneyde <strong>Virelia</strong>&#x27;nın çifte obsidyen surları önünde iki yüz <strong>Kör Yeraltı Devi</strong> gökyüzü iskelelerinden aynı anda bırakıldı ve cep tipi frekans tetikleyicileriyle anlık lejyon-çağırma düzenekleri devreye sokuldu. Savaşın son sözünü ise yalnızca boyutsal katlama röleleriyle ulaşılabilen <strong>Yüz-Namlulu Tekrarlayan Yörünge Bataryası</strong> söyledi: uzay tekrarıyla yan yana yüze kadar kopyalanmış dev toplar, kıtalararası darbelerle zorba kalelerini susturdu.</p>
+<h3 class="ch-h3">2.6. Altıncı Çağ — Kaybolan Yüz Elli Dokuz Binler ve Ouroboria&#x27;nın Altın Akropolü</h3>
+<p class="ch-p">Savaşların dumanı dağıldığında daha sinsi bir felaket fark edildi: Orta Dünya&#x27;daki şehirlerden, limanlardan ve sınır karakollarından toplam yüz elli dokuz bin kişi ardında tek bir kan izi bırakmadan buharlaşıp kaybolmuştu. Gerçeğin izini süren kaşifler, normal koşullarda bir insan ömrüne sığmayacak mesafeleri yasaklı uzay-büküm sürgüleriyle aşarak <strong>İç Hiçlik</strong> uçurumuna ve insanlığın varlığından bile habersiz olduğu <strong>Sekizinci Halka&#x27;ya — Ouroboria: İlk Mimarların Altın Akropolü</strong>&#x27;ne ulaştılar.</p>
+<p class="ch-p">Hiçlik&#x27;in üzerinde beş teras halinde yükselen beyaz kuvars, kalsit, akuamarin-kuvars ve som altın çatılı bu yüzen metropolün kuzeydoğusundaki <strong>Boşluk-Korosu Üç-Halkalı Kalesi</strong>&#x27;nde (<code>HOLLOW-CHOIR CITADEL</code>), kaybolan yüz elli dokuz bin askerin iradelerinin tek bir <strong>Kayboluş Mührü</strong> ile bağlanıp taş-demir bir <strong>Kafatası Hava Gemisi</strong> emrinde toplandığı ortaya çıktı. Siliniş Ordusu&#x27;nun yörünge silahları Ouroboria&#x27;yı hedef aldığında, Akropol&#x27;ün Baş Mimarı üç yüz on yedi graviton çekicini lav kazanlarında eritti, paha biçilmez mahzenleri kimsenin eline geçmesin diye bizzat uçurdu ve batı kanadındaki yüksek duvarlı <strong>Surlu İlkçağ Avlusu</strong>&#x27;nun kapısını mühürleyerek son gezgine yalnızca <strong>Derin Ocak Pusulası</strong>&#x27;nı bıraktı.</p>
+<h3 class="ch-h3">2.7. Yedinci Çağ — Sarmaşık Geçidi, Sahte-Ocak Girdabı ve Derin Ocak&#x27;ın Sonsuz Merdiveni</h3>
+<p class="ch-p">Derin Ocak Pusulası&#x27;nın ibresi, Ouroboria&#x27;nın ardındaki uçsuz bucaksız <strong>Büyük Dış Hiçlik</strong>&#x27;i (<code>R = 0.636 → 0.886</code>) gösteriyordu. İki ayrı sefer kolu, güney akropolünden dış boşluğa kıvrılan yeşil <strong>Sarmaşık Geçidi</strong> boyunca ilerledi; karşılıklı dizilmiş <strong>On Altın Şövalye Heykeli</strong>&#x27;nin arasından geçerek mor-turkuaz ışıklı dev usturlap halkasına —<strong>Sahte-Ocak Yıldız Girdabı</strong>&#x27;na— ulaştı.</p>
+<p class="ch-p">Girdaptan geçenler aradıkları ocağa değil, Onuncu Halka&#x27;nın kendi üzerine kapanan Öklid-dışı dokuz bozuk ufuk diyarına savruldular: kızıl-damar alt-boyut kemerleri, batık kiklop sütunlarının yankılı tapınağı, gökten bakan devasa gözlerin altında rünlü sarmal köprüler, ışığı yutan kumaş çölleri, anıları fısıldayan kar ormanı, sığ bataklıklardaki batık çatılar üzerinde yükselen terakota viyadükler ve taşlaşmış binlerce elin yükseldiği uçurumlar. Güneydoğu köşesindeki <strong>Derin-Ocak Sonsuz Merdiveni</strong>&#x27;nin en dip karanlığında yanan <strong>Derin Ocak</strong>, ona ulaşan son yolcuya fetih silahı değil, kırılan dünyayı onaracak tek cevheri dövdü.</p>
+<hr class="lore-hr" />
+<h2 class="ch-h2">Bölüm III — Büyük Güçler, Zırh-İşlemesi Armaları, Uzay-Büküm Mühendisliği ve Gizemli Şahsiyetler</h2>
+<h3 class="ch-h3">3.1. Zırh-İşlemesi Heraldik Sistemi ve Lonca Nişanları</h3>
+<p class="ch-p">Tek-Nefes Yasası altında miğferlerin ardındaki yüzler seçilemediğinden, On Ufuk uygarlıklarında bir savaşçının hangi doktrine, hangi kuşak seferine veya hangi yeraltı yemine bağlı olduğu zırh plakalarına kakılan maden işlemeleriyle okunur:</p>
+<div class="table-wrap thin-scroll"><table class="lore-table"><thead><tr><th>Lonca / Kuşak Gücü</th><th>Zırh Tabanı ve Kakma Madeni</th><th>İşleme Deseni (Arma)</th><th>Tarihsel Doktrin ve Sorumluluk Alanı</th></tr></thead><tbody><tr><td><strong>Taç-Ocak Muhafızları (Aurelia)</strong></td><td>Kararmış Çelik üzeri <strong>Som Altın</strong></td><td><em>Hükümdar Tacı ve Çift Burç Şeridi</em></td><td>Birinci ve İkinci Halka geçitleri, kraliyet karayolları ve Altı-Gün Amfitiyatrosu nizamı.</td></tr><tr><td><strong>Görünmez Sendika Konseyi</strong></td><td>Koyu Bazalt Zırh üzeri <strong>Kızıl-Aether &amp; Ametist</strong></td><td><em>Dört Eşmerkezli Halka-Disk ve Tek Harf Mührü</em></td><td>Dört-Diskli Katman Çukuru hiyerarşisi, kuantum bağ-küresi kemerleri ve reaktör tekeli.</td></tr><tr><td><strong>Elli-Ray Demiryolu Loncası (Heliopolis)</strong></td><td>Parlak Demir üzeri <strong>Zümrüt &amp; Bakır</strong></td><td><em>Paralel Manyetik Ray ve İkiz Aslan Kabartması</em></td><td>Kıtalararası manyetik ray viyadükleri, gümrük kervansarayları ve yeraltı pazarları.</td></tr><tr><td><strong>Buhar-Çark ve Gök-Tersanesi (Brasshaven)</strong></td><td>Oksitli Bakır üzeri <strong>Kuvars &amp; Lapis</strong></td><td><em>Sekiz Dişli Çark ve Zeplin Omurgası</em></td><td>Kızıl-aether otomasyonları, zırhlı dretnot tersaneleri ve boyutsal katlama kazanları.</td></tr><tr><td><strong>Özgür Deniz ve Yunus-Akıntısı Filosu</strong></td><td>Akuamarin-Kuvars üzeri <strong>Turkuaz Mercan</strong></td><td><em>Birbirine Bağlı Üç Kayık ve Yunus İzi</em></td><td>Pelagia mercan boğazları, dört saatlik yeraltı kriyo-buz kanalı ve kıtlık kaçakçılığı.</td></tr><tr><td><strong>İlk Mimarlar Nöbeti (Ouroboria)</strong></td><td>Beyaz Kuvars Plaka üzeri <strong>Yanmış Altın</strong></td><td><em>Kuyruğunu Isıran Yılan Halkası</em></td><td>Sekizinci Halka yüzen akropolü, tohum kubbeleri ve Surlu İlkçağ Avlusu muhafızlığı.</td></tr><tr><td><strong>Boşluk-Korosu Lejyonları</strong></td><td>Gölgeli Obsidyen üzeri <strong>Soluk Camgöbeği</strong></td><td><em>Kırık Kafatası ve Kayboluş Zinciri</em></td><td>Kayboluş Mührü ile iradesi bağlanmış yüz elli dokuz binlik garnizon ve Kafatası Hava Gemisi.</td></tr><tr><td><strong>Bilginler ve Harita Cemiyeti (Scholia)</strong></td><td>Kalsit Gri üzeri <strong>Ametist &amp; Bakır</strong></td><td><em>Beş Kuleli Usturlap ve Denge Çemberi</em></td><td>Uzay-doku kırılma kayıtları, alt-boyut rotaları ve yasaklı kara-kutu arşivleri.</td></tr></tbody></table></div>
+<h3 class="ch-h3">3.2. Kıtalararası Süper-Silahlar ve Boyutsal Ulaşım Mühendisliği</h3>
+<p class="ch-p">1. <strong>Boyutsal Katlama Kapıları (<code>Kızıl-Damar Alt-Boyutu</code>, <code>1:32</code> Kısayol Ağı):</strong> Üçüncü Halka (<code>Amplified</code>) ve Dördüncü Halka (<code>Far Lands</code>) normal denizcilikle onyıllar gerektirdiğinden, Orta Dünya&#x27;nın stratejik başkentlerinde yüksek enerjili bazalt kemerlerden oluşan Boyutsal Katlama Kapıları yükselir. Bu kapılar gezgini kızıl-damar alt-boyutundaki köprü-koridorlara indirerek milyonlarca kilometreyi haftalara sığdırır.</p>
+<p class="ch-p">2. <strong>Yüz-Namlulu Tekrarlayan Yörünge Bataryası ve Zaman-Büküm Kulesi (<code>6. Halka, R = 0.505, θ = +91.7°</code>):</strong> Tek eksende kilitlenen uzay dokusu yüzünden yan yana seksen ila yüz kez kopyalanmış dev plazma-barut topu dizisidir. Yanındaki yerel zaman-büküm kulesi, atış saat vuruşlarını katlayarak saniyeler içinde iç halkalardaki kaleleri camlaştırabilir.</p>
+<p class="ch-p">3. <strong>İki-Yüz Kör-Dev İndirme İskelesi ve Frekans-Tetikli Lejyon Çağrısı (<code>2. Halka, Virelia &amp; Karstheim</code>):</strong> Karstheim&#x27;ın altındaki antik duyu-şehri harabesinden ses yalıtımlı yün kanallarla yukarı taşınan iki yüz <strong>Kör Yeraltı Devi</strong>, kuşatma anında gökyüzü iskelelerinden bırakılır; cep tipi frekans tetikleyicisi ise yüzlerce kuantum bağ-küresini aynı salisede indirerek boş bir ovada tam donanımlı bir zırhlı ordu belirtebilir.</p>
+<p class="ch-p">4. <strong>Bin-Metrelik Dikey Hava-Fırlatıcı ve Lav Perdeleri (<code>2. Halka, Aurelia-Brasshaven Sınırı</code>):</strong> Gölge suikast loncasının yeraltı karargâhı, basınçlı aether bacasıyla insanı bulut üstüne fırlatan dikey kuleye, tüm pencereleri erimiş lav şelalesiyle örten gizlilik perdesine ve şifreli parşömenleri kıtalar altına taşıyan pnömatik su borularına sahiptir.</p>
+<p class="ch-p">5. <strong>Dört-Saatlik Yeraltı Kriyo-Buz Kanalı ve Yunus-Akıntısı Deniz Otoyolu (<code>2. Halka</code>):</strong> Karstheim&#x27;ın oyuk buz dağından başlayıp okyanus tabanının altından Pelagia ve Virelia&#x27;ya uzanan sıkıştırılmış buz tünelinde aerodinamik kızak-tekneler fırtına hızında kayar; açık denizde ise fenerli şamandıra koridorları kalyon hızını üç katına çıkarır.</p>
+<hr class="lore-hr" />
+    </section>
+
+    <section id="fihrist">
+      <h2 class="ch-h2">Bölüm IV — Halka Halka 635 Coğrafi Nokta, Harabe, Şehir ve Gerçek Dünya Fihristi</h2>
+      <div id="ringsMount"></div>
+    </section>
+  </main>
+
+  <script src="./gazetteer_data.js?v=901"></script>
+  <script>
+    (() => {
+      const data = window.GAZETTEER_DATA || window.TEN_HORIZONS_GAZETTEER;
+      if (!data) return;
+      const esc = (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+      const fMount = document.getElementById("figuresMount");
+      for (const f of (data.mysterious_figures || [])) {
+        const c = document.createElement("article");
+        const isFam = f.status_type === "famous_vanished";
+        c.className = "poi-card " + (isFam ? "famous-card" : "enigma-card");
+        const cluesHtml = (f.rumor_clues || []).map((cl, idx) => `
+          <a class="btn" style="font-size:11.5px;justify-content:space-between;" href="./#char=${encodeURIComponent(f.id)}&poi=${encodeURIComponent(cl.poi_id)}&z=920">
+            <span>İpucu ${idx+1}: ${esc(cl.building_name_tr)}</span><span>→</span>
+          </a>`).join("");
+        c.innerHTML = `
+          <div>
+            <div class="poi-sub" style="color:${isFam ? "var(--brass)" : "var(--cyan)"};">${isFam ? "ÜNLÜ KAYIP" : "HİÇ DUYULMAMIŞ"} · ${esc(f.era_tr || "Bilinmiyor")}</div>
+            <h4>${esc(f.name_tr)}</h4>
+            <div class="poi-sub">${esc(f.epithet_tr)}</div>
+            <p class="poi-story">${esc(f.legend_tr)}</p>
+            <div class="poi-sub" style="margin-top:6px;color:var(--cyan);">Son İz: ${esc(f.known_region_tr)}</div>
+          </div>
+          <div class="clue-row">${cluesHtml}</div>`;
+        fMount.appendChild(c);
+      }
+
+      const mount = document.getElementById("ringsMount");
+      for (const rm of data.rings) {
+        const entries = data.entries.filter((e) => e.ring === rm.ring);
+        const core = entries.filter((e) => !e.is_secondary_city && !e.is_earth_city);
+        const extra = entries.filter((e) => e.is_secondary_city || e.is_earth_city);
+        const sec = document.createElement("section");
+        sec.className = "ring-section";
+        sec.innerHTML = `
+          <div class="ring-ribbon">
+            <div class="poi-sub">R = ${rm.r_in.toFixed(3)} → ${rm.r_out.toFixed(3)} · ${esc(rm.scale_km_range || "")} · ${entries.length} Nokta</div>
+            <h3>${esc(rm.name_tr)}</h3>
+            <p style="margin:0;font-size:13.5px;color:#d8e4f2;">${esc(rm.essay_tr || rm.summary_tr)}</p>
+          </div>
+          <div class="poi-grid" id="rg_${rm.ring}"></div>
+        `;
+        mount.appendChild(sec);
+        const grid = sec.querySelector(`#rg_${rm.ring}`);
+        for (const e of core.concat(extra.filter((_, idx) => idx < 60))) {
+          const card = document.createElement("article");
+          card.className = "poi-card";
+          const zTarget = e.urban_class === "collapsed_ruin" ? "&z=220" : (e.urban_class ? "&z=320" : "");
+          card.innerHTML = `
+            <div>
+              <div class="poi-sub">${esc(e.label_en)} · (R=${e.r_norm.toFixed(3)}, θ=${e.theta_deg.toFixed(1)}°)</div>
+              <h4>${esc(e.name_tr)}</h4>
+              <div class="poi-sub" style="color:var(--cyan);">${esc(e.biome)}</div>
+              <p class="poi-story">${esc(e.story_tr)}</p>
+            </div>
+            <div>
+              <a class="btn" href="./#poi=${encodeURIComponent(e.id)}${zTarget}">Haritada Yakınlaştır →</a>
+            </div>`;
+          grid.appendChild(card);
+        }
+        if (extra.length > 60) {
+          const note = document.createElement("div");
+          note.className = "poi-sub";
+          note.style.padding = "12px";
+          note.textContent = `+${extra.length - 60} ek şehir/istasyon canlı haritada aranabilir ve yakınlaştırılarak gezilebilir.`;
+          grid.appendChild(note);
+        }
+      }
+
+      if (!CSS.supports("container-type", "scroll-state")) {
+        const bar = document.querySelector(".topbar");
+        let lastY = window.scrollY;
+        window.addEventListener("scroll", () => {
+          const maxY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+          const y = Math.max(0, Math.min(window.scrollY, maxY));
+          if (y === lastY) return;
+          if (bar) bar.classList.toggle("is-hidden", y > lastY && y > bar.offsetHeight + 16);
+          lastY = y;
+        }, { passive: true });
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Rendered map tiles & giant binary masters stay on the live server (hyrulle.com.tr/map)
+*.webp
+*.png
+*.jpg
+*.jpeg
+*.tar
+*.tar.gz
+*.zip
+__pycache__/
+*.pyc
+.DS_Store
+tmp_*

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#07111f" />
+  <title>On Ufuk Ötesi · Beyond The Ten Horizons — Kadim Dünya Atlası</title>
+  <meta name="description" content="On eşmerkezli halkalı etkileşimli kadim dünya atlası: Günümüz Dünyası, Vahşi Orta Dünya ormanları, 52 doğal iç göl, 48 yıkılmış harabe şehir, Uzatılmış Far Lands, Ouroboria, Büyük Dış Hiçlik ve 30 gizemli şahsiyet." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="On Ufuk Ötesi · Beyond The Ten Horizons — Kadim Dünya Atlası" />
+  <meta property="og:description" content="On eşmerkezli halka, kadim ormanlar, 52 doğal iç göl, 48 yıkılmış harabe şehir, keskin mimari Far Lands, dev yaratık iskeletleri ve 30 gizemli şahsiyet." />
+  <meta property="og:image" content="https://hyrulle.com.tr/map/public/Beyond_The_Ten_Horizons_4K.jpg?v=901" />
+  <meta property="og:url" content="https://hyrulle.com.tr/map/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2307152b' stroke='%23e8d97c' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%2367d4ea' stroke-width='1.8' stroke-dasharray='4 3'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%231b5e9e' stroke='%23e8d97c' stroke-width='1.6'/%3E%3Cpolygon points='32,7 36,28 32,24 28,28' fill='%23e8d97c'/%3E%3C/svg%3E" />
+  <script>
+    if (window.location.pathname.endsWith("/map")) {
+      window.location.replace(window.location.pathname + "/" + window.location.search + window.location.hash);
+    }
+  </script>
+  <link rel="stylesheet" href="./styles.css?v=711" />
+</head>
+<body>
+  <div class="atlas-shell">
+    <main class="atlas-stage">
+      <canvas id="mapCanvas" aria-label="On Ufuk Ötesi etkileşimli kadim dünya atlası"></canvas>
+
+      <!-- Minimal Floating Top HUD (Map-first, 95%+ open viewport) -->
+      <header class="floating-hud" aria-label="Harita kontrolleri">
+        <div class="hud-left">
+          <button id="btnToggleDrawer" class="glass-pill crest-trigger" type="button" aria-expanded="false" aria-controls="explorerDrawer" aria-label="Fihrist ve arama çekmecesini aç" title="Fihrist ve gizemli şahsiyetleri aç">
+            <span class="crest-medallion" aria-hidden="true"></span>
+            <span class="crest-copy">
+              <strong class="crest-title">ON UFUK ÖTESİ</strong>
+              <span class="crest-sub">Keşfet</span>
+            </span>
+            <svg class="ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="8.8" cy="8.8" r="5.6" />
+              <path d="M13.2 13.2L17 17" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+
+        <div id="breadcrumbBar" class="breadcrumb-bar" aria-live="polite">Evren (1–10) · Yakınlaştırarak şehirleri ve yapıları keşfedin</div>
+
+        <div class="hud-right">
+          <div class="glass-group" role="toolbar" aria-label="Hızlı harita araçları">
+            <button id="btnToggleLabels" class="hud-btn active" type="button" aria-label="Harita yazılarını aç veya kapat" title="Harita üzerindeki tüm yazıları aç/kapat" aria-pressed="true">
+              <svg class="ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <path d="M4 5.5h12M10 5.5v9.5M7.2 15h5.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span class="lbl">Yazılar</span>
+            </button>
+
+            <button id="btnRingsPopover" class="hud-btn" type="button" popovertarget="ringsPopover" aria-label="On eşmerkezli halka seçici" title="On eşmerkezli halka arasında geçiş yap">
+              <svg class="ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <circle cx="10" cy="10" r="7.2" />
+                <circle cx="10" cy="10" r="3.8" />
+                <circle cx="10" cy="10" r="1.2" fill="currentColor" />
+              </svg>
+              <span class="lbl hide-xs">Halkalar</span>
+            </button>
+
+            <button id="btnToolsPopover" class="hud-btn" type="button" popovertarget="toolsPopover" aria-label="Araçlar ve sayfalar menüsü" title="Ölçer, Ufuk Sisi, Külliyat ve Katmanlar">
+              <svg class="ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M3.5 6h13M3.5 10h13M3.5 14h13" stroke-linecap="round" />
+              </svg>
+              <span class="lbl hide-sm">Menü</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- On-Demand Popover: 10 Concentric Rings Quick-Jump -->
+      <nav id="ringsPopover" class="atlas-popover rings-popover thin-scroll" popover="auto" aria-label="On Eşmerkezli Halka Hızlı Geçiş">
+        <div class="popover-head">
+          <strong>On Eşmerkezli Halka</strong>
+          <span>Hızlı Odak</span>
+        </div>
+        <div class="rings-grid">
+          <button class="ring-pill active" data-ring="0" type="button">Tüm Halkalar (1–10)</button>
+          <button class="ring-pill" data-ring="1" type="button">1 · Günümüz Dünyası</button>
+          <button class="ring-pill" data-ring="2" type="button">2 · Vahşi Orta Dünya</button>
+          <button class="ring-pill" data-ring="3" type="button">3 · Amplified (Alt-Boyut)</button>
+          <button class="ring-pill" data-ring="4" type="button">4 · Uzatılmış Far Lands</button>
+          <button class="ring-pill uncharted" data-ring="5" type="button">5 · Far Far Lands (?)</button>
+          <button class="ring-pill uncharted" data-ring="6" type="button">6 · Farther Lands (?)</button>
+          <button class="ring-pill uncharted" data-ring="7" type="button">7 · İç Hiçlik (?)</button>
+          <button class="ring-pill uncharted" data-ring="8" type="button">8 · Ouroboria (?)</button>
+          <button class="ring-pill uncharted" data-ring="9" type="button">9 · Büyük Dış Hiçlik (?)</button>
+          <button class="ring-pill uncharted" data-ring="10" type="button">10 · Bozuk Ufuk (?)</button>
+        </div>
+      </nav>
+
+      <!-- On-Demand Popover: Tools, Layers & Compendium Links -->
+      <div id="toolsPopover" class="atlas-popover tools-popover thin-scroll" popover="auto" role="region" aria-label="Harita araçları ve arşiv">
+        <div class="popover-head">
+          <strong>Atlas Araçları</strong>
+          <span id="rasterStatus">635 Yerleşim · 52 Göl</span>
+        </div>
+
+        <div class="popover-section">
+          <button id="btnToggleRuler" class="menu-action crimson" type="button">
+            <span>Mesafe &amp; Yolculuk Ölçer</span>
+            <small>2 nokta</small>
+          </button>
+          <button id="btnToggleFog" class="menu-action amber" type="button">
+            <span>Ufuk Sisi (Far Lands Ötesi)</span>
+            <small>Gizle / Aç</small>
+          </button>
+          <button id="btnOpenLore" class="menu-action" type="button">
+            <span>Tarih &amp; Kozmolojik Yasalar</span>
+            <small>Özet</small>
+          </button>
+        </div>
+
+        <div class="popover-section">
+          <div class="popover-label">Harita Katmanları</div>
+          <div class="layer-toggles" role="group" aria-label="Hızlı harita katmanları">
+            <button class="chip-toggle on" data-layer="labels" type="button">Yazılar</button>
+            <button class="chip-toggle on" data-layer="rings" type="button">Halkalar</button>
+            <button class="chip-toggle on" data-layer="pins" type="button">İğneler</button>
+            <button class="chip-toggle on" data-layer="earth" type="button">Dünya Şehirleri</button>
+          </div>
+        </div>
+
+        <div class="popover-section">
+          <a id="btnOpenCompendium" class="menu-action link" href="./kulliyat.html">
+            <span>Külliyat &amp; Mimari Paftalar</span>
+            <small>Arşiv →</small>
+          </a>
+          <a id="btnDownload8K" class="menu-action link" href="./public/Beyond_The_Ten_Horizons_8K_Master.png?v=901" target="_blank" rel="noopener">
+            <span>Tam Haritayı Aç (Yüksek Çözünürlük)</span>
+            <small>PNG ↗</small>
+          </a>
+        </div>
+      </div>
+
+      <div id="bldgTooltip" class="bldg-tooltip hidden"></div>
+
+      <!-- Tap-to-Dismiss Backdrop for Mobile/Tablet Drawer -->
+      <div id="drawerBackdrop" class="drawer-backdrop hidden" aria-hidden="true"></div>
+
+      <!-- Off-Canvas Explorer Drawer (Starts Collapsed so Map Breathes 100%) -->
+      <aside id="explorerDrawer" class="explorer-drawer collapsed" aria-label="Coğrafi Fihrist ve Gizemli Şahsiyetler">
+        <div class="drawer-top">
+          <div class="drawer-top-title">
+            <span class="crest-medallion sm" aria-hidden="true"></span>
+            <h1>Fihrist &amp; Keşif</h1>
+          </div>
+          <button id="btnCloseDrawer" class="icon-close" type="button" aria-label="Fihristi kapat">✕</button>
+        </div>
+
+        <div class="drawer-tabs">
+          <button id="tabPoi" class="drawer-tab active" type="button">Yerler &amp; Şehirler</button>
+          <button id="tabEnigma" class="drawer-tab amber" type="button">Gizemler (30)</button>
+        </div>
+
+        <div id="panePoi" class="drawer-pane">
+          <div class="drawer-header">
+            <input id="searchInput" class="search-input" type="search" placeholder="Şehir, harabe, göl, Farlands, İstanbul ara..." aria-label="Harita noktalarında ara" />
+            <div class="filter-row">
+              <select id="ringSelect" class="select-atlas" aria-label="Halka filtresi">
+                <option value="0">Tüm Halkalar (1–10)</option>
+                <option value="1">1 · Günümüz Dünyası</option>
+                <option value="2">2 · Vahşi Orta Dünya</option>
+                <option value="3">3 · Amplified</option>
+                <option value="4">4 · Far Lands</option>
+                <option value="5">5 · Far Far Lands (?)</option>
+                <option value="6">6 · Farther Lands (?)</option>
+                <option value="7">7 · İç Hiçlik (?)</option>
+                <option value="8">8 · Ouroboria (?)</option>
+                <option value="9">9 · Büyük Dış Hiçlik (?)</option>
+                <option value="10">10 · Bozuk Ufuk (?)</option>
+              </select>
+              <select id="catSelect" class="select-atlas" aria-label="Sınıf filtresi">
+                <option value="all">Tüm Sınıflar</option>
+                <option value="ruin">Yıkılmış Harabe Şehirler</option>
+                <option value="megabuild">Şehir / Liman / Anıt</option>
+                <option value="continent">Kıta &amp; Bölge</option>
+                <option value="prison">Kale &amp; Zindan</option>
+                <option value="gate">Kapı &amp; Katlama Geçidi</option>
+                <option value="anomaly">Anomali &amp; Harabe</option>
+                <option value="ocean">Deniz &amp; Hiçlik</option>
+                <option value="micro_story">Kasaba &amp; Hikâye</option>
+              </select>
+            </div>
+            <div class="layer-toggles" role="group" aria-label="Harita işaret katmanları">
+              <button class="chip-toggle on" data-layer="labels" type="button">Yazılar</button>
+              <button class="chip-toggle on" data-layer="rings" type="button">Halkalar</button>
+              <button class="chip-toggle on" data-layer="pins" type="button">İğneler</button>
+              <button class="chip-toggle on" data-layer="earth" type="button">Dünya Şehirleri</button>
+            </div>
+          </div>
+          <div id="poiList" class="poi-list thin-scroll" role="listbox" aria-label="Coğrafi noktalar listesi"></div>
+        </div>
+
+        <div id="paneEnigma" class="drawer-pane hidden">
+          <div class="drawer-header">
+            <input id="enigmaSearch" class="search-input" type="search" placeholder="İsim, unvan veya ipucu ara..." aria-label="Gizemli şahsiyetlerde ara" />
+            <div class="layer-toggles">
+              <button class="chip-toggle on" data-tier="all" type="button">Tümü (30)</button>
+              <button class="chip-toggle" data-tier="famous_vanished" type="button">Ünlü Kayıplar (15)</button>
+              <button class="chip-toggle" data-tier="unheard_enigma" type="button">Hiç Duyulmamış (15)</button>
+            </div>
+          </div>
+          <div id="enigmaList" class="poi-list thin-scroll" role="listbox" aria-label="Gizemli şahsiyetler listesi"></div>
+        </div>
+      </aside>
+
+      <!-- Detail Codex / Building Sheet (Right Card on Desktop, Bottom Sheet on Mobile) -->
+      <section id="codexSheet" class="codex-sheet hidden" aria-live="polite" aria-label="Bölge ve yapı ayrıntıları">
+        <div class="sheet-handle" aria-hidden="true"></div>
+        <div class="codex-head">
+          <div class="codex-head-text">
+            <span id="codexRingBadge" class="codex-badge">2. HALKA</span>
+            <h2 id="codexTitleTr">Başlık</h2>
+            <div id="codexTitleEn" class="codex-subtitle">ALT BAŞLIK</div>
+          </div>
+          <button id="btnCloseCodex" class="icon-close" type="button" aria-label="Detay panelini kapat">✕</button>
+        </div>
+        <div class="codex-body thin-scroll">
+          <div id="codexClueBox" class="codex-clue-box hidden"></div>
+          <div class="codex-grid">
+            <div class="stat-box">
+              <span>Konum</span>
+              <strong id="codexCoords">R = 0.000 · θ = 0.0°</strong>
+            </div>
+            <div class="stat-box">
+              <span>Sınıf / Zemin</span>
+              <strong id="codexCat">—</strong>
+            </div>
+            <div class="stat-box span-2">
+              <span>Uzaklık &amp; Biyom</span>
+              <strong id="codexBiome">—</strong>
+            </div>
+          </div>
+          <p id="codexStory" class="codex-story"></p>
+          <div id="codexRingSummary" class="codex-ring-summary"></div>
+        </div>
+        <div class="codex-foot">
+          <button id="btnPrevPoi" class="btn-atlas" type="button" aria-label="Önceki yerleşim">←</button>
+          <button id="btnStreetZoom" class="btn-atlas" type="button" title="Şehrin surlarına, sokaklarına ve tekil yapılarına yakınlaş">Şehre İn</button>
+          <button id="btnFocusPoi" class="btn-atlas active" type="button">Odakla</button>
+          <button id="btnNextPoi" class="btn-atlas" type="button" aria-label="Sonraki yerleşim">→</button>
+        </div>
+      </section>
+
+      <!-- Ruler Card -->
+      <div id="rulerCard" class="ruler-card hidden">
+        <div id="rulerText">Ölçüm Modu Aktif — Haritada <strong>1. noktayı</strong> seçin.</div>
+        <div id="rulerMetrics" class="ruler-row"></div>
+      </div>
+
+      <!-- Compact Bottom-Right Zoom & Telemetry HUD -->
+      <div class="hud-bottom">
+        <div id="telemetryBar" class="telemetry-bar">R: 0.000 · 0 km · Halka 1 · 1.0×</div>
+        <div class="zoom-stack">
+          <button id="btnZoomIn" class="zoom-btn" type="button" aria-label="Yakınlaştır" title="Yakınlaştır">+</button>
+          <button id="btnZoomOut" class="zoom-btn" type="button" aria-label="Uzaklaştır" title="Uzaklaştır">−</button>
+          <button id="btnZoomReset" class="zoom-btn reset" type="button" aria-label="Görünümü sıfırla" title="Tam haritaya dön">⌖</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Historical & Cosmological Laws Modal -->
+  <dialog id="loreDialog" class="worldbook-dialog thin-scroll" aria-labelledby="loreDialogTitle">
+    <div class="dialog-head">
+      <strong id="loreDialogTitle">ON UFUK ÖTESİ — KOZMOLOJİ VE YASALAR</strong>
+      <button id="btnCloseLore" class="icon-close" type="button" aria-label="Pencereyi kapat">✕</button>
+    </div>
+    <div class="dialog-body">
+      <h3>1. Gerçek Ölçek ve Onyıllar Süren Mesafeler</h3>
+      <p>Merkezdeki <strong>1. Halka</strong>, günümüzün gerçek dünyasıdır (İstanbul, Londra, Tokyo, Süveyş ve dört kutup gözlem istasyonu). Buzul Duvarı'ndan öteye geçildiğinde dünya akıl almaz biçimde büyür: <strong>Vahşi Orta Dünya (2. Halka)</strong> kadim ormanlar, 52 doğal iç göl ve 48 yıkılmış harabe şehirle 240.000 km'ye yayılırken, <strong>Amplified (3. Halka)</strong> 8,5 milyon km uzağa gider ve normal denizcilikle ulaşılamadığından yalnızca <strong>Kızıl-Damar Alt-Boyutu</strong>'ndaki (1:32 ölçek) katlama kapılarından gidilebilir. <strong>Uzatılmış Far Lands (4. Halka)</strong> ise merkezden <strong>58–74 Milyon km</strong> uzaktadır: özel uzay-büküm cihazları olmadan oraya ulaşmak <strong>50–80 yıl (onyıllar)</strong> sürer.</p>
+      <h3>2. İnsanlığın Bilgisinin Sınırı</h3>
+      <p>Orta Dünya halkı Far Lands'in varlığını bilir ve onu evrenin son sınırı sayar. <strong>5. Halkadan 10. Halkaya kadar</strong> uzanan Geniş Sinüs Dalgalı Kıtalar, Spagetti İpliği Yeryüzü, Batık Kiklop Sütunları, Ouroboria Altın Akropolü, 14 Ejder-Leviathan İskeletli Büyük Dış Hiçlik ve Öklid-dışı Bozuk Ufuk Diyarları ise insanlık tarafından <strong>tamamen bilinmemektedir</strong>. Menüdeki <em>Ufuk Sisi</em> seçeneğiyle haritayı Orta Dünya bilginlerinin gördüğü hâliyle örtüp kaldırabilirsiniz.</p>
+      <h3>3. Tek-Nefes Yasası, Kuantum Bağ-Küreleri ve Uzay-Yoğunluğu Kilidi</h3>
+      <p>Bu karanlık bilim-fantezi evreninde kalıcı ölüm esastır. Siyasi düzen, yüksek basınçlı akustik sütunlarda askıda tutulan <strong>Kuantum Bağ-Küreleri</strong> ve rün silindirleriyle rezonans kristallerini tek bir dar bölgede aşırı yükleyerek duyuları donduran <strong>Uzay-Yoğunluğu Kilidi</strong> hendekleriyle korunur.</p>
+    </div>
+  </dialog>
+
+  <script src="./gazetteer_data.js?v=901"></script>
+  <script src="./atlas_manifest.js?v=901"></script>
+  <script src="./city_micro_engine.js?v=901"></script>
+  <script src="./app.js?v=901"></script>
+</body>
+</html>
