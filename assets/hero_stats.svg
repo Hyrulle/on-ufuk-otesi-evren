@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="72" viewBox="0 0 840 72" role="img" aria-label="On Ufuk Ötesi Evren İstatistikleri">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1729"/>
+      <stop offset="100%" stop-color="#060d18"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c89d42"/>
+      <stop offset="50%" stop-color="#f2e098"/>
+      <stop offset="100%" stop-color="#c89d42"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="836" height="68" rx="14" fill="url(#bg)" stroke="url(#gold)" stroke-opacity="0.48" stroke-width="1.4"/>
+  <!-- Dividers -->
+  <line x1="140" y1="16" x2="140" y2="56" stroke="#e8d482" stroke-opacity="0.18"/>
+  <line x1="280" y1="16" x2="280" y2="56" stroke="#e8d482" stroke-opacity="0.18"/>
+  <line x1="420" y1="16" x2="420" y2="56" stroke="#e8d482" stroke-opacity="0.18"/>
+  <line x1="560" y1="16" x2="560" y2="56" stroke="#e8d482" stroke-opacity="0.18"/>
+  <line x1="700" y1="16" x2="700" y2="56" stroke="#e8d482" stroke-opacity="0.18"/>
+  <!-- 6 Metric Columns -->
+  <g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <text x="70" y="33" fill="#f0dd8c" font-size="18" font-weight="700">10</text>
+    <text x="70" y="52" fill="#9ab0c8" font-family="system-ui, sans-serif" font-size="10.5" letter-spacing="0.8">HALKA</text>
+
+    <text x="210" y="33" fill="#67d4ea" font-size="18" font-weight="700">1 cm : 10 m</text>
+    <text x="210" y="52" fill="#9ab0c8" font-family="system-ui, sans-serif" font-size="10.5" letter-spacing="0.8">YÜZEY ÖLÇEĞİ</text>
+
+    <text x="350" y="33" fill="#f0dd8c" font-size="18" font-weight="700">635</text>
+    <text x="350" y="52" fill="#9ab0c8" font-family="system-ui, sans-serif" font-size="10.5" letter-spacing="0.8">YERLEŞİM &amp; DİYAR</text>
+
+    <text x="490" y="33" fill="#67d4ea" font-size="18" font-weight="700">52 / 48</text>
+    <text x="490" y="52" fill="#9ab0c8" font-family="system-ui, sans-serif" font-size="10.5" letter-spacing="0.8">İÇ GÖL / HARABE</text>
+
+    <text x="630" y="33" fill="#f0dd8c" font-size="18" font-weight="700">500</text>
+    <text x="630" y="52" fill="#9ab0c8" font-family="system-ui, sans-serif" font-size="10.5" letter-spacing="0.8">YOL &amp; GEÇİT HATTI</text>
+
+    <text x="770" y="33" fill="#e67e88" font-size="18" font-weight="700">30</text>
+    <text x="770" y="52" fill="#9ab0c8" font-family="system-ui, sans-serif" font-size="10.5" letter-spacing="0.8">GİZEMLİ ŞAHSİYET</text>
+  </g>
+</svg>
