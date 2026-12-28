@@ -13,3 +13,6 @@ tmp_*
 
 # Allowlist compact blurred watermarked preview for the GitHub README
 !assets/atlas_preview_watermarked.jpg
+
+# Allowlist compact 16:9 lore visual atlas plates
+!lore/visuals/*.webp

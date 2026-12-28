@@ -86,6 +86,51 @@
           "Bölüm III (3.3, 3.4, 3.5, 3.6, 3.7): Ana Kıta'nın 12 Krallığı ve Konfederasyonu, 16 Katlama Kapısı Tekeli (6 Kapılı vs 6 Kapısız Güç ve açısal kayma zincirleri), 500 Rota / 3 Kara Kemeri / 3 Deniz Boğazı / 299 Kervansaray Ağı, 10 Stratejik Emtia (Kalsinasyon Tuzları dahil) ve Bağ-Küresi / Altıgen-Kapı Antlaşma Hukuku"
         ]
       }
+    },
+    {
+      "id": "lore_0004",
+      "ts": "2026-12-28T06:41:05Z",
+      "status": "pending",
+      "submitted_by": "lore-chat",
+      "type": "chronicle",
+      "title": "24 Paftalık Krallık, Heykel, Savaş Meydanı ve ARG Görsel Atlası",
+      "payload": {
+        "action": "kulliyat_visual_plates",
+        "aesthetic_profile": "brutalist_monolithic_liminal_archive",
+        "format": "webp",
+        "resolution": "1280x720",
+        "total_plates": 24,
+        "manifest_path": "lore/visuals/manifest.json",
+        "files_added": [
+          "lore/visuals/manifest.json",
+          "lore/visuals/01_aurelia_tac_ocak.webp",
+          "lore/visuals/02_brasshaven_demirzirh.webp",
+          "lore/visuals/03_mercatoris_ateskes.webp",
+          "lore/visuals/04_heliopolis_gunes_kulesi.webp",
+          "lore/visuals/05_brinewatch_kitlik_feneri.webp",
+          "lore/visuals/06_pyroclast_magma_ocagi.webp",
+          "lore/visuals/07_virelia_ikiz_sur.webp",
+          "lore/visuals/08_pelagia_batik_kubbe.webp",
+          "lore/visuals/09_chantry_hayalet_kule.webp",
+          "lore/visuals/10_karstheim_yeralti_dagi.webp",
+          "lore/visuals/11_verdict_mesa_kanyon.webp",
+          "lore/visuals/12_umbrawood_obsidyen_bogaz.webp",
+          "lore/visuals/13_ouroboria_altin_akropol.webp",
+          "lore/visuals/14_cakal_piramidi_bilge.webp",
+          "lore/visuals/15_bes_heykeller_can.webp",
+          "lore/visuals/16_on_sovalye_koprusu.webp",
+          "lore/visuals/17_taslasmis_eller_merdiven.webp",
+          "lore/visuals/18_kuzey_amfitiyatro_kusatmasi.webp",
+          "lore/visuals/19_iki_yuz_titan_indirmesi.webp",
+          "lore/visuals/20_pelagia_mercan_savasi.webp",
+          "lore/visuals/21_yorunge_bataryasi_kafatasi.webp",
+          "lore/visuals/22_altigen_kapi_hayalet_katar.webp",
+          "lore/visuals/23_uc_halkali_zindan.webp",
+          "lore/visuals/24_buzul_duvari_kara_kutu.webp"
+        ],
+        "map_change_required": false,
+        "poi_coords_modified": false
+      }
     }
   ]
 }
