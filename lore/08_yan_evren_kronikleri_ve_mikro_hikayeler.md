@@ -333,6 +333,13 @@ Hükümdarların beş yüz yıl boyunca aynı tahtta oturduğu ve tek bir suikas
 - **4. Katlama-Kapısı Frekans Körleştirmesi (Akustik Ambargo):** Bir devleti ordusuz çökertmenin en ağır yolu, `1:32` Kızıl-Damar kemerinin rezonansını uyumsuz bronz çanlarla bozarak kapıyı körleştirmektir; ambargo yiyen kıta bir gecede haftalık mesafeden yıllar sürecek açık deniz yalnızlığına itilir.
 - **5. Yirmi Beş Yıllık İkiz-Dikilitaş Yoklaması:** Antlaşmalar parşömene değil, iki başkente dikilen senkronize **İkiz Bazalt Dikilitaşlara** kazınır; her yirmi beş yılda bir iki tarafın elçileri şifre silindirlerini aynı saatte yuvalara sürmezse sınır kapıları yetmiş iki saat içinde kendiliğinden mühürlenir.
 
+### 3.8. Hyrulle Destanı: Gök-Yıkan Sürgün, Sükût-Taşıyan Eron ve Yedi Safhalı Ufuk Yürüyüşü
+Ana Dünya’nın hiçbir krallığına bağlılık yemini etmeyen yalnız stratejist ve **Graviton Çekici** (*Karadüşüş*) ustası **Hyrulle** (`char_f16_hyrulle`), İkinci Halka’dan Onuncu Halka’ya uzanan modern çağın merkez eksenlerinden biridir. İlk sınır savaşlarında kralların obsidyen surları yıkmak için onu kullanıp barış imzalandığı gece gizlice idam fermanı çıkarması üzerine, *Vitrifia*’nın Dördüncü Krateri’nde sahte bir kızıl-aether camlaşması tertipleyerek dört ay boyunca **Heliopolis** garında *“Sarn”* takma adıyla **Peron 0** nöbetçisi olarak saklanmıştır.
+
+- **Tek Gerçek Bağ (`char_u16_eron`):** Hyrulle’ün yıllar önce *Pyroclast* borç kervanından kurtardığı **Sükût-Taşıyan Eron**, onun sert ve mesafeli zırhının ardındaki tek gerçek bağdır. Şifre çözücü zekâsı ve sönük bakır feneriyle Eron, imparatorlukların Hyrulle’ü doğrudan yenemediği zamanlarda **Kuantum Bağ-Küresi** üzerinden hedef aldığı en hassas ipotek noktasıdır.
+- **Yedi Safhalı Ufuk Rotası:** *Bölüm I*’de *Peron 0*’da `03:17` kırağılı hayalet katarını gören ve **Bozkır-Kıran Bölüğü**’ne karşı elli rayda *Karadüşüş*’ü yeniden kaldıran Hyrulle’ün yolu; *Verdict Mesa*’nın **Dört-Diskli Çukur** ve **Nizam Kanyonu** düellolarından (*Vaelor* ile karşılaşma), *Pelagia* ve *Karstheim*’ın **İstiridye Kasa**’sına, 6. Halka’daki **Yüz-Namlulu Yörünge Bataryası**’nın ateşleme şifrelerinden **Ouroboria** kuşatmasına ve 9.–10. Halkalardaki **On Altın Şövalye** ile **Derin Ocak**’a uzanır.
+- **Roman Dizisi:** Tam uzunluktaki edebî metinler depoda `lore/roman/` dizini altında bölüm bölüm arşivlenir (`lore/roman/hyrulle_destani_bolum_01.md`).
+
 ---
 
 ## Bölüm IV — On Eşmerkezli Halka Atlası ve 153 Coğrafi Noktanın Tam Mikro-Hikâye Külliyatı

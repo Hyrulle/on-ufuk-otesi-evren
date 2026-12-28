@@ -135,6 +135,46 @@
       },
       "applied_at": "2026-12-28T08:18:19Z",
       "map_note": "24 paftalık 1280x720 WebP görsel arşiv (manifest.json dahil) public/visuals/ altına yüklendi; kulliyat.html Step 6 filtreli arşive ve index.html codexSheet #codexVisualBox paneline entegre edildi."
+    },
+    {
+      "id": "lore_0005",
+      "ts": "2026-12-28T15:29:05Z",
+      "status": "pending",
+      "submitted_by": "lore-chat",
+      "type": "new_figure",
+      "title": "Ana Karakter Hyrulle (char_f16_hyrulle), Eron (char_u16_eron) ve Hyrulle Destanı Roman Bölüm I",
+      "payload": {
+        "action": "new_main_figures_and_novel_ch1",
+        "figures_added": [
+          {
+            "id": "char_f16_hyrulle",
+            "name_tr": "Hyrulle — Gök-Yıkan Sürgün",
+            "status_type": "famous_vanished",
+            "clue_pois": [
+              "r2_heliopolis",
+              "r2_four_disk_pit",
+              "r6_orbital_battery"
+            ]
+          },
+          {
+            "id": "char_u16_eron",
+            "name_tr": "Sükût-Taşıyan Eron",
+            "status_type": "unheard_enigma",
+            "clue_pois": [
+              "r2_four_disk_pit",
+              "r2_karstheim"
+            ]
+          }
+        ],
+        "total_figures_after": 32,
+        "chronicle_section_added": "### 3.8. Hyrulle Destanı: Gök-Yıkan Sürgün, Sükût-Taşıyan Eron ve Yedi Safhalı Ufuk Yürüyüşü",
+        "novel_files": [
+          "lore/roman/hyrulle_destani_bolum_01.md"
+        ],
+        "chapter_1_words": 6820,
+        "map_change_required": false,
+        "poi_coords_modified": false
+      }
     }
   ]
 }

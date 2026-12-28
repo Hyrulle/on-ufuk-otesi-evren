@@ -58522,6 +58522,58 @@
           "clue_tr": "Kızıl taş pençeler, derinliklerden yükselen ısının gökyüzüne açılan baca uçları gibi uğulduyor."
         }
       ]
+    },
+    {
+      "id": "char_f16_hyrulle",
+      "name_tr": "Hyrulle — Gök-Yıkan Sürgün",
+      "epithet_tr": "Karadüşüş'ün Efendisi ve Yüz-Namlulu Batarya'nın Son Ateşleyicisi",
+      "status_type": "famous_vanished",
+      "era_tr": "Altıncı–Yedinci Çağ",
+      "known_region_tr": "Heliopolis · Verdict Mesa · Karstheim · Ouroboria",
+      "legend_tr": "Ana Dünya'nın hiçbir krallığına bağlılık yemini etmeyen, yaşlanmayan yalnız stratejist ve ağır çekirdekli Graviton Çekici (Karadüşüş) ustası. İlk sınır savaşlarında krallar mor-damarlı obsidyen surları yıkmak için onu kullanıp barış gecesi gizlice idam fermanı çıkarınca, Vitrifia Dördüncü Krateri'nde sahte bir kızıl-aether camlaşmasıyla kendi ölümünü kurguladı. Dört ay boyunca Heliopolis garında Sarn takma adıyla Peron 0 nöbetçisi olarak saklandıktan sonra Bozkır-Kıran Bölüğü'nün baskınında yeniden ortaya çıktı; yolu Dört-Diskli Çukur'dan Karstheim İstiridye Kasa'sına, Yüz-Namlulu Yörünge Bataryası'ndan Ouroboria ve Onuncu Halka'ya uzanır.",
+      "rumor_clues": [
+        {
+          "poi_id": "r2_heliopolis",
+          "district_name_tr": "50 Ray Gar Meydanı",
+          "building_name_tr": "Peron 0 Drenaj Çukuru",
+          "clue_tr": "Sökülmüş asma kilidin altında kırk arşınlık düşüşten çatlamış iki çelik ray ve kurşun-kalay sandığın boş yuvası duruyor."
+        },
+        {
+          "poi_id": "r2_four_disk_pit",
+          "district_name_tr": "Kızıl Altıgen Obruk",
+          "building_name_tr": "Üçüncü Asılı Disk Eşiği",
+          "clue_tr": "Dört eşmerkezli siyah halka mühürlü kurşun bir zarfın izi ve ağır çekim çekirdeğinin taşın üzerine bıraktığı yarım daire yanığı seçiliyor."
+        },
+        {
+          "poi_id": "r6_orbital_battery",
+          "district_name_tr": "Yörünge Siper Hattı",
+          "building_name_tr": "Kuzey Ateşleme Konsolu",
+          "clue_tr": "Yüz namludan yalnızca kırk yedincisinin bronz ateşleme kolunda gümüşi bir eldiven çiziği ve Vitrifia koordinatı bulunuyor."
+        }
+      ]
+    },
+    {
+      "id": "char_u16_eron",
+      "name_tr": "Sükût-Taşıyan Eron",
+      "epithet_tr": "Çalınan Bağ-Küresi'nin Gölge Haritacısı",
+      "status_type": "unheard_enigma",
+      "era_tr": "Altıncı–Yedinci Çağ",
+      "known_region_tr": "Heliopolis · Dört-Diskli Çukur · Karstheim",
+      "legend_tr": "Hyrulle'ün yıllar önce Pyroclast borç ocaklarına giden zincirli bir kervandan kurtardığı, sönük bakır fener taşıyan sessiz şifre çözücü ve gölge haritacı. Resmî fermanların hiçbirinde adı geçmez; ancak büyük krallıklar Hyrulle'ü doğrudan yenemediğinde hep onun çalınan Kuantum Bağ-Küresi üzerinden ipotek kurmuştur.",
+      "rumor_clues": [
+        {
+          "poi_id": "r2_four_disk_pit",
+          "district_name_tr": "Üst Obruk Terası",
+          "building_name_tr": "Çatlak Akustik Sütun",
+          "clue_tr": "Boş bırakılan sütun tabanında akuamarin cam kıymıkları ve +8 Silinti Dili ile çizilmiş üç küçük yön işareti duruyor."
+        },
+        {
+          "poi_id": "r2_karstheim",
+          "district_name_tr": "Mavi-Buz Kanal İskelesi",
+          "building_name_tr": "Kızak Bakım Sundurması",
+          "clue_tr": "İskele babasına bırakılan sönük bakır fenerin tabanında yalnızca iki kelimelik kazıma var: \"İkinci kural.\""
+        }
+      ]
     }
   ],
   "v6_lakes": [
