@@ -151,7 +151,7 @@
   // --- 60 FPS Yalnızca Görünür Alan (Viewport-Only) Karo Piramidi ---
   class AtlasTilePyramid {
     constructor(baseUrl) {
-      this.baseUrl = baseUrl || "./public/tiles_v9";
+      this.baseUrl = baseUrl || "./public/tiles_v10";
       this.cache = new Map();
       this.pending = new Map();
       this.maxCache = 64;
@@ -228,7 +228,7 @@
       };
       this.cache.set(key, rec);
       this.pending.set(key, rec);
-      img.src = `${this.baseUrl}/${z}/${x}_${y}.webp?v=901`;
+      img.src = `${this.baseUrl}/${z}/${x}_${y}.webp?v=1001`;
     }
 
     _prune(keepKeys) {
@@ -399,7 +399,7 @@
   // --- Main Engine ---
   class CityMicroEngine {
     constructor() {
-      this.tiles = new AtlasTilePyramid("./public/tiles_v9");
+      this.tiles = new AtlasTilePyramid("./public/tiles_v10");
       this.blueprints = new Map();
       this.clueIndex = new Map();
       this.routeAnglesByPoi = new Map();
@@ -617,8 +617,8 @@
             if (!isHov && !isSel && !bl.clue) continue;
 
             const bx = s.x + bl.x * sizePx;
-            const by = s.y + bl.y * sizePx;
             const br = Math.max(6, Math.max(bl.w, bl.h) * sizePx * 0.62);
+            const by = s.y + bl.y * sizePx - br * 0.25;
 
             if (isHov || isSel) {
               ctx.beginPath();
@@ -670,8 +670,9 @@
         let bestD = 1e9;
         for (let b = 0; b < bp.buildings.length; b++) {
           const bl = bp.buildings[b];
-          const hitR = Math.max(bl.w, bl.h) * 0.90;
-          const d = Math.hypot(lx - bl.x, ly - bl.y);
+          const lyAdj = ly + Math.max(bl.w, bl.h) * 0.22;
+          const hitR = Math.max(bl.w, bl.h) * 1.02;
+          const d = Math.hypot(lx - bl.x, lyAdj - bl.y);
           if (d <= hitR && d < bestD) { bestD = d; best = bl; }
         }
         if (best) return { poi, building: best, blueprint: bp };

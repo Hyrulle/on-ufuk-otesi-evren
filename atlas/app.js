@@ -467,6 +467,23 @@
       ? `${ringObj.name_tr} (${ringObj.scale_km_range || ""}): ${ringObj.summary_tr}`
       : "";
 
+    const visBox = document.getElementById("codexVisualBox");
+    const visList = (window.LORE_VISUALS_BY_POI && window.LORE_VISUALS_BY_POI[entry.id]) || [];
+    if (visBox && visList.length > 0) {
+      const vp = visList[0];
+      const vImg = document.getElementById("codexVisualImg");
+      const vLink = document.getElementById("codexVisualLink");
+      const vTitle = document.getElementById("codexVisualTitle");
+      const vCap = document.getElementById("codexVisualCap");
+      if (vImg) { vImg.src = vp.web_url; vImg.alt = vp.title_tr || entry.name_tr; }
+      if (vLink) { vLink.href = vp.web_url; }
+      if (vTitle) { vTitle.textContent = vp.title_tr || ""; }
+      if (vCap) { vCap.textContent = vp.caption_tr || ""; }
+      visBox.classList.remove("hidden");
+    } else if (visBox) {
+      visBox.classList.add("hidden");
+    }
+
     const clueBox = document.getElementById("codexClueBox");
     const clues = micro.clueIndex.get(entry.id) || [];
     if (clues.length > 0) {
@@ -508,6 +525,9 @@
     document.getElementById("codexCoords").textContent = `R=${poi.r_norm.toFixed(3)} · θ=${poi.theta_deg.toFixed(1)}°`;
     document.getElementById("codexCat").textContent = building.kind_tr;
     document.getElementById("codexBiome").textContent = `${building.district_tr} · ${(poi.arch_style || "").replace(/_/g, " ")}`;
+
+    const visBoxB = document.getElementById("codexVisualBox");
+    if (visBoxB) visBoxB.classList.add("hidden");
 
     const clueBox = document.getElementById("codexClueBox");
     if (building.clue) {
@@ -1059,14 +1079,14 @@
       if (statusEl) statusEl.textContent = `${tot} Yerleşim · ${lakes} İç Göl`;
       requestDraw();
     };
-    img4k.src = "./public/Beyond_The_Ten_Horizons_4K.jpg?v=901";
+    img4k.src = "./public/Beyond_The_Ten_Horizons_4K.jpg?v=1001";
 
     const lblImg = new Image();
     lblImg.onload = () => {
       state.labelsOverlayImg = lblImg;
       requestDraw();
     };
-    lblImg.src = "./public/atlas_labels_overlay_4k.webp?v=901";
+    lblImg.src = "./public/atlas_labels_overlay_4k.webp?v=1001";
   }
 
   function applyUrlHash() {
@@ -1101,7 +1121,7 @@
       state.gazetteer = embedded;
     } else {
       try {
-        const resp = await fetch("./public/gazetteer.json?v=901");
+        const resp = await fetch("./public/gazetteer.json?v=1001");
         state.gazetteer = await resp.json();
       } catch (_) {}
     }

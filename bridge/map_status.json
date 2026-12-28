@@ -1,10 +1,10 @@
 {
-  "version": "v9",
-  "synced_at": "2026-12-26T13:36:24Z",
+  "version": "v10",
+  "synced_at": "2026-12-28T08:18:18Z",
   "live_url": "https://hyrulle.com.tr/map/",
   "kulliyat_url": "https://hyrulle.com.tr/map/kulliyat.html",
   "scale": "1 cm : 10 m (z=0..14, 16,777,216 x 16,777,216 px)",
-  "total_tiles": 3845,
+  "total_tiles": 3912,
   "total_pois": 635,
   "total_lakes": 52,
   "total_collapsed_ruins": 48,
@@ -52,5 +52,7 @@
       1.414
     ]
   },
-  "last_synced_msg": "msg_0005"
+  "last_synced_msg": "msg_0008",
+  "total_visual_plates": 24,
+  "total_showcase_plates": 8
 }

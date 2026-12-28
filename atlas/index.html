@@ -9,7 +9,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:title" content="On Ufuk Ötesi · Beyond The Ten Horizons — Kadim Dünya Atlası" />
   <meta property="og:description" content="On eşmerkezli halka, kadim ormanlar, 52 doğal iç göl, 48 yıkılmış harabe şehir, keskin mimari Far Lands, dev yaratık iskeletleri ve 30 gizemli şahsiyet." />
-  <meta property="og:image" content="https://hyrulle.com.tr/map/public/Beyond_The_Ten_Horizons_4K.jpg?v=901" />
+  <meta property="og:image" content="https://hyrulle.com.tr/map/public/Beyond_The_Ten_Horizons_4K.jpg?v=1001" />
   <meta property="og:url" content="https://hyrulle.com.tr/map/" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2307152b' stroke='%23e8d97c' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%2367d4ea' stroke-width='1.8' stroke-dasharray='4 3'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%231b5e9e' stroke='%23e8d97c' stroke-width='1.6'/%3E%3Cpolygon points='32,7 36,28 32,24 28,28' fill='%23e8d97c'/%3E%3C/svg%3E" />
   <script>
@@ -17,7 +17,7 @@
       window.location.replace(window.location.pathname + "/" + window.location.search + window.location.hash);
     }
   </script>
-  <link rel="stylesheet" href="./styles.css?v=711" />
+  <link rel="stylesheet" href="./styles.css?v=1001" />
 </head>
 <body>
   <div class="atlas-shell">
@@ -128,7 +128,7 @@
             <span>Külliyat &amp; Mimari Paftalar</span>
             <small>Arşiv →</small>
           </a>
-          <a id="btnDownload8K" class="menu-action link" href="./public/Beyond_The_Ten_Horizons_8K_Master.png?v=901" target="_blank" rel="noopener">
+          <a id="btnDownload8K" class="menu-action link" href="./public/Beyond_The_Ten_Horizons_8K_Master.png?v=1001" target="_blank" rel="noopener">
             <span>Tam Haritayı Aç (Yüksek Çözünürlük)</span>
             <small>PNG ↗</small>
           </a>
@@ -219,6 +219,15 @@
           <button id="btnCloseCodex" class="icon-close" type="button" aria-label="Detay panelini kapat">✕</button>
         </div>
         <div class="codex-body thin-scroll">
+          <figure id="codexVisualBox" class="codex-visual-box hidden">
+            <a id="codexVisualLink" href="#" target="_blank" rel="noopener">
+              <img id="codexVisualImg" alt="" loading="lazy" />
+            </a>
+            <figcaption>
+              <strong id="codexVisualTitle"></strong>
+              <span id="codexVisualCap"></span>
+            </figcaption>
+          </figure>
           <div id="codexClueBox" class="codex-clue-box hidden"></div>
           <div class="codex-grid">
             <div class="stat-box">
@@ -280,12 +289,14 @@
       <p>Büyük Buzul Duvarı’nın ötesinde insanlar <strong>yaşlanarak ölmez</strong>; müebbet hapis sonsuzluk anlamına geldiğinden <em>Altı Ebedî Zindan</em> mimarisi doğmuştur. Şiddet veya felaketle ölen bedenler üç kesin kurala tabidir: <strong>tek parça açıkta / taş-buz-mahzen üzerindeyse hiç çürümez</strong>; <strong>parçalandıysa 80–90 yılda</strong> çürür; <strong>tek parça topraktaysa 120–200 yılda</strong> toprağa karışır. Doğum oranları yok denecek kadar düşüktür (<em>Kıvılcım-Doğan</em>); nüfus 1. Halka’dan <strong>reenkarnasyon</strong> veya evrenin doğrudan var etmesiyle beslenir — fakat bu akışın <strong>%97’si yine 1. Halka’da</strong> döner ve vana tek yönlüdür.</p>
       <h3>5. <em>World Terror</em>, Beş Sır Taşıyıcısı ve Alt-Tabaka (Yasaklı Hakikat)</h3>
       <p>İlk adı unutulmuş kadim bir mucidin her şeye kadir cihazı, <em>Yedi Kişilik Kadim Konsey</em> tarafından yok edilmeye çalışılırken onarılamaz hasar görüp yıkımsal <strong>World Terror</strong>’a dönüşmüştür. Cihaz ateşlendiğinde Buzul Duvarı 1. Halka’yı kalkan gibi korurken Buzul Ötesi dünya <strong>0,1 saniyede</strong> dışarı savrulur; evren boşluğu yeni yeryüzüyle doldurur, parçalanan eski çağ ise dış halka olarak sabitlenir. <strong>Her halka bir önceki çağın enkazıdır</strong>; dış halkalarda ve yeraltındaki <strong>Hayalet Katmanlar / Alt-Tabaka</strong>’da gizli sağ kalanlar vardır ve <em>Boş Kitap</em>’la korunan bu hakikati tüm evrende bilenlerin sayısı beşi geçmez.</p>
+      <h3>6. Dünya Oluşum Jeolojisi, 12 Krallık, 500 Rota ve Anomali Kayıtları</h3>
+      <p>0,1 saniyelik genişlemenin izleri <strong>52 doğal iç göl</strong>, duran-dalga alp sıradağları ve yön değiştiren palimpsest nehir yataklarında okunur. Ana Kıta’daki <strong>12 büyük krallık ve deniz konfederasyonu</strong>, <strong>16 Kızıl-Damar Katlama Kapısı</strong> (6 kapılı tekel ve 6 kapısız güç), <strong>500 ticaret-antlaşma rotası</strong>, 299 kervansaray ve <em>Kalsinasyon Tuzları</em> dahil 10 stratejik emtia üzerinden <em>Mercatoris</em> ve <em>Altıgen Gümrük</em> hukukuyla dengelenir. Evren-içi anomali dosyaları ise <em>03:17 hayalet katarları</em>, kara-kutu sondaları ve 46,25 Hz Kızıl-Boğaz sayı yayınları üzerinden <em>Külliyat</em>’ta arşivlenir.</p>
     </div>
   </dialog>
 
-  <script src="./gazetteer_data.js?v=901"></script>
-  <script src="./atlas_manifest.js?v=901"></script>
-  <script src="./city_micro_engine.js?v=901"></script>
-  <script src="./app.js?v=901"></script>
+  <script src="./gazetteer_data.js?v=1001"></script>
+  <script src="./atlas_manifest.js?v=1001"></script>
+  <script src="./city_micro_engine.js?v=1001"></script>
+  <script src="./app.js?v=1001"></script>
 </body>
 </html>
