@@ -62,6 +62,30 @@
       },
       "applied_at": "2026-12-26T13:36:24Z",
       "map_note": "Derin Kozmoloji (Gizli 1. Halka, 3-Kademeli Çürüme, Bölüm 1.6-1.10 & 2.8) harita karolarına dokunulmadan canlı kulliyat.html ve index.html Kozmoloji penceresine FTPS ile yüklendi ve bayt-bayt doğrulandı."
+    },
+    {
+      "id": "lore_0003",
+      "ts": "2026-12-28T06:02:06Z",
+      "status": "pending",
+      "submitted_by": "lore-chat",
+      "type": "chronicle",
+      "title": "Dünya Oluşum Jeolojisi, Evren-İçi ARG Ağı, Eski Savaşlar, 12 Krallık ve 500 Ticaret-Antlaşma Rotası",
+      "payload": {
+        "modify_map": false,
+        "modify_tiles": false,
+        "modify_gazetteer_coords": false,
+        "kulliyat_only": true,
+        "files_modified": [
+          "lore/UNIVERSE_RULES.md",
+          "lore/08_yan_evren_kronikleri_ve_mikro_hikayeler.md"
+        ],
+        "sections_added_or_expanded": [
+          "UNIVERSE_RULES.md — Bölüm 5: Dünya Oluşum Jeolojisi, On İki Krallık, Ticaret-Antlaşma Hukuku ve ARG Kayıt Düzeni",
+          "Bölüm I (1.11, 1.12, 1.13): 0,1 sn Dünya Oluşum Jeolojisi (52 iç göl, duran-dalga alp dağları, palimpsest nehirler), 8 ARG Anomali Dosyası (03:17 hayalet katarları, kara-kutu sondaları, 46,25 Hz Kızıl-Boğaz sayı yayını, çift-halkalı yıldız tavanı, 16 arşın gözlemci-kilitli nirengi) ve Kriptografi Protokolleri",
+          "Bölüm II (2.9, 2.10, 2.11, 2.12): 48 Yıkılmış Harabe Şehrin İki-Katmanlı Askerî Arkeolojisi, Yaşlanmaz Orduların Dört Savaş Doktrini, Dört Büyük Kuşatma ve Deniz Seferi, Sahte-Ateşkes Kayalığı ve Mercatoris Mühürlü Antlaşma Tarihi",
+          "Bölüm III (3.3, 3.4, 3.5, 3.6, 3.7): Ana Kıta'nın 12 Krallığı ve Konfederasyonu, 16 Katlama Kapısı Tekeli (6 Kapılı vs 6 Kapısız Güç ve açısal kayma zincirleri), 500 Rota / 3 Kara Kemeri / 3 Deniz Boğazı / 299 Kervansaray Ağı, 10 Stratejik Emtia (Kalsinasyon Tuzları dahil) ve Bağ-Küresi / Altıgen-Kapı Antlaşma Hukuku"
+        ]
+      }
     }
   ]
 }
