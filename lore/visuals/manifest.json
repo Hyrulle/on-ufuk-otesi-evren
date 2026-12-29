@@ -1,7 +1,7 @@
 {
-  "schema_version": "1.0",
-  "atlas_version": "v9",
-  "aesthetic_profile": "brutalist_monolithic_liminal_archive",
+  "schema_version": "1.1",
+  "atlas_version": "v10",
+  "aesthetic_profile": "exploration_medieval_artisan_monumental",
   "resolution": "1280x720",
   "format": "webp",
   "total_plates": 24,
@@ -11,318 +11,265 @@
       "plate_id": "plate_01_aurelia",
       "file": "lore/visuals/01_aurelia_tac_ocak.webp",
       "category": "kingdom",
-      "poi_ids": [
-        "r2_aurelia"
-      ],
+      "poi_ids": ["r2_aurelia"],
       "ring": 2,
       "r_norm": 0.169,
       "theta_deg": -92.0,
-      "title_tr": "Aurelia — Taç-Ocak İmparatorluk Başkenti",
-      "caption_tr": "Kuzey alp çanağında yedi kademeli kara bazalt ve altın şeritli surlarla yükselen başkent; zirvede haç planlı taş mabet, ıssız kare avluda camsı lav tuzağı çukuru, dış terasta kızıl yarıklı Kızıl-Damar Katlama Kapısı ve yoğun sisin içinde asılı cam seralar."
+      "title_tr": "Aurelia — Taç-Ocak Başkenti ve Güneşli Meydan",
+      "caption_tr": "Yemyeşil kuzey alp vadisinde yedi kademeli kara bazalt ve altın şeritli taş surlarla yükselen başkent; aşağıda renkli pazar tenteleri, atlı gezginler ve ahşap kervan arabaları, dış terasta mor-damarlı obsidyen Kızıl-Damar Kapısı ve yukarıda zincir-makarayla asılı sekizgen bahçe platformları."
     },
     {
       "plate_id": "plate_02_brasshaven",
       "file": "lore/visuals/02_brasshaven_demirzirh.webp",
       "category": "kingdom",
-      "poi_ids": [
-        "r2_brasshaven"
-      ],
+      "poi_ids": ["r2_brasshaven"],
       "ring": 2,
       "r_norm": 0.175,
       "theta_deg": -52.0,
-      "title_tr": "Brasshaven — Demirzırh Tersaneleri",
-      "caption_tr": "Oksitlenmiş yeşil bakır zırhlı duvarlar, kare beyaz kuvars payandalar ve soğuk deniz sisine uzanan dümdüz çoklu vagon ray viyadükleri; kuru havuzlarda sessizce bekleyen köşeli zırhlılar ve alçak siste hareketsiz asılı kalan, biri yaralı dev kargo zeplinleri."
+      "title_tr": "Brasshaven — Çarklı Tersaneler ve Çoklu Vagon Limanı",
+      "caption_tr": "Güneşli sahilde kesme taş rıhtımlar, ahşap-dişli çarklı vinçler ve taş köprüler üzerinde ilerleyen çoklu ahşap yük vagonları; havuzlarda demirli keşif çağı borda toplu kalyonlar ve açık mavi gökte pervaneli bez hava balonları."
     },
     {
       "plate_id": "plate_03_mercatoris",
       "file": "lore/visuals/03_mercatoris_ateskes.webp",
       "category": "kingdom",
-      "poi_ids": [
-        "r2_mercatoris"
-      ],
+      "poi_ids": ["r2_mercatoris"],
       "ring": 2,
       "r_norm": 0.144,
       "theta_deg": -29.5,
-      "title_tr": "Mercatoris — Ateşkes Deltası",
-      "caption_tr": "Sisli gelgit deltasında tek başına duran sekiz kare sütunlu beyaz mermer tarafsız ateşkes köşkü; sığ kara sularda paslanmış kızıl demir hasat makineleri ve kıyı sisine gömülmüş düşmüş zeplin kaburgası."
+      "title_tr": "Mercatoris — Güneşli Ateşkes Deltası",
+      "caption_tr": "Altın saatte duru sığ sularda yükselen sekiz kare sütunlu beyaz mermer tarafsız ateşkes köşkü, taş geçitte yük beygirleri ve yelkenli kayıklar; uzak sazlıklarda eski ahşap su çarkları ve yosun tutmuş bir hava gemisi iskeleti."
     },
     {
       "plate_id": "plate_04_heliopolis",
       "file": "lore/visuals/04_heliopolis_gunes_kulesi.webp",
       "category": "kingdom",
-      "poi_ids": [
-        "r2_heliopolis"
-      ],
+      "poi_ids": ["r2_heliopolis"],
       "ring": 2,
       "r_norm": 0.173,
       "theta_deg": -12.0,
-      "title_tr": "Heliopolis — Güneş Kulesi ve 50 Peronlu Gar",
-      "caption_tr": "Kehribar toz sisine gömülen yüz arşınlık düz tepeli kumtaşı ve pirinç yönetim kulesi ile önündeki ikiz köşeli aslan heykelleri; elli paralel demir rayın uzandığı gar sahası, en solda kara demir parmaklıklı donmuş Peron 0 ve yeraltı vergisiz çarşıya inen keskin avlu yarığı."
+      "title_tr": "Heliopolis — Güneş Kulesi, Kervan Pazarı ve Çoklu Vagon Garı",
+      "caption_tr": "İkiz kumtaşı aslan heykelleriyle korunan basamaklı Güneş Kulesi önünde kırmızı-beyaz çizgili pazar tenteleri, atlı ve develi kervanlar, çıkrıklı demir raylarda çoklu ahşap yük vagonları, solda demir kapılı Hat 0 ve aşağıda meşaleli yeraltı çarşısı."
     },
     {
       "plate_id": "plate_05_brinewatch",
       "file": "lore/visuals/05_brinewatch_kitlik_feneri.webp",
       "category": "kingdom",
-      "poi_ids": [
-        "r2_brinewatch"
-      ],
+      "poi_ids": ["r2_brinewatch"],
       "ring": 2,
       "r_norm": 0.164,
       "theta_deg": 26.0,
-      "title_tr": "Brinewatch — Tahıl Terasları ve Kıtlık Feneri",
-      "caption_tr": "Göl #28 kıyısında arazinin yüzde seksenini kaplayan dümdüz basamaklı altın buğday terasları ve ağır taş sulama duvarları; mendirekte sisin içine bakan 360 derece mekanik ok-topu yarıklı sekizgen kara taş Kıtlık Feneri."
+      "title_tr": "Brinewatch — Altın Tahıl Terasları ve Göl Feneri",
+      "caption_tr": "Göl #28 kıyısında ahşap su çarkları ve taş kemerlerle sulanan uçsuz bucaksız basamaklı buğday terasları, ekin biçen çiftçiler, atlı tahıl arabaları, yelkenli tekneler ve mendirek ucunda yükselen taş gözetleme feneri."
     },
     {
       "plate_id": "plate_06_pyroclast",
       "file": "lore/visuals/06_pyroclast_magma_ocagi.webp",
       "category": "kingdom",
-      "poi_ids": [
-        "r2_pyroclast"
-      ],
+      "poi_ids": ["r2_pyroclast"],
       "ring": 2,
       "r_norm": 0.179,
       "theta_deg": 52.5,
-      "title_tr": "Pyroclast — Magma Kalesi ve Borç Ocakları",
-      "caption_tr": "Yüksek mor-damarlı obsidyen duvarlarla bölünmüş ızgara maden ocakları ve buharı tüten beyaz kalsinasyon tuzu havuzları; lav denizinin ötesinde basamaklı Magma Kalesi, köşeli taş Ejder-Çenesi zindan kapısı, asılı demir kafesler ve çapraz obsidyen merdivenler."
+      "title_tr": "Pyroclast — Magma Kalesi, Ahşap Çıkrıklı Ocaklar ve Tuz Havuzları",
+      "caption_tr": "Ahşap çıkrıklar ve demir raylı maden arabalarıyla işletilen basamaklı taş ocakları ile buharı tüten beyaz kalsinasyon tuzu havuzları; lav nehrinin karşısında mor-damarlı obsidyen surlar, köşeli Ejder-Çenesi kapısı ve asılı demir kafesler."
     },
     {
       "plate_id": "plate_07_virelia",
       "file": "lore/visuals/07_virelia_ikiz_sur.webp",
       "category": "kingdom",
-      "poi_ids": [
-        "r2_virelia"
-      ],
+      "poi_ids": ["r2_virelia"],
       "ring": 2,
       "r_norm": 0.17,
       "theta_deg": 92.0,
-      "title_tr": "Virelia — İkiz Obsidyen Surları",
-      "caption_tr": "Derin tropik karst kanyonunu boydan boya kesen iki devasa paralel mor-damarlı obsidyen sur; su altından soğuk turkuaz rezonans ışığı yayan dikdörtgen sarnıç hendekleri ve kayalığın dibinde açılan 4-saatlik Kriyo-Buz Kanalı geçidi."
+      "title_tr": "Virelia — Güneşli Orman Kanyonu ve İkiz Obsidyen Surları",
+      "caption_tr": "Şelaleli zümrüt orman kanyonunu iki yandan kuşatan mor-damarlı siyah obsidyen surlar; turkuaz sularında ahşap kayıkların yüzdüğü meşaleli taş rıhtımlar ve karşı kayalıkta açılan mavi buz kaplı 4-saatlik Kriyo-Buz Kanalı."
     },
     {
       "plate_id": "plate_08_pelagia",
       "file": "lore/visuals/08_pelagia_batik_kubbe.webp",
       "category": "kingdom",
-      "poi_ids": [
-        "r2_pelagia"
-      ],
+      "poi_ids": ["r2_pelagia"],
       "ring": 2,
       "r_norm": 0.195,
       "theta_deg": 128.0,
-      "title_tr": "Pelagia — Yüzen Ada-Filosu ve Batık Kubbeler",
-      "caption_tr": "Yoğun deniz sisinde dev paslı zincirlerle birbirine bağlanan düz tepeli koyu ahşap ve zırhlı yüzen platform-kaleler; koyu saydam suyun hemen altında uzanan basamaklı akuamarin-kuvars batık tapınak kubbeleri."
+      "title_tr": "Pelagia — Özgür Yüzen Ada-Kasabası ve Batık Tapınaklar",
+      "caption_tr": "Berrak turkuaz lagünde dev demir zincirlerle ve asma halat köprülerle birbirine bağlanan tenteli ahşap yüzen platformlar ile yelkenli tekneler; saydam suyun hemen altında parlayan basamaklı akuamarin-kuvars batık tapınaklar."
     },
     {
       "plate_id": "plate_09_chantry",
       "file": "lore/visuals/09_chantry_hayalet_kule.webp",
       "category": "kingdom",
-      "poi_ids": [
-        "r2_chantry_isles"
-      ],
+      "poi_ids": ["r2_chantry_isles"],
       "ring": 2,
       "r_norm": 0.149,
       "theta_deg": 147.2,
-      "title_tr": "Chantry Isles — Hayalet Kule ve Batık Kışla",
-      "caption_tr": "Sekiz biçimli koyu safir krater gölünün dar kaya berzahında yükselen tek kare rünlü gözetleme kulesi ve tepesinde yaşlanmayan tek nöbetçi silueti; durgun suyun altında yirmi bin askerlik batık garnizon ızgaraları."
+      "title_tr": "Chantry Isles — Safir Krater Gölü ve Tek Gözcü Kulesi",
+      "caption_tr": "Güneş huzmelerinin aydınlattığı yeşil dağ çanağında sekiz biçimli berrak safir göl, ortadaki taş geçitte tek başına yükselen kare gözetleme kulesi ve suyun altında uzanan kadim batık taş revaklar."
     },
     {
       "plate_id": "plate_10_karstheim",
       "file": "lore/visuals/10_karstheim_yeralti_dagi.webp",
       "category": "kingdom",
-      "poi_ids": [
-        "r2_karstheim"
-      ],
+      "poi_ids": ["r2_karstheim"],
       "ring": 2,
       "r_norm": 0.177,
       "theta_deg": 176.0,
-      "title_tr": "Karstheim — Yapay Kar Dağı ve İstiridye Kasa",
-      "caption_tr": "Simetrik karlı dağın oyuk kapısından görülen çok katmanlı yeraltı başkenti; basamaklı yurttaş terasları, batık arena, asılı kraliyet köprüleri, tavan boşluğunda yoğun örümcek ağı tamponu ve mavi-buz kanalında soğuk turkuaz ışıklı dev İstiridye Kasa kubbesi."
+      "title_tr": "Karstheim — Oyuk Kar Dağı, Çarklı Asansörler ve İstiridye Kasa",
+      "caption_tr": "Güneşli karlı dağın oyuk taş kapısından görülen, yüzlerce ateş mangalı ve yağ feneriyle aydınlanmış sıcak yeraltı kenti; çarklı ahşap asansörler, dairesel taş arena, tavanda eski maden ağları ve mavi buz kanalında turkuaz İstiridye Kasa kubbesi."
     },
     {
       "plate_id": "plate_11_verdict_mesa",
       "file": "lore/visuals/11_verdict_mesa_kanyon.webp",
       "category": "kingdom",
-      "poi_ids": [
-        "r2_verdict_mesa",
-        "r2_four_disk_pit"
-      ],
+      "poi_ids": ["r2_verdict_mesa", "r2_four_disk_pit"],
       "ring": 2,
       "r_norm": 0.167,
       "theta_deg": -145.0,
-      "title_tr": "Verdict Mesa — Nizam Kanyonu ve Dört-Diskli Çukur",
-      "caption_tr": "Altıgen kızıl platoyu bölen yüz arşınlık düz kanyonun sol yakasında beyaz mermer ızgaralı Nizam Şehri, tek taş köprünün sağ yakasında dört kuleli kara bazalt Kızıl-Kanyon Kalesi; ön planda derinliğe asılı dört eşmerkezli kara taş diskli kusursuz silindirik obruk."
+      "title_tr": "Verdict Mesa — Kızıl Kanyon Köprüsü ve Dört-Diskli Çukur",
+      "caption_tr": "Açık mavi gök altında kızıl kanyonun sol yakasında beyaz mermer Nizam Şehri, kemerli taş köprüden geçen atlılar, sağ yakada çadırlı Kızıl-Kanyon Kalesi ve ön planda dört asılı kara taş halkasıyla derinleşen Dört-Diskli Çukur."
     },
     {
       "plate_id": "plate_12_umbrawood",
       "file": "lore/visuals/12_umbrawood_obsidyen_bogaz.webp",
       "category": "kingdom",
-      "poi_ids": [
-        "r2_umbrawood"
-      ],
+      "poi_ids": ["r2_umbrawood"],
       "ring": 2,
       "r_norm": 0.198,
       "theta_deg": -118.0,
-      "title_tr": "Umbrawood — Kara Tayga ve Obsidyen Yarıkları",
-      "caption_tr": "Yoğun gri yer sisine gömülü kara ladin taygasını bıçak gibi yaran mor-damarlı obsidyen boğaz ve sönük fenerli ıssız taş köprü; ufuktaki karanlık denizde bulutlara uzanan üç eşmerkezli dev zindan surunun silueti."
+      "title_tr": "Umbrawood — Çam Sırtları, Fenerli Taş Köprü ve Uzak Zindan",
+      "caption_tr": "Sabah güneşinin süzüldüğü yüksek çam ormanında mor-damarlı obsidyen vadiyi aşan yağ fenerli taş köprü ve üzerinde duraklayan iki atlı gezgin; uzak kuzey denizinde yükselen üç eşmerkezli siyah zindan suru."
     },
     {
       "plate_id": "plate_13_ouroboria",
       "file": "lore/visuals/13_ouroboria_altin_akropol.webp",
       "category": "kingdom",
-      "poi_ids": [
-        "r8_imperial_acropolis"
-      ],
+      "poi_ids": ["r8_imperial_acropolis"],
       "ring": 8,
       "r_norm": 0.699,
       "theta_deg": 86.0,
-      "title_tr": "Ouroboria — Yüzen Altın Akropol ve İlkçağ Avlusu",
-      "caption_tr": "Yıldızsız kara Hiçlik üzerinde iki dev altın zincirle asılı beş kademeli beyaz kuvars, kalsit ve altın çatılı akropol; gövdesinde yedi yörünge darbe krateri ve kenarına gömülü, zamandan kopmuş parlak zümrüt çimli kare Surlu İlkçağ Avlusu."
+      "title_tr": "Ouroboria — Yüzen Altın Akropol, Kalyon Limanları ve İlkçağ Avlusu",
+      "caption_tr": "Derin Hiçlik üzerinde iki dev altın zincirle asılı beş teraslı beyaz kuvars, zeytin-servi bahçeli ve altın çatılı kadim akropol; hilal taş iskelelerde yelkenli kalyonlar, eski darbe kraterleri ve zümrüt çimli kare Surlu İlkçağ Avlusu."
     },
     {
       "plate_id": "plate_14_jackal_pyramid",
       "file": "lore/visuals/14_cakal_piramidi_bilge.webp",
       "category": "monument",
-      "poi_ids": [
-        "r2_wonder_jackal_pyramid"
-      ],
+      "poi_ids": ["r2_wonder_jackal_pyramid"],
       "ring": 2,
       "r_norm": 0.205,
       "theta_deg": -6.0,
-      "title_tr": "Altın Tepeli Çakal Piramidi ve Pelerinli Bilge Heykeli",
-      "caption_tr": "Nehir kıvrımıyla çevrili kurak düzlükte som altın tepelikli dev basamaklı kumtaşı piramit ve cephelerini bekleyen kara bazalt çakal başlı muhafız heykelleri; uzak sisin ardında dik asalı yüz arşınlık Pelerinli Bilge heykeli."
+      "title_tr": "Altın Tepeli Çakal Piramidi, Vaha Nehri ve Pelerinli Bilge",
+      "caption_tr": "Palmiyeli mavi nehir kıyısında ilerleyen deve-at kervanının hemen yanında yükselen altın tepelikli basamaklı kumtaşı piramit ve sekiz bazalt çakal heykeli; karşı nehir kıvrımında yüz arşınlık taş Pelerinli Bilge anıtı."
     },
     {
       "plate_id": "plate_15_five_colossi",
       "file": "lore/visuals/15_bes_heykeller_can.webp",
       "category": "monument",
-      "poi_ids": [
-        "r5_five_colossi_temple"
-      ],
+      "poi_ids": ["r5_five_colossi_temple"],
       "ring": 5,
       "r_norm": 0.478,
       "theta_deg": -88.0,
-      "title_tr": "Beş Kurucu Mimar Heykeli ve Uyanış Çanı",
-      "caption_tr": "Beşinci Halka'nın yüzlerce arşınlık dikdörtgen petek yarıklarının gölgesinde, ayna gibi kara havuz ve asılı yeşil-bronz Uyanış Çanı çevresinde içe dönük duran yüz elli arşınlık beş gri taş ve solgun altın Mimar heykeli."
+      "title_tr": "Beş Kurucu Mimar Heykeli ve Bronz Uyanış Çanı",
+      "caption_tr": "Beşinci Halka'nın dik açılı petek kayalıkları önünde güneş ışığıyla aydınlanan taş havuz, asılı yeşil-bronz Uyanış Çanı, çevresinde yüz elli arşınlık beş taş-altın Mimar heykeli ve alt basamaklarda meşaleli atlı kâşifler."
     },
     {
       "plate_id": "plate_16_void_colossi",
       "file": "lore/visuals/16_on_sovalye_koprusu.webp",
       "category": "monument",
-      "poi_ids": [
-        "r9_beanstalk_colossi_trail",
-        "r9_silent_monogram_deck"
-      ],
+      "poi_ids": ["r9_beanstalk_colossi_trail", "r9_silent_monogram_deck"],
       "ring": 9,
       "r_norm": 0.785,
       "theta_deg": -135.0,
-      "title_tr": "On Altın Şövalye Köprüsü ve Yedi-Harf Platformu",
-      "caption_tr": "Büyük Dış Hiçlik boyunca uzanan taşlaşmış zümrüt köprüye karşılıklı dizilmiş on dev altın zırhlı şövalye heykeli ve ufuktaki kırık usturlap girdabı; sağda sessizce süzülen yedi yüzsüz heykelli sekizgen beyaz taş platform."
+      "title_tr": "On Altın Şövalye Köprüsü ve Çarklı Usturlap Halkası",
+      "caption_tr": "Büyük Dış Hiçlik üzerinde uzanan taş köprüde bakır feneriyle yürüyen tek gezgin, iki yanda karşılıklı dizilmiş on dev şövalye heykeli, ufukta nadir mucit işi dev çarklı pirinç usturlap ve yanda yedi heykelli mermer platform."
     },
     {
       "plate_id": "plate_17_petrified_hands",
       "file": "lore/visuals/17_taslasmis_eller_merdiven.webp",
       "category": "monument",
-      "poi_ids": [
-        "r10_petrified_hands",
-        "r10_abyssal_labyrinth_stairs"
-      ],
+      "poi_ids": ["r10_petrified_hands", "r10_abyssal_labyrinth_stairs"],
       "ring": 10,
       "r_norm": 0.975,
       "theta_deg": 42.0,
       "title_tr": "Taşlaşmış Dev Eller Vadisi ve Derin Ocak Merdiveni",
-      "caption_tr": "Bozuk Ufuk sınırındaki parlayan petrol-mavisi sis denizinden dik yükselen, her avucunda tek geometrik rün kazılı onlarca dev taş el; hemen yanında kızıl aydınlıklı Derin Ocak yarığına korkuluksuz inen keskin dik açılı taş merdiven."
+      "caption_tr": "Zümrüt-mavisi sis denizinden yükselen, avuçlarında oyma kadim rünler taşıyan dev taş eller; hemen yanında sıcak ocak korlarıyla aydınlanan yarığa dik açılarla inen kesme taş merdiven ve üst basamakta fenerli gezgin."
     },
     {
       "plate_id": "plate_18_amphitheater_siege",
       "file": "lore/visuals/18_kuzey_amfitiyatro_kusatmasi.webp",
       "category": "battlefield",
-      "poi_ids": [
-        "r2_northern_amphitheater"
-      ],
+      "poi_ids": ["r2_northern_amphitheater"],
       "ring": 2,
       "r_norm": 0.132,
       "theta_deg": -88.0,
       "title_tr": "Altı Gün Kuşatması — Kuzey Meclis Amfitiyatrosu",
-      "caption_tr": "Sisli yüksek platoda kara patlama izleriyle yarılmış dairesel beyaz mermer meclis amfitiyatrosu; düz geçitlerde dizili iki bin beş yüz kişilik rün kalkanlı kara falanks kıtaları ve parçalanmış merkez kürsüde dört yalnız muhafız."
+      "caption_tr": "Yeşil yayla platosunda güneş huzmeleri ve barut dumanı altında mermer meclis amfitiyatrosu; atlı komutanlar, ahşap balistalar ve mızraklı kalkan kıtalarının kuşattığı orta meydanda ağır savaş çekici ve kılıç taşıyan dört yalnız savaşçı."
     },
     {
       "plate_id": "plate_19_titan_drop",
       "file": "lore/visuals/19_iki_yuz_titan_indirmesi.webp",
       "category": "battlefield",
-      "poi_ids": [
-        "r2_two_hundred_titan_drop"
-      ],
+      "poi_ids": ["r2_two_hundred_titan_drop"],
       "ring": 2,
       "r_norm": 0.172,
       "theta_deg": 95.0,
-      "title_tr": "İki Yüz Kör Titan İndirmesi ve Kuşatma Devi",
-      "caption_tr": "Virelia ikiz obsidyen surları üzerinde fırtına bulutlarını yaran siyah yün-ahşap gökyüzü iskelelerinden indirilen kör yeraltı devleri; kapıda otuz arşınlık mekanik kızıl-kristal kuşatma devi ve düzenli ızgaralar hâlinde kırılan turkuaz Nightosfer Bağ-Küreleri."
+      "title_tr": "İki Yüz Kör Titan İndirmesi, Çarklı Koçbaşı ve Durgunluk Kuyuları",
+      "caption_tr": "Mor-damarlı obsidyen surlar arasında makaralı ahşap-yün gökyüzü köprülerinden indirilen kör taş devler; ortada pirinç dişli çarklı ahşap kuşatma koçbaşı kulesi ve ön planda menekşe-turkuaz su sıçratarak şövalye çıkaran taş Durgunluk Kuyuları."
     },
     {
       "plate_id": "plate_20_pelagia_battle",
       "file": "lore/visuals/20_pelagia_mercan_savasi.webp",
       "category": "battlefield",
-      "poi_ids": [
-        "r2_pelagia"
-      ],
+      "poi_ids": ["r2_pelagia"],
       "ring": 2,
       "r_norm": 0.195,
       "theta_deg": 128.0,
-      "title_tr": "Pelagia Mercan Boğazı Deniz Meydan Muharebesi",
-      "caption_tr": "Batık akuamarin-kuvars tapınak çatılarının üzerine oturan oksitlenmiş bakır zırhlılar ile zincirli ahşap yüzen kaleler arasındaki kızıl-cevher topçu düellosu; karanlık sudan yükselen parlak turkuaz basınçlı su sütunları."
+      "title_tr": "Pelagia Mercan Boğazı Barutlu Deniz Muharebesi",
+      "caption_tr": "Güneşli turkuaz boğazda batık akuamarin-kuvars piramitlerin sığlığına oturan oksitli bakır kaplama ahşap kalyonlar ile zincirli ahşap yüzen kaleler arasında beyaz barut dumanlı bronz top düellosu."
     },
     {
       "plate_id": "plate_21_orbital_cannons",
       "file": "lore/visuals/21_yorunge_bataryasi_kafatasi.webp",
       "category": "battlefield",
-      "poi_ids": [
-        "r6_orbital_battery",
-        "r8_erasure_citadel"
-      ],
+      "poi_ids": ["r6_orbital_battery", "r8_erasure_citadel"],
       "ring": 6,
       "r_norm": 0.635,
       "theta_deg": -30.0,
-      "title_tr": "Yüz-Namlulu Yörünge Bataryası ve Silinti Kalesi",
-      "caption_tr": "360 derece Hiçlik Şelalesi'nin kıyısında cetvelle çizilmiş dar yarımada boyunca tekrarlanan yüz yörünge raylı top kulesi; kızıl enerji sütunlarının hedefinde, kare göz çukurlarında soğuk turkuaz ateş yanan köşeli taş Kafatası Hava Gemisi."
+      "title_tr": "Yüz-Namlulu Çarklı Havan Bataryası ve Kafatası Hava Gemisi",
+      "caption_tr": "360 derece Dünya-Kenarı Çağlayanı kıyısındaki cetvel düzü taş yarımadada sıralanan nadir mucit işi pirinç çarklı ve ocaklı dev taş havan kuleleri; dumanlı barut güllelerinin hedefinde bez balonlu ve pervaneli taş-demir Kafatası Hava Gemisi."
     },
     {
       "plate_id": "plate_22_hexmarket_train",
       "file": "lore/visuals/22_altigen_kapi_hayalet_katar.webp",
       "category": "trade_prison_arg",
-      "poi_ids": [
-        "r2_hexmarket"
-      ],
+      "poi_ids": ["r2_hexmarket"],
       "ring": 2,
       "r_norm": 0.162,
       "theta_deg": -72.0,
-      "title_tr": "Altıgen-Kapı Gümrük Kenti ve 03:17 Hayalet Katarı",
-      "caption_tr": "Gece sisi içinde altı demir parmaklıklı kapısıyla terk edilmiş altıgen kara taş gümrük kalesi; yükseltilmiş çoklu vagon rayından sessizce süzülen kırağılı ve mühürlü kurşun vagonlu insansız katar, kızıl yarıklı katlama kemerinin önünde duruyor."
+      "title_tr": "Altıgen-Kapı Gümrük Kalesi ve 03:17 Kırağılı Vagonlar",
+      "caption_tr": "Yıldızlı gecede sıcak yağ fenerleriyle aydınlanan kesme taş altıgen gümrük kalesi; ahşap-taş ray köprüsünü bir anda kaplayan kış kırağısı üzerinde tek başına duran üç boş ahşap-demir yük vagonu ve kızıl parıltılı obsidyen kemer."
     },
     {
       "plate_id": "plate_23_three_ring_prison",
       "file": "lore/visuals/23_uc_halkali_zindan.webp",
       "category": "trade_prison_arg",
-      "poi_ids": [
-        "r2_three_ring_prison"
-      ],
+      "poi_ids": ["r2_three_ring_prison"],
       "ring": 2,
       "r_norm": 0.212,
       "theta_deg": -124.0,
-      "title_tr": "Üç-Halkalı Zindan ve Avlu İkili Karo Şifresi",
-      "caption_tr": "Karanlık fırtınalı okyanustan alçak bulutlara yükselen üç eşmerkezli mor-damarlı obsidyen sur ve dar ışınsal taş tüneller; tam merkezdeki kare muhafız monolitinin çevresinde siyah bazalt ve açık kireçtaşından oluşan dev ikili şifre ızgarası."
+      "title_tr": "Üç-Halkalı Obsidyen Zindanı ve Avlu Karo Şifresi",
+      "caption_tr": "Açık mavi okyanusta yelkenli bir keşif gemisinin yanından yükselen üç eşmerkezli mor-damarlı obsidyen sur; kemerli taş geçitlerin birleştiği orta avluda siyah bazalt ve açık kireçtaşından döşenmiş dev ikili şifre mozaiği."
     },
     {
       "plate_id": "plate_24_ice_wall_probe",
       "file": "lore/visuals/24_buzul_duvari_kara_kutu.webp",
       "category": "trade_prison_arg",
-      "poi_ids": [
-        "r1_ice_wall",
-        "r1_gate_east"
-      ],
+      "poi_ids": ["r1_ice_wall", "r1_gate_east"],
       "ring": 1,
       "r_norm": 0.114,
       "theta_deg": 0.0,
-      "title_tr": "Büyük Buzul Duvarı, Donmuş Zırhlı ve Kara-Kutu Kayıt Kapsülü",
-      "caption_tr": "Dört yüz arşınlık saydam mavi buzul falezinin içinde yatay kara World Terror kül şeritleri ve anında donmuş kadim bir savaş gemisi; ıslak bazalt çakıllı kıyıda kapı aralığının önünde hafif yeşil nokta ışığı veren altıgen kurşun-pirinç kara-kutu sondası."
+      "title_tr": "Büyük Buzul Duvarı, Donmuş Kalyon ve Altıgen Kayıt Sandığı",
+      "caption_tr": "Dört yüz arşınlık saydam mavi buzul falezinin içinde siyah World Terror kül şeritleriyle birlikte donmuş kadim ahşap keşif kalyonu; bazalt çakıllı kıyıda kırık küreklerin yanında yeşil kristalli işlemeli kurşun-pirinç altıgen sandık."
     }
   ]
 }

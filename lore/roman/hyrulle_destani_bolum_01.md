@@ -73,6 +73,8 @@ Ve Hyrulle, belki de hayatında ilk kez, kimsenin aramadığı sıradan bir gezg
 ## Sahne II — *Güneşli Pazarlar, Atlı Kervanlar ve Elli Vagon Hattı*
 *(İkinci Halka · Heliopolis — Dördüncü Ay, `118. Gün`)*
 
+![Heliopolis — Güneş Kulesi, Kervan Pazarı ve Çoklu Vagon Garı](../visuals/04_heliopolis_gunes_kulesi.webp)
+
 Sabahın yedisinde **Heliopolis**, kavrulmuş susam, taze nane, sıcak at teri ve yeni biçilmiş buğday gibi kokardı.
 
 Kimse burayı dışarıdan anlatan yaşlı bilginlerin yazdığı gibi soğuk, taş duvarlı bir bürokrasi kalesi sanmamalıydı. Evet, meydanın tam doğu ucunda **Güneş Kulesi** dedikleri o yüksek, düz tepeli kumtaşı kule yükseliyordu; evet, iki yanındaki köşeli büyük aslan heykelleri hâlâ rüzgârla yarışıyordu ve kentin yüksek katlı odalarında ticaret vergilerini hesaplayan ciddi kâtipler oturuyordu. Ama o kulenin eteklerinden dışarı doğru açılan **Heliopolis Meydanı**, İkinci Halka’nın en özgür, en gürültülü ve en renkli pazarlarından biriydi.
@@ -141,6 +143,8 @@ Hyrulle ise gece nöbetini almak için her zamanki gibi garın en ucundaki sessi
 
 ## Sahne III — *Saat `03:17`: Sessiz Hat ve Kırağılı Vagon*
 *(İkinci Halka · Heliopolis Çoklu Vagon Garı — Yüz Yirminci Gece)*
+
+![Gece Yarısı Kırağılı Yük Vagonları ve Kızıl Geçit Kemeri](../visuals/22_altigen_kapi_hayalet_katar.webp)
 
 Gündüzleri pazar şenliğiyle, at kişnemeleriyle ve güvercin sesleriyle taşan *Heliopolis*, gece yarısından sonra çöle has berrak, huzurlu bir sessizliğe bürünürdü.
 
@@ -419,6 +423,8 @@ O an, akşamın sıcak rüzgârı bir anda üşüttü.
 Bu bir demirci işi değildi, bir simyacı iksiri de değildi. Bu, yıllar önce kırk gece sissiz çam tepelerinde bekleyerek buldukları — ve dünyada hiçbir ustanın **üretimini bilmediği** — Eron’un nadir **Nightosfer Bağ-Küresi**’nin dış kabuğundan kopmuş bir parçaydı.
 
 “Dün gece,” dedi Eron, parmaklarını ateşin sıcaklığına tutarak ama gözlerini ateşten ayırmadan. “Kasabanın dışındaki taş **Durgunluk Kuyu**mu bulmuşlar. Küreyi su sütunundan söküp **Verdict Mesa**’daki çukurlarına götürmüşler. Kuyunun kapağına da yalnızca bu zarfı bırakmışlar.”
+
+![Verdict Mesa — Kızıl Kanyon Köprüsü ve Dört-Diskli Çukur](../visuals/11_verdict_mesa_kanyon.webp)
 
 Hyrulle zarfın içindeki ince pirinç levhayı ateşin ışığına eğip üzerine iğneyle kazınmış kısa mesajı okudu:
 
