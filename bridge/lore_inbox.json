@@ -175,6 +175,32 @@
         "map_change_required": false,
         "poi_coords_modified": false
       }
+    },
+    {
+      "id": "lore_0006",
+      "ts": "2026-12-29T08:46:29Z",
+      "status": "pending",
+      "submitted_by": "lore-chat",
+      "type": "world_law",
+      "title": "Özgür Evren Tonu, Orta Çağ–Keşif Çağı Teknoloji Kademeleri, Nightosfer Bağ-Küreleri ve Hyrulle Bölüm I Revizyonu",
+      "payload": {
+        "action": "world_tone_tech_recalibration_and_ch1_rewrite",
+        "canon_updates": [
+          "Özgür ve yaşayan dünya tonu (güneşli yollar, canlı pazarlar, sıcak hanlar, atlı gezginler)",
+          "3 Kademeli Teknoloji Yasası: Orta Çağ & Keşif Çağı kervan/atlı temeli -> Brasshaven/Heliopolis gibi şehirlerde çoklu vagon sistemleri, pistonlar, temel elektrik devreleri, çarklı sistemler ve güçlü patlayıcılar -> çok nadir mucitlerin aşırı gelişmiş tekil cihazları",
+          "Nightosfer Canlıları: Bağ-Küreleri üretilemez; ışınlanma gücüne sahip çok nadir Nightosfer canlılarının doğal çekirdeğidir ve basit pistonlu Durgunluk Kuyularında saklanır"
+        ],
+        "files_modified": [
+          "lore/UNIVERSE_RULES.md",
+          "lore/08_yan_evren_kronikleri_ve_mikro_hikayeler.md",
+          "lore/07_parallel_universe_gazetteer_and_coords.json",
+          "lore/visuals/manifest.json",
+          "lore/roman/hyrulle_destani_bolum_01.md"
+        ],
+        "chapter_1_words": 6084,
+        "map_change_required": false,
+        "poi_coords_modified": false
+      }
     }
   ]
 }

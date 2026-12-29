@@ -79,7 +79,7 @@
       "name_tr": "6. Halka: Farther Lands (Cetvel Kıtalar, Barkod Şeritleri ve Dünya-Kenarı Çağlayanı)",
       "name_en": "RING VI: THE FARTHER LANDS (STRIPE DECAY & ABYSSAL ESCARPMENT)",
       "summary_tr": "Genişletilmiş Farther Lands: cetvel-tarak yarımadaları, dikey kırılma uçurumları, kuzeybatı camgöbeği sisli sarmaşık duvarları, yüz çanlı sütun galerileri ve İç Hiçlik'e dökülen 360° beyaz çağlayan.",
-      "essay_tr": "Altıncı Halka'nın iç kuşağında uzay-dokusu fazı tek eksende kilitlenir ve kıtaları cetvelle çizilmiş paralel taş-kum bantlarına dönüştürür; bu şeritlere kurulan kızıl-aether bataryalar uzay hatasıyla yan yana yüz kez çoğalır. Orta kuşakta kuantum-faz uzay-adımı bütünlüğü çöker: her ikinci koordinat sütunu silinerek yürünmesi imkânsız Barkod ve Tarak Şeritleri'ni (Stripe & Comb Lands) doğurur. En dış eşikte taban kayası bile siyah dişler halinde ufalanır ve bütün dünya okyanusu bembeyaz köpüklü bir çağlayan halinde Yedinci Halka'nın boşluğuna dökülür.",
+      "essay_tr": "Altıncı Halka'nın iç kuşağında uzay-dokusu fazı tek eksende kilitlenir ve kıtaları cetvelle çizilmiş paralel taş-kum bantlarına dönüştürür; bu şeritlere kurulan kızıl-cevher bataryalar uzay hatasıyla yan yana yüz kez çoğalır. Orta kuşakta uzay-doku uzay-adımı bütünlüğü çöker: her ikinci koordinat sütunu silinerek yürünmesi imkânsız Barkod ve Tarak Şeritleri'ni (Stripe & Comb Lands) doğurur. En dış eşikte taban kayası bile siyah dişler halinde ufalanır ve bütün dünya okyanusu bembeyaz köpüklü bir çağlayan halinde Yedinci Halka'nın boşluğuna dökülür.",
       "scale_km_range": "124.000.000 → 166.000.000 km",
       "known_to_humanity": false,
       "scale_note_tr": "İnsanlık Tarafından Bilinmiyor — Cetvel Kıtalar & Tarak Şeritleri"
@@ -117,7 +117,7 @@
       "r_out": 0.896,
       "name_tr": "9. Halka: Büyük Dış Hiçlik (Çoooook Uzun Void Uçurumu)",
       "name_en": "RING IX: THE GREAT OUTER VOID (THE ENDLESS GULF)",
-      "summary_tr": "Harita yarıçapının tam %25'ini kaplayan uçsuz bucaksız kozmik boşluk; kopuk kuantum-faz koordinat yayları, üç dev fosil deniz-titanı iskeleti, yüzen sınır kaleleri, On Altın Heykelli Sarmaşık Geçidi ve Güneydoğu Tekillik Kasırgası.",
+      "summary_tr": "Harita yarıçapının tam %25'ini kaplayan uçsuz bucaksız kozmik boşluk; kopuk uzay-doku koordinat yayları, üç dev fosil deniz-titanı iskeleti, yüzen sınır kaleleri, On Altın Heykelli Sarmaşık Geçidi ve Güneydoğu Tekillik Kasırgası.",
       "essay_tr": "Ouroboria'nın dış limanlarından öteye uzanan Dokuzuncu Halka, harita yarıçapının dörtte birini tek başına kaplayan devasa bir kozmik okyanus-boşluktur. Koordinat çizgileri burada basamaklı kırık yaylara ve Tanımsız-Faz boşluklarına dağılır; derinliklerde boynuzlu kafatasları ve kırık kaburgalarıyla üç dev Deniz-Titanı Fosili süzülür. Güneybatıda On Altın Şövalye Heykeli'nin beklediği Sarmaşık Geçidi ve Sahte-Ocak Yıldız Girdabı parıldarken, güneydoğu koyunda binlerce fersahlık Hiçlik-Tekilliği Kasırgası (THE ABYSSAL MAELSTROM) gümüş bulut kollarını savurur.",
       "scale_km_range": "206.000.000 → 242.000.000 km",
       "known_to_humanity": false,
@@ -423,7 +423,7 @@
       "r_norm": 0.17473,
       "theta_deg": -52.0,
       "biome": "Copper-Vein Coastal Hills, Coal Valleys & Viaducts",
-      "story_tr": "Bakır buhar boruları, rüzgârla dönen dev pirinç dişli kuleleri ve kıyı boyunca uzanan kızıl-aether demiryolu viyadükleriyle ünlü mühendisler yarımadasıdır. Kömür vadilerindeki otomatik dökümhaneler, Orta Dünya'nın tüm vagon raylarını ve fener merceklerini tek başına üretirdi. Üçüncü Çağ'da ateşkes görüşmesi için yarımadada toplanan iki müttefik ordunun üzerine sislerin içinden beliren meçhul bir hava gemisi patlayıcı bıraktığında, her iki taraf diğerinin pusu kurduğunu sanarak birbirine girmiştir. Doğu mahalleleri hâlâ yarı çökmüş saat kuleleri ve hiç durmadan boşa dönen dev çarklarla doludur.",
+      "story_tr": "Bakır buhar boruları, rüzgârla dönen dev pirinç dişli kuleleri ve kıyı boyunca uzanan kızıl-cevher demiryolu viyadükleriyle ünlü mühendisler yarımadasıdır. Kömür vadilerindeki otomatik dökümhaneler, Orta Dünya'nın tüm vagon raylarını ve fener merceklerini tek başına üretirdi. Üçüncü Çağ'da ateşkes görüşmesi için yarımadada toplanan iki müttefik ordunun üzerine sislerin içinden beliren meçhul bir hava gemisi patlayıcı bıraktığında, her iki taraf diğerinin pusu kurduğunu sanarak birbirine girmiştir. Doğu mahalleleri hâlâ yarı çökmüş saat kuleleri ve hiç durmadan boşa dönen dev çarklarla doludur.",
       "urban_class": "imperial_capital",
       "arch_style": "brasshaven_clockwork",
       "is_coastal": true,
@@ -442,7 +442,7 @@
       "r_norm": 0.18781,
       "theta_deg": -41.0,
       "biome": "Basalt-Armored Fortress & Drydock Island",
-      "story_tr": "Brasshaven'ın doğu açıklarında doğal kayalıkları boydan boya perçinli dövme demir levhalarla ve bazalt dalgakıranlarla kaplanmış askeri tersane adasıdır. Kuru havuzlarında ok işlemez kızıl-aether dretnotları ve kıtalararası keşif zeplinlerinin bakır omurgaları çatılmıştır. Tersanenin sualtı kapakları yalnızca iki ayrı kuleden aynı anda çevrilen şifreli dişli anahtarlarla açılır. İç savaştan sonra mühürlenen üçüncü kızakta, yapımı yarıda kalmış üç katlı bir buharlı buz-kırıcı hâlâ kızak yağlarının üzerinde bekler.",
+      "story_tr": "Brasshaven'ın doğu açıklarında doğal kayalıkları boydan boya perçinli dövme demir levhalarla ve bazalt dalgakıranlarla kaplanmış askeri tersane adasıdır. Kuru havuzlarında ok işlemez kızıl-cevher dretnotları ve kıtalararası keşif zeplinlerinin bakır omurgaları çatılmıştır. Tersanenin sualtı kapakları yalnızca iki ayrı kuleden aynı anda çevrilen şifreli dişli anahtarlarla açılır. İç savaştan sonra mühürlenen üçüncü kızakta, yapımı yarıda kalmış üç katlı bir buharlı buz-kırıcı hâlâ kızak yağlarının üzerinde bekler.",
       "urban_class": "regional_city",
       "arch_style": "brasshaven_clockwork",
       "is_coastal": true,
@@ -499,7 +499,7 @@
       "r_norm": 0.16352,
       "theta_deg": 26.0,
       "biome": "Alluvial Grain Delta, Salt Marshes & Harbor Cliffs",
-      "story_tr": "Tatlısu nehirlerinin tuzlu haliçlerle buluştuğu alüvyonlu deltası sayesinde Orta Dünya'nın tahıl ve kurutulmuş balık üretiminin yüzde seksenini karşılayan bereketli kıyı ülkesidir. Liman ağzındaki dev savunma feneri, kızıl-aether dişlileriyle 360 derece dönerek yaklaşan kuşatma gemilerine alevli ok yağdıran mekanik bir burç olarak tasarlanmıştır. Büyük Kıtlık Kışı'nda isyancı ordular krallığı açlıkla diz çöktürmek için bu deltayı kuşattığında, muhafızların başı altmış dört kurutulmuş balık ödülüyle biçilmiştir. Kuşatma boyunca sönmeyen fener kubbesi, açlığa direnen kıyı halkının sembolü olarak kalmıştır.",
+      "story_tr": "Tatlısu nehirlerinin tuzlu haliçlerle buluştuğu alüvyonlu deltası sayesinde Orta Dünya'nın tahıl ve kurutulmuş balık üretiminin yüzde seksenini karşılayan bereketli kıyı ülkesidir. Liman ağzındaki dev savunma feneri, kızıl-cevher dişlileriyle 360 derece dönerek yaklaşan kuşatma gemilerine alevli ok yağdıran mekanik bir burç olarak tasarlanmıştır. Büyük Kıtlık Kışı'nda isyancı ordular krallığı açlıkla diz çöktürmek için bu deltayı kuşattığında, muhafızların başı altmış dört kurutulmuş balık ödülüyle biçilmiştir. Kuşatma boyunca sönmeyen fener kubbesi, açlığa direnen kıyı halkının sembolü olarak kalmıştır.",
       "urban_class": "imperial_capital",
       "arch_style": "pyroclast_basalt",
       "is_coastal": false,
@@ -518,7 +518,7 @@
       "r_norm": 0.15137,
       "theta_deg": 18.0,
       "biome": "Estuary Peninsula & Timbered River Moat",
-      "story_tr": "Heliopolis ile Brinewatch arasındaki nehir ağzında, dışta su hendeği ve meşe gözetleme kuleleriyle, içte ise kusursuz bir taş altıgen surla çevrili serbest ticaret şehridir. Altıgen surun dört ana kapısı, baskın anında tonlarca çakıl ve demir parmaklığı bir saniyede indiren kızıl-aether tuzaklarıyla donatılmıştır. Şehir meydanındaki gece-kuşu kabartmalı bazalt kemer, güneydoğudaki volkanik kalderaya uzanan gizli yeraltı ikmal yolunun mühürlü girişidir. Demiryolu kervanları ile deniz kaçakçıları arasındaki tüm rehine ve harita takasları bu altıgen avluda yapılır.",
+      "story_tr": "Heliopolis ile Brinewatch arasındaki nehir ağzında, dışta su hendeği ve meşe gözetleme kuleleriyle, içte ise kusursuz bir taş altıgen surla çevrili serbest ticaret şehridir. Altıgen surun dört ana kapısı, baskın anında tonlarca çakıl ve demir parmaklığı bir saniyede indiren kızıl-cevher tuzaklarıyla donatılmıştır. Şehir meydanındaki gece-kuşu kabartmalı bazalt kemer, güneydoğudaki volkanik kalderaya uzanan gizli yeraltı ikmal yolunun mühürlü girişidir. Demiryolu kervanları ile deniz kaçakçıları arasındaki tüm rehine ve harita takasları bu altıgen avluda yapılır.",
       "urban_class": "regional_city",
       "arch_style": "heliopolis_sandstone",
       "is_coastal": true,
@@ -613,7 +613,7 @@
       "r_norm": 0.19155,
       "theta_deg": 133.0,
       "biome": "Lush Mangrove & Lilypad Atoll",
-      "story_tr": "İlk haritalarda tamamen ıssız bir mangrov kayalığı olarak işaretlenen, ancak aylar sonra fırtınadan sığınan denizcilerin ortasında yirmi arşınlık yosunlu bir taş kurbağa heykeli bulduğu neşeli ve tuhaf adadır. Adaya yerleşen münzevi topluluk, savaşlarla hiç ilgilenmeyip açıklanamaz büyüklükte zümrüt rezonans kütleleri istiflemiş ve kıyılarını kurbağa fenerleriyle donatmıştır. Bir savaş lordu kıyıya ok topları dizerek adayı haraca bağlamak istediğinde, ada sakinleri tek bir kılıç çekmeden pnömatik aether mancınıklarıyla kuşatma gemilerini açık denize geri sektirmiştir. Taş kurbağanın ağzından her sabah tatlı yağmur suyu akar.",
+      "story_tr": "İlk haritalarda tamamen ıssız bir mangrov kayalığı olarak işaretlenen, ancak aylar sonra fırtınadan sığınan denizcilerin ortasında yirmi arşınlık yosunlu bir taş kurbağa heykeli bulduğu neşeli ve tuhaf adadır. Adaya yerleşen münzevi topluluk, savaşlarla hiç ilgilenmeyip açıklanamaz büyüklükte zümrüt rezonans kütleleri istiflemiş ve kıyılarını kurbağa fenerleriyle donatmıştır. Bir savaş lordu kıyıya ok topları dizerek adayı haraca bağlamak istediğinde, ada sakinleri tek bir kılıç çekmeden pnömatik kızıl-cevher mancınıklarıyla kuşatma gemilerini açık denize geri sektirmiştir. Taş kurbağanın ağzından her sabah tatlı yağmur suyu akar.",
       "arch_style": "maritime_canal",
       "is_coastal": true,
       "sea_azimuth_deg": 105.0,
@@ -763,7 +763,7 @@
       "r_norm": 0.2121,
       "theta_deg": -125.0,
       "biome": "Concentric Three-Ring Artificial Obsidian Fortress Island",
-      "story_tr": "Umbrawood açıklarında okyanusun ortasına inşa edilmiş, bulutlara yükselen üç eşmerkezli mor-damarlı obsidyen surdan ve dört dar köprü kolundan oluşan efsanevi deniz hapishanesidir. Halkaların arasındaki su hendekleri aşırı yüklü uzay-yoğunluğu kilidi mahzenleriyle donatıldığından izinsiz yaklaşan her tekne anında karanlığa gömülür. Merkez kuledeki ışıksız hücreye kapatılan başstratejist, avludaki açık renk taş karoları harita üzerinde Mors alfabesi gibi dizerek gökyüzündeki müttefikine şifreli mesaj göndermiştir. Dışarıdan sürülen manyetik ray piston tüneli ve durgunluk incisiyle gerçekleştirilen firar, zindan tarihinin en kusursuz zekâ zaferi sayılır.",
+      "story_tr": "Umbrawood açıklarında okyanusun ortasına inşa edilmiş, bulutlara yükselen üç eşmerkezli mor-damarlı obsidyen surdan ve dört dar köprü kolundan oluşan efsanevi deniz hapishanesidir. Halkaların arasındaki su hendekleri aşırı yüklü uzay-yoğunluğu kilidi mahzenleriyle donatıldığından izinsiz yaklaşan her tekne anında karanlığa gömülür. Merkez kuledeki ışıksız hücreye kapatılan başstratejist, avludaki açık renk taş karoları harita üzerinde Mors alfabesi gibi dizerek gökyüzündeki müttefikine şifreli mesaj göndermiştir. Dışarıdan sürülen çarklı vagon rayı piston tüneli ve durgunluk incisiyle gerçekleştirilen firar, zindan tarihinin en kusursuz zekâ zaferi sayılır.",
       "urban_class": "fortress_citadel",
       "arch_style": "aurelian_imperial",
       "is_coastal": true,
@@ -800,7 +800,7 @@
       "r_norm": 0.14427,
       "theta_deg": -29.5,
       "biome": "Temperate Meadow Archipelago & Harbor Terraces",
-      "story_tr": "Büyük Buzul Duvarı'ndan çıkan gemilerin Orta Dünya'da ilk demir attığı tarafsız ticaret ve antlaşma takımadalarıdır. Adalarda kılıç çekmek tüm kıta loncalarının ortak yeminiyle yasaklanmış; ateşkes metinleri merkezdeki sekiz sütunlu mermer çardakta imzalanmıştır. Doğu yamacındaki eski buğday teraslarında Büyük Çiftlik Savaşı'ndan kalma paslı kızıl-aether hasat makineleri hâlâ rüzgârda gıcırdar. Kuzey koyunun sığ sularında ise iç savaşta düşen ilk keşif zeplinlerinden birinin yosun tutmuş bakır kaburgası seçilir.",
+      "story_tr": "Büyük Buzul Duvarı'ndan çıkan gemilerin Orta Dünya'da ilk demir attığı tarafsız ticaret ve antlaşma takımadalarıdır. Adalarda kılıç çekmek tüm kıta loncalarının ortak yeminiyle yasaklanmış; ateşkes metinleri merkezdeki sekiz sütunlu mermer çardakta imzalanmıştır. Doğu yamacındaki eski buğday teraslarında Büyük Çiftlik Savaşı'ndan kalma paslı kızıl-cevher hasat makineleri hâlâ rüzgârda gıcırdar. Kuzey koyunun sığ sularında ise iç savaşta düşen ilk keşif zeplinlerinden birinin yosun tutmuş bakır kaburgası seçilir.",
       "urban_class": "regional_city",
       "arch_style": "brasshaven_clockwork",
       "is_coastal": true,
@@ -909,7 +909,7 @@
       "r_norm": 0.18034,
       "theta_deg": 78.0,
       "biome": "Terraced Acacia Waterfalls Over Bedrock Reactor Crater",
-      "story_tr": "Birinci Çağ'ın beş başmimarının yeraltındaki yasaklı gerçeklik-baskılayıcı çoğaltma laboratuvarlarını gizlemek için yeryüzüne inşa ettiği Beş Kamufle Harika'nın en görkemlisidir. Akasya kemerlerinden dökülen yedi katlı şelaleler ve nadir çiçek terasları, aslında tam altındaki derin bazalt tabanı mahzeninde uzay dokusunu zorlayarak cevher kopyalayan dev kızıl-aether halkasını soğutmak için tasarlanmıştır. Yörünge bombardımanı laboratuvarı vurduğunda bahçelerin orta kubbesi camlaşmış bir kratere çökmüş, ancak dış kemerlerdeki asma şelaleler yıkıntıların üzerine akmaya devam etmiştir.",
+      "story_tr": "Birinci Çağ'ın beş başmimarının yeraltındaki yasaklı gerçeklik-baskılayıcı çoğaltma laboratuvarlarını gizlemek için yeryüzüne inşa ettiği Beş Kamufle Harika'nın en görkemlisidir. Akasya kemerlerinden dökülen yedi katlı şelaleler ve nadir çiçek terasları, aslında tam altındaki derin bazalt tabanı mahzeninde uzay dokusunu zorlayarak cevher kopyalayan dev kızıl-cevher halkasını soğutmak için tasarlanmıştır. Yörünge bombardımanı laboratuvarı vurduğunda bahçelerin orta kubbesi camlaşmış bir kratere çökmüş, ancak dış kemerlerdeki asma şelaleler yıkıntıların üzerine akmaya devam etmiştir.",
       "urban_class": "regional_city",
       "arch_style": "maritime_canal",
       "is_coastal": true,
@@ -928,7 +928,7 @@
       "r_norm": 0.18781,
       "theta_deg": -24.0,
       "biome": "Dune Erg Monument & Cracked Mirror Chamber",
-      "story_tr": "Heliopolis çölünün kuzey kumullarında sekiz dev bazalt çakal heykelinin koruduğu altın kaplamalı basamaklı piramit; batı kayalıklarındaki Pelerinli Bilge Heykeli ile yeraltından aynı gizli çoğaltma ağına bağlı ikinci ve üçüncü kamufle harikalardır. Dışarıdan eski bir güneş tapınağı sanılan piramidin kalbinde, yerel zamanı yavaşlatarak sandıkları ikizleyen ayna-küp reaktörü çalışırdı. İlk yörünge vuruşundan saniyeler önce mühendisler ana çekirdeği söküp kaçırmış; geriye tepesi yarık altın piramit ve kumlara gömülü sekiz çakal muhafız kalmıştır.",
+      "story_tr": "Heliopolis çölünün kuzey kumullarında sekiz dev bazalt çakal heykelinin koruduğu altın kaplamalı basamaklı piramit; batı kayalıklarındaki Pelerinli Bilge Heykeli ile yeraltından aynı gizli çoğaltma ağına bağlı ikinci ve üçüncü kamufle harikalardır. Dışarıdan eski bir güneş tapınağı sanılan piramidin kalbinde, yerel zamanı yavaşlatarak sandıkları ikizleyen ayna-küp kadim düzeneği çalışırdı. İlk yörünge vuruşundan saniyeler önce mühendisler ana çekirdeği söküp kaçırmış; geriye tepesi yarık altın piramit ve kumlara gömülü sekiz çakal muhafız kalmıştır.",
       "urban_class": "regional_city",
       "arch_style": "heliopolis_sandstone",
       "is_coastal": true,
@@ -981,11 +981,11 @@
       "substrate": "land",
       "label_en": "CATACOMB OF TETHER-PEARLS",
       "subtitle_en": "SANDSTONE BLACKMAIL AQUEDUCT & GALLOWS",
-      "name_tr": "Kumtaşı Katakompları ve Cıva-Aether Şantaj Kemeri",
+      "name_tr": "Kumtaşı Katakompları ve Durgunluk Yağı Şantaj Kemeri",
       "r_norm": 0.1609,
       "theta_deg": -7.5,
       "biome": "Subterranean Sandstone Vaults & Mercury-Aether Aqueducts",
-      "story_tr": "Heliopolis çölünün altında alevli huş meşaleleriyle aydınlatılan, dar kemerli ve dolambaçlı kumtaşı katakomplarına gizlenmiş şantaj kalesidir. Duvarlar boyunca uzanan cam kaplı su kemerlerinin tabanına iyonize cıva-aether basılantir; yüzlerce önemli komutan ve tüccardan zorla alınan bağ-incileri kabarcıklı su akıntısıyla taşınarak duvara gömülü dev İnfaz İnci Topu'nun ağzında sıraya dizilirdi. Konsey kararına karşı çıkan birinin isim levhası çevrildiğinde incisi top namlusundan ateşlenir ve kurban saniyesinde taban kayasının altındaki Hiçlik darağacına düşerdi. Ana su bendi kırıldığından beri kuru oluklarda yüzlerce çatlak inci kabuğu rüzgârda şıngırdar.",
+      "story_tr": "Heliopolis çölünün altında alevli huş meşaleleriyle aydınlatılan, dar kemerli ve dolambaçlı kumtaşı katakomplarına gizlenmiş şantaj kalesidir. Duvarlar boyunca uzanan cam kaplı su kemerlerinin tabanına berrak kaynak suyu basılır; yüzlerce önemli komutan ve tüccardan zorla alınan bağ-incileri kabarcıklı su akıntısıyla taşınarak duvara gömülü dev İnfaz İnci Topu'nun ağzında sıraya dizilirdi. Konsey kararına karşı çıkan birinin isim levhası çevrildiğinde incisi top namlusundan ateşlenir ve kurban saniyesinde taban kayasının altındaki Hiçlik darağacına düşerdi. Ana su bendi kırıldığından beri kuru oluklarda yüzlerce çatlak inci kabuğu rüzgârda şıngırdar.",
       "urban_class": "fortress_citadel",
       "arch_style": "heliopolis_sandstone",
       "is_coastal": true,
@@ -1037,11 +1037,11 @@
       "substrate": "land",
       "label_en": "THE BLUFF-PLATE SHOP",
       "subtitle_en": "CLOCKWORK STORE OVER DOUBLE-TNT VAULT",
-      "name_tr": "Blöf-Plakalı Kızıl-Aether Dükkânı",
+      "name_tr": "Blöf-Plakalı Kızıl-Cevher Dükkânı",
       "r_norm": 0.16613,
       "theta_deg": -54.5,
       "biome": "Hewn-Basalt Market Street & Double-Bottom Cellar",
-      "story_tr": "Brasshaven'ın batı çarşısında dışarıdan yalnızca basit pistonlar, lambalar ve bakır saatler satan mütevazı bir kızıl-aether dükkânı gibi görünen ünlü tuzak binasıdır. Tezgâhın tam ortasında herkesin göreceği biçimde bırakılmış taş rezonans diski ustaca bir psikolojik blöftür: davetsiz misafir plakanın sahte olduğunu düşünüp bastığında hiçbir şey olmaz, ancak rahatlayıp arka mahzen kapısını açtığı anda ikinci gizli devre alt kattaki barut fıçılarını uyandırır. Dükkân sahibi bu tek plakayla üç ayrı sendika tahsildarını tek kılıç sallamadan eli boş geri çevirmiştir.",
+      "story_tr": "Brasshaven'ın batı çarşısında dışarıdan yalnızca basit pistonlar, lambalar ve bakır saatler satan mütevazı bir kızıl-cevher dükkânı gibi görünen ünlü tuzak binasıdır. Tezgâhın tam ortasında herkesin göreceği biçimde bırakılmış taş rezonans diski ustaca bir psikolojik blöftür: davetsiz misafir plakanın sahte olduğunu düşünüp bastığında hiçbir şey olmaz, ancak rahatlayıp arka mahzen kapısını açtığı anda ikinci gizli devre alt kattaki barut fıçılarını uyandırır. Dükkân sahibi bu tek plakayla üç ayrı sendika tahsildarını tek kılıç sallamadan eli boş geri çevirmiştir.",
       "urban_class": "market_town",
       "arch_style": "brasshaven_clockwork",
       "is_coastal": true,
@@ -1147,11 +1147,11 @@
       "substrate": "land",
       "label_en": "SCAFFOLD OF TWO HUNDRED TITANS",
       "subtitle_en": "BLIND-BEAST DROP & PHASE-BEACON TOWER",
-      "name_tr": "İki-Yüz Kör-Dev İndirme Kulesi ve Frekans-Tetikli İskele",
+      "name_tr": "İki-Yüz Kör-Dev İndirme Kulesi ve Elektrik-Tetikli İskele",
       "r_norm": 0.15978,
       "theta_deg": 96.0,
       "biome": "Wool-Insulated Sky-Scaffold Over Jungle Pass",
-      "story_tr": "Virelia'nın kuzey orman geçidinin üzerinde, tamamı sesi emen koyu gri yün taşlarla kaplanmış yüksek gökyüzü iskelesidir. Kuşatma ordusu vadiye girdiğinde yün kapaklar aynı anda açılmış ve karanlık mağaralardan yukarı taşınmış iki yüz adet öfkeli Kör Yeraltı Devi düşman saflarının tam ortasına yağmur gibi indirilmiştir. Kulenin yanındaki küçük su havuzunda ise komutanın cep tipi frekans tetikleyicisinı çekmesiyle yüzlerce bağ-incisini aynı salisede tetikleyip boş vadide tam teçhizatlı bir zırhlı lejyon belirmesini sağlayan anlık-çağrı makinesi durur.",
+      "story_tr": "Virelia'nın kuzey orman geçidinin üzerinde, tamamı sesi emen koyu gri yün taşlarla kaplanmış yüksek gökyüzü iskelesidir. Kuşatma ordusu vadiye girdiğinde yün kapaklar aynı anda açılmış ve karanlık mağaralardan yukarı taşınmış iki yüz adet öfkeli Kör Yeraltı Devi düşman saflarının tam ortasına yağmur gibi indirilmiştir. Kulenin yanındaki küçük su havuzunda ise komutanın cep tipi temel elektrik şalterinı çekmesiyle yüzlerce bağ-incisini aynı salisede tetikleyip boş vadide tam teçhizatlı bir zırhlı lejyon belirmesini sağlayan anlık-çağrı makinesi durur.",
       "arch_style": "maritime_canal",
       "is_coastal": true,
       "sea_azimuth_deg": 300.0,
@@ -1169,7 +1169,7 @@
       "r_norm": 0.19528,
       "theta_deg": 48.0,
       "biome": "Slag-Iron Foundry Valley",
-      "story_tr": "Pyroclast'ın kuzey vadisinde, boyut geçitlerinin önüne dönen bir ok-ve-barut kasırgası örerek düşman takviyelerini geçitten çıktıkları anda biçen Gök-Girdabı Kalkanı'nın tasarlandığı zırhlı dökümhanedir. Aynı avluda reçine-aether ve bal kütlelerinın karşılıklı piston vuruşlarıyla ağır ağır yürüyen otuz arşınlık zırhlı Kuşatma Devi inşa edilmiştir. Savaşın sonunda aşırı ısınan ana kazan patladığında yürüyen dev olduğu yerde diz çökmüş; devasa demir gövdesi bugün vadinin ortasında yosun tutmuş bir anıt gibi yükselir.",
+      "story_tr": "Pyroclast'ın kuzey vadisinde, boyut geçitlerinin önüne dönen bir ok-ve-barut kasırgası örerek düşman takviyelerini geçitten çıktıkları anda biçen Gök-Girdabı Kalkanı'nın tasarlandığı zırhlı dökümhanedir. Aynı avluda reçine ve bal kütlelerinın karşılıklı piston vuruşlarıyla ağır ağır yürüyen otuz arşınlık zırhlı Kuşatma Devi inşa edilmiştir. Savaşın sonunda aşırı ısınan ana kazan patladığında yürüyen dev olduğu yerde diz çökmüş; devasa demir gövdesi bugün vadinin ortasında yosun tutmuş bir anıt gibi yükselir.",
       "urban_class": "market_town",
       "arch_style": "pyroclast_basalt",
       "is_coastal": true,
@@ -1262,7 +1262,7 @@
       "r_norm": 0.28345,
       "theta_deg": 90.0,
       "biome": "Amplified Obsidian Basalt Crags & Cross-Lava Cascades",
-      "story_tr": "Güney Araftaşı Boğazı'nın tam karşısında yükselen, mahkûmların dört odalı acımasız bir eleme kutusundan geçirilerek kabul edildiği sarp bazalt yarımadasıdır. Her gündüz gökyüzünden bırakılan patlayıcılar ve kör canavarlarla dövülen esirler, her gece hayatta kalabilmek için yıkılan hücre duvarlarını kendi elleriyle yeniden örmeye zorlanmıştır. Çapraz lav şelalelerinin arasından inen Cehennem Merdivenleri'nin en dibinde ise sular altında kalmış tuhaf ve ölümcül derecede sessiz bir Batık Köy yatar. Köyün altındaki mühürlü mahzende, patlamasına beş saniye kala durdurulmuş Dünya-Yıkan makinenin soğumuş kızıl-aether kalbi durur.",
+      "story_tr": "Güney Araftaşı Boğazı'nın tam karşısında yükselen, mahkûmların dört odalı acımasız bir eleme kutusundan geçirilerek kabul edildiği sarp bazalt yarımadasıdır. Her gündüz gökyüzünden bırakılan patlayıcılar ve kör canavarlarla dövülen esirler, her gece hayatta kalabilmek için yıkılan hücre duvarlarını kendi elleriyle yeniden örmeye zorlanmıştır. Çapraz lav şelalelerinin arasından inen Cehennem Merdivenleri'nin en dibinde ise sular altında kalmış tuhaf ve ölümcül derecede sessiz bir Batık Köy yatar. Köyün altındaki mühürlü mahzende, patlamasına beş saniye kala durdurulmuş Dünya-Yıkan makinenin soğumuş kızıl-cevher kalbi durur.",
       "urban_class": "fortress_citadel",
       "arch_style": "amplified_terrace",
       "is_coastal": true,
@@ -1445,7 +1445,7 @@
       "r_norm": 0.322,
       "theta_deg": -90.0,
       "biome": "Rectilinear Phase-Aligned Flooded Breach Corridor",
-      "story_tr": "Kuzey Far Lands duvarını cetvelle açılmış bir koridor gibi boydan boya yaran ana keşif gediği ve kıtalararası kızıl-aether İnci Fırlatma Topu'nun varış boğazıdır. Orta Dünya'nın sınır kulelerinden ateşlenen ağır menzilli inciler milyonlarca arşınlık denizi tek sıçrayışta aşarak bu dar su koridorunun girişindeki taş iskeleye düşer. İki ünlü yolcu bu gedikten yalnızca birkaç yüz adım arayla içeri girdikleri halde, duvarın içindeki kayan-nokta sapması yüzünden Beşinci Halka'nın bambaşka iki ucuna savrulmuştur. Koridor duvarlarına paslı demir mesafe halkaları çakılıdır.",
+      "story_tr": "Kuzey Far Lands duvarını cetvelle açılmış bir koridor gibi boydan boya yaran ana keşif gediği ve kıtalararası kızıl-cevher İnci Fırlatma Topu'nun varış boğazıdır. Orta Dünya'nın sınır kulelerinden ateşlenen ağır menzilli inciler milyonlarca arşınlık denizi tek sıçrayışta aşarak bu dar su koridorunun girişindeki taş iskeleye düşer. İki ünlü yolcu bu gedikten yalnızca birkaç yüz adım arayla içeri girdikleri halde, duvarın içindeki kayan-nokta sapması yüzünden Beşinci Halka'nın bambaşka iki ucuna savrulmuştur. Koridor duvarlarına paslı demir mesafe halkaları çakılıdır.",
       "urban_class": "ruin_sanctuary",
       "arch_style": "farlands_cliff",
       "is_coastal": false,
@@ -1464,7 +1464,7 @@
       "r_norm": 0.37,
       "theta_deg": 96.0,
       "biome": "Lantern-Lit Honeycomb Cliff Caverns & Suspension Spans",
-      "story_tr": "Güney Far Lands duvarının dev balpeteği kovuklarına binlerce meşale, sedir asma köprüler ve su çarkları kurularak inşa edilmiş üç mahalleli (İnşaatçılar, Çiftçiler ve Muhafızlar) özgür sınır cumhuriyetidir. Orta Dünya'nın savaşlarından kaçan yüzlerce aile yıllarca bu sonsuz taş tünellerde mantar tarlaları ve yeraltı bahçeleriyle barış içinde yaşamıştır. Ne var ki eski sendikanın kalıntıları gökyüzünden reçine-aether-pistonlu patlayıcı planör filosu göndererek dış kemer mahallelerini bombalamıştır. Sağ kalan halk, hiçbir bombardımanın ulaşamayacağı iç tünel katmanlarına çekilerek kapılarını taşla örmüştür.",
+      "story_tr": "Güney Far Lands duvarının dev balpeteği kovuklarına binlerce meşale, sedir asma köprüler ve su çarkları kurularak inşa edilmiş üç mahalleli (İnşaatçılar, Çiftçiler ve Muhafızlar) özgür sınır cumhuriyetidir. Orta Dünya'nın savaşlarından kaçan yüzlerce aile yıllarca bu sonsuz taş tünellerde mantar tarlaları ve yeraltı bahçeleriyle barış içinde yaşamıştır. Ne var ki eski sendikanın kalıntıları gökyüzünden reçine-pistonlu patlayıcı planör filosu göndererek dış kemer mahallelerini bombalamıştır. Sağ kalan halk, hiçbir bombardımanın ulaşamayacağı iç tünel katmanlarına çekilerek kapılarını taşla örmüştür.",
       "urban_class": "fortress_citadel",
       "arch_style": "farlands_cliff",
       "is_coastal": true,
@@ -1844,11 +1844,11 @@
       "substrate": "land",
       "label_en": "CHAMBER-SANDS",
       "subtitle_en": "VAULT OF THE LAST AETHER REACTORS",
-      "name_tr": "Son Reaktör Kumulu",
+      "name_tr": "Son Kadim Düzenek Kumulu",
       "r_norm": 0.482,
       "theta_deg": -19.5,
       "biome": "Monochrome Pale-Oak Border & Endless Copper-Vault Erg",
-      "story_tr": "Rengi tamamen çekilmiş solgun gri meşe ormanının bıçak gibi kesilip yerini uçsuz bucaksız kızgın kumullara bıraktığı doğu şerit platosudur. Görünmez Sendika, ağır graviton çekicilerinin tekeline sahip olmak için Orta Dünya'daki tüm bakır-ve-tüf Kadim Reaktör Mahzenleri'ni kazmalarla parçaladığında, yıkımdan kurtulan son el değmemiş reaktör mahzeni bu kumların kırk arşın altında kalmıştır. Mahzenin bakır ızgaralı koridorlarını rüzgâr sıçrayışlarıyla dönen kadim bir ateş-rüzgâr muhafızı bekler. İçerideki tunç kilitli kasalar yalnızca adil bir sınavı tek nefeste geçenlere açılır.",
+      "story_tr": "Rengi tamamen çekilmiş solgun gri meşe ormanının bıçak gibi kesilip yerini uçsuz bucaksız kızgın kumullara bıraktığı doğu şerit platosudur. Görünmez Sendika, ağır ağır-çekim çekicilerinin tekeline sahip olmak için Orta Dünya'daki tüm bakır-ve-tüf Kadim Mucit Mahzenleri'ni kazmalarla parçaladığında, yıkımdan kurtulan son el değmemiş kadim düzenek mahzeni bu kumların kırk arşın altında kalmıştır. Mahzenin bakır ızgaralı koridorlarını rüzgâr sıçrayışlarıyla dönen kadim bir ateş-rüzgâr muhafızı bekler. İçerideki tunç kilitli kasalar yalnızca adil bir sınavı tek nefeste geçenlere açılır.",
       "arch_style": "farlands_cliff",
       "is_coastal": true,
       "sea_azimuth_deg": 0.0,
@@ -1992,7 +1992,7 @@
       "r_norm": 0.58228,
       "theta_deg": 91.7,
       "biome": "1D Extruded Southern Selector Causeway",
-      "story_tr": "Uzay-dokusu fazının tek eksende donmasıyla cetvelle çizilmiş gibi dümdüz uzanan güney kara şeridi üzerine kurulmuş, uzay-tekrarı hatası yüzünden yan yana seksen ila yüz kez kendini kopyalamış devasa kızıl-aether Yörünge Bombardıman Bataryası'dır. Yanındaki yerel zaman-büküm bobinli (zaman-büküm bobinli) kule kızıl-aether saat vuruşlarını katlayarak İkinci ve Üçüncü Halka'daki zorba kalelerini bulutların tepesinden tek atışla camlaştırmıştır. Batarya o kadar tehlikeli bir caydırıcıya dönüşmüştür ki, sonunda Sekizinci Halka'dan gönderilen mavi kafatası hava bombardımanıyla ana kontrol rayları eritilerek susturulmuştur. Bugün yüz paralel demir namlu dumanı tüten sessiz bir anıt dizisi halinde ufka uzanır.",
+      "story_tr": "Uzay-dokusu fazının tek eksende donmasıyla cetvelle çizilmiş gibi dümdüz uzanan güney kara şeridi üzerine kurulmuş, uzay-tekrarı hatası yüzünden yan yana seksen ila yüz kez kendini kopyalamış devasa kızıl-cevher Yörünge Bombardıman Bataryası'dır. Yanındaki yerel zaman-büküm bobinli (zaman-büküm bobinli) kule çarklı saat vuruşlarını katlayarak İkinci ve Üçüncü Halka'daki zorba kalelerini bulutların tepesinden tek atışla camlaştırmıştır. Batarya o kadar tehlikeli bir caydırıcıya dönüşmüştür ki, sonunda Sekizinci Halka'dan gönderilen mavi kafatası hava bombardımanıyla ana kontrol rayları eritilerek susturulmuştur. Bugün yüz paralel demir namlu dumanı tüten sessiz bir anıt dizisi halinde ufka uzanır.",
       "urban_class": "fortress_citadel",
       "arch_style": "farlands_cliff",
       "is_coastal": true,
@@ -2011,7 +2011,7 @@
       "r_norm": 0.58414,
       "theta_deg": 13.5,
       "biome": "Quantum-Phase Decoherence Parallel Stripe & Comb Peninsulas",
-      "story_tr": "Kuantum uzay-adımı bütünlüğünün tek kütle genişliğinin altına düşmesiyle her ikinci koordinat sütununun varoluştan silindiği paralel kara ve su şeritleridir. Dış sınıra ilerledikçe ikinci eksendeki basamaklar da kırılır ve barkod şeritleri enine dişlerle yarılarak okyanusun üzerinde dev bir taş tarağa (Comb Lands) dönüşür. Şeritler arasındaki görünmez boşluklara basanlar doğrudan suyun altına çekildiği için yürüyerek geçiş imkânsızdır. Kaşifler bu bölgeyi yalnızca ritmik tıkırtılarla ilerleyen iyon-yelkenli boşluk planörleriyle aşabilir.",
+      "story_tr": "Uzay-adımı bütünlüğünün tek kütle genişliğinin altına düşmesiyle her ikinci koordinat sütununun varoluştan silindiği paralel kara ve su şeritleridir. Dış sınıra ilerledikçe ikinci eksendeki basamaklar da kırılır ve barkod şeritleri enine dişlerle yarılarak okyanusun üzerinde dev bir taş tarağa (Comb Lands) dönüşür. Şeritler arasındaki görünmez boşluklara basanlar doğrudan suyun altına çekildiği için yürüyerek geçiş imkânsızdır. Kaşifler bu bölgeyi yalnızca ritmik tıkırtılarla ilerleyen rüzgâr-yelkenli boşluk planörleriyle aşabilir.",
       "arch_style": "farlands_cliff",
       "is_coastal": true,
       "sea_azimuth_deg": 0.0,
@@ -2085,7 +2085,7 @@
       "r_norm": 0.57222,
       "theta_deg": 106.5,
       "biome": "Outer Stripe Peninsula & Waterfall-Mist Oak Platform",
-      "story_tr": "Güneybatı barkod şeritlerinin şelale uçurumuna kavuştuğu en son kaya dişinin üzerinde, su buharı ve boşluk rüzgârına karşı tek başına kök salmış geniş meşe platformudur. Uçan iyon-yelkenli planörlerle Ouroboria'ya geçmeye çalışan davetsiz orduları tek başına durduran graviton çekicili sınır muhafızı yıllarca bu ağacın dallarında nöbet tutmuştur. Dallara asılı bakır rüzgâr zilleri, bir uçan piston makinesinin titreşimini üç fersah öteden haber verir.",
+      "story_tr": "Güneybatı barkod şeritlerinin şelale uçurumuna kavuştuğu en son kaya dişinin üzerinde, su buharı ve boşluk rüzgârına karşı tek başına kök salmış geniş meşe platformudur. Uçan rüzgâr-yelkenli planörlerle Ouroboria'ya geçmeye çalışan davetsiz orduları tek başına durduran ağır-çekim çekicili sınır muhafızı yıllarca bu ağacın dallarında nöbet tutmuştur. Dallara asılı bakır rüzgâr zilleri, bir uçan piston makinesinin titreşimini üç fersah öteden haber verir.",
       "arch_style": "farlands_cliff",
       "is_coastal": true,
       "sea_azimuth_deg": 15.0,
@@ -2121,7 +2121,7 @@
       "r_norm": 0.60462,
       "theta_deg": 83.5,
       "biome": "Outer Comb-Lands Stone Teeth",
-      "story_tr": "Güney tarak şeritlerinin üzerinde koordinat yuvarlama hatası yüzünden yapışkan pistonu kilitlenip iki dar kaya dişi arasında asılı kalmış kızıl-aether-ve-reçine-aether uçan makinesidir. Makinenin gözlemci bloğu hâlâ her birkaç saniyede bir boşa kıvılcım çakar ama gövde bir arşın bile kıpırdamaz. Pilotunun son anda şelale eşiğine sürüklenmeden önce yan şeride atlayıp bıraktığı deri seyir çantası reçine-aether bloğunun üzerine yapışmış halde durur.",
+      "story_tr": "Güney tarak şeritlerinin üzerinde koordinat yuvarlama hatası yüzünden yapışkan pistonu kilitlenip iki dar kaya dişi arasında asılı kalmış piston-ve-reçine uçan makinesidir. Makinenin gözlemci bloğu hâlâ her birkaç saniyede bir boşa kıvılcım çakar ama gövde bir arşın bile kıpırdamaz. Pilotunun son anda şelale eşiğine sürüklenmeden önce yan şeride atlayıp bıraktığı deri seyir çantası reçine bloğunun üzerine yapışmış halde durur.",
       "arch_style": "farlands_cliff",
       "is_coastal": true,
       "sea_azimuth_deg": 0.0,
@@ -2212,7 +2212,7 @@
       "r_norm": 0.65889,
       "theta_deg": -179.0,
       "biome": "Floating White-Quartz & Obsidian Dock in Western Void",
-      "story_tr": "Batı İç Hiçlik geçişindeki kırık taş köprünün ortasına inşa edilmiş beyaz kuvars ve koyu bazalt korkuluklu küçük yüzen iskeledir. İskelenin merkezindeki cıva-aetherlı cam su sütununun içinde sahipsiz bir boyutsal bağ-incisi yıllardır kabarcıkların üzerinde sekip durur. İnciyi bırakan gezgin Dış Hiçlik'ten hiç dönmemiş, kapağı çekecek nöbetçisi ise çoktan tarihe karışmıştır; yine de hiçbir yolcu o yalnız mühür kapağına dokunmaya kıyamaz.",
+      "story_tr": "Batı İç Hiçlik geçişindeki kırık taş köprünün ortasına inşa edilmiş beyaz kuvars ve koyu bazalt korkuluklu küçük yüzen iskeledir. İskelenin merkezindeki durgunluk yağılı cam su sütununun içinde sahipsiz bir boyutsal bağ-incisi yıllardır kabarcıkların üzerinde sekip durur. İnciyi bırakan gezgin Dış Hiçlik'ten hiç dönmemiş, kapağı çekecek nöbetçisi ise çoktan tarihe karışmıştır; yine de hiçbir yolcu o yalnız mühür kapağına dokunmaya kıyamaz.",
       "urban_class": "market_town",
       "arch_style": "ouroboria_quartz_gold",
       "is_coastal": true,
@@ -2265,11 +2265,11 @@
       "substrate": "land",
       "label_en": "VAULT OF SLAGGED MACES",
       "subtitle_en": "THREE HUNDRED SEVENTEEN SMELTED CORES",
-      "name_tr": "Eritilmiş 317 Graviton Çekici Cephaneliği",
+      "name_tr": "Eritilmiş 317 Ağır-Çekim Çekici Cephaneliği",
       "r_norm": 0.7118,
       "theta_deg": 84.7,
       "biome": "Cratered Eastern Acropolis Lava-Crucible Vault",
-      "story_tr": "Akropol'ün doğu yamacında büyük kuşatmanın yörünge kraterleriyle tavanı delinmiş eski yüksek güvenlikli silah mahzenidir. Dünyadaki tüm surları ve kralları tek vuruşta ezebilecek üç yüz on yedi adet ağır graviton çekici, yanlış ellere geçmesin diye yıllarca burada mühürlü tutulmuştur. Şehrin düşeceği gece Baş Mimar mahzenin altındaki lav bentlerini açarak üç yüz on yedi çekicin tamamını tek gecede cürufa çevirmiştir. Soğuyan bazalt zeminde hâlâ erimiş ağır çekirdeklerin gümüş damarları seçilir.",
+      "story_tr": "Akropol'ün doğu yamacında büyük kuşatmanın yörünge kraterleriyle tavanı delinmiş eski yüksek güvenlikli silah mahzenidir. Dünyadaki tüm surları ve kralları tek vuruşta ezebilecek üç yüz on yedi adet ağır ağır-çekim çekici, yanlış ellere geçmesin diye yıllarca burada mühürlü tutulmuştur. Şehrin düşeceği gece Baş Mimar mahzenin altındaki lav bentlerini açarak üç yüz on yedi çekicin tamamını tek gecede cürufa çevirmiştir. Soğuyan bazalt zeminde hâlâ erimiş ağır çekirdeklerin gümüş damarları seçilir.",
       "urban_class": "market_town",
       "arch_style": "ouroboria_quartz_gold",
       "is_coastal": true,
@@ -2420,7 +2420,7 @@
       "name_tr": "Büyük Dış Hiçlik (Uçsuz Bucaksız Boşluk)",
       "r_norm": 0.80797,
       "theta_deg": -90.0,
-      "biome": "25%-Radius Cosmic Obsidian-Indigo Void & Broken kuantum-faz Graticules",
+      "biome": "25%-Radius Cosmic Obsidian-Indigo Void & Broken Space-Fabric Graticules",
       "story_tr": "Ouroboria'nın dış limanlarından başlayıp Onuncu Halka'nın bozuk ufuk kıyılarına kadar harita yarıçapının tam dörtte birini kaplayan akıl almaz genişlikteki kozmik uçurumdur. Bu uçsuz bucaksız lacivert-obsidyen boşlukta uzay koordinat ağı bile tutunamaz: paralel ve meridyen yayları basamaklı kırık çizgilere ayrışarak yer yer tamamen silinir. Sıradan kanatların ve roketlerin menzilini katbekat aşan bu boşluğu geçmeye kalkışanların çoğu erzakları tükenerek karanlık akıntılarda kaybolmuştur. İbreleri dönen pusulalar burada yalnızca en uzaktaki fırtına ve girdap odaklarını seçebilir.",
       "arch_style": "corrupted_runic",
       "is_coastal": false,
@@ -2621,7 +2621,7 @@
       "name_tr": "Sayıların-Bittiği Çanlı Şamandıra",
       "r_norm": 0.85837,
       "theta_deg": -24.0,
-      "biome": "Broken kuantum-faz Overflow Graticule Arc",
+      "biome": "Broken Space-Fabric Overflow Graticule Arc",
       "story_tr": "Büyük Dış Hiçlik'in R = 0.830 kırık koordinat yayının tam üzerinde, konum ölçerlerin artık rakam yerine tanımsız faz tekilliği vermeye başladığı noktaya zincirlenmiş bakır çanlı yüzen şamandıradır. Bilginler Cemiyeti'nin en yaşlı haritacısı tarafından buraya bırakılan şamandıranın tunç gövdesine tek bir cümle kazınmıştır: 'Bu çizgiden ötesinde mesafe adımla ölçülmez, yalnızca hafızayla hatırlanır.' Boşluk akıntısı her yön değiştirdiğinde çanın tok sesi karanlıkta fersahlarca yayılır.",
       "arch_style": "corrupted_runic",
       "is_coastal": false,
@@ -5031,7 +5031,7 @@
       "r_norm": 0.17051,
       "theta_deg": -87.791,
       "biome": "Dimensional Fold-Gate Plaza & Basalt Archway",
-      "story_tr": "Aurelia Kızıl Katlama Kapısı, 2. Halka'da konumlanan Kızıl-Damar Alt-Boyutu'na açılan boyutsal katlama kapısı merkezidir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış kuantum bağ-küresi odaları durur."
+      "story_tr": "Aurelia Kızıl Katlama Kapısı, 2. Halka'da konumlanan Kızıl-Damar Alt-Boyutu'na açılan boyutsal katlama kapısı merkezidir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış Nightosfer bağ-küresi odaları durur."
     },
     {
       "id": "fg_brasshaven_fold_gate",
@@ -5091,7 +5091,7 @@
       "r_norm": 0.16889,
       "theta_deg": 96.082,
       "biome": "Dimensional Fold-Gate Plaza & Basalt Archway",
-      "story_tr": "Virelia Güney Katlama Kapısı, 2. Halka'da konumlanan Kızıl-Damar Alt-Boyutu'na açılan boyutsal katlama kapısı merkezidir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Virelia Güney Katlama Kapısı, 2. Halka'da konumlanan Kızıl-Damar Alt-Boyutu'na açılan boyutsal katlama kapısı merkezidir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "fg_karstheim_fold_gate",
@@ -5131,7 +5131,7 @@
       "r_norm": 0.17472,
       "theta_deg": -141.813,
       "biome": "Dimensional Fold-Gate Plaza & Basalt Archway",
-      "story_tr": "Verdict Mesa Batı Katlama Kemeri, 2. Halka'da konumlanan Kızıl-Damar Alt-Boyutu'na açılan boyutsal katlama kapısı merkezidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Verdict Mesa Batı Katlama Kemeri, 2. Halka'da konumlanan Kızıl-Damar Alt-Boyutu'na açılan boyutsal katlama kapısı merkezidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "fg_north_amplified_relay",
@@ -5351,7 +5351,7 @@
       "r_norm": 0.20082,
       "theta_deg": 166.42,
       "biome": "Ring 2 — Aurelian Imperial",
-      "story_tr": "Zümrüttepe, 2. Halka'da konumlanan bölgesel ticaret ve zanaat şehridir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış kuantum bağ-küresi odaları durur."
+      "story_tr": "Zümrüttepe, 2. Halka'da konumlanan bölgesel ticaret ve zanaat şehridir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış Nightosfer bağ-küresi odaları durur."
     },
     {
       "id": "city_r2_002",
@@ -5371,7 +5371,7 @@
       "r_norm": 0.17577,
       "theta_deg": -115.74,
       "biome": "Ring 2 — Aurelian Imperial",
-      "story_tr": "Kızılliman, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Kızılliman, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_003",
@@ -5411,7 +5411,7 @@
       "r_norm": 0.19684,
       "theta_deg": 118.69,
       "biome": "Ring 2 — Maritime Canal",
-      "story_tr": "Karatersane, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Karatersane, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_005",
@@ -5471,7 +5471,7 @@
       "r_norm": 0.13751,
       "theta_deg": -73.52,
       "biome": "Ring 2 — Aurelian Imperial",
-      "story_tr": "Bakırrıhtım, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış kuantum bağ-küresi odaları durur."
+      "story_tr": "Bakırrıhtım, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış Nightosfer bağ-küresi odaları durur."
     },
     {
       "id": "city_r2_008",
@@ -5511,7 +5511,7 @@
       "r_norm": 0.14363,
       "theta_deg": -141.13,
       "biome": "Ring 2 — Aurelian Imperial",
-      "story_tr": "Batıocak, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Batıocak, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_010",
@@ -5531,7 +5531,7 @@
       "r_norm": 0.16364,
       "theta_deg": 159.64,
       "biome": "Ring 2 — Maritime Canal",
-      "story_tr": "Sarpyurt, 2. Halka'da konumlanan bölgesel ticaret ve zanaat şehridir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış kuantum bağ-küresi odaları durur."
+      "story_tr": "Sarpyurt, 2. Halka'da konumlanan bölgesel ticaret ve zanaat şehridir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış Nightosfer bağ-küresi odaları durur."
     },
     {
       "id": "city_r2_011",
@@ -5691,7 +5691,7 @@
       "r_norm": 0.21023,
       "theta_deg": 52.4,
       "biome": "Ring 2 — Pyroclast Basalt",
-      "story_tr": "Altınsırt, 2. Halka'da konumlanan çifte burçlu stratejik sınır kalesidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Altınsırt, 2. Halka'da konumlanan çifte burçlu stratejik sınır kalesidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_019",
@@ -5711,7 +5711,7 @@
       "r_norm": 0.16711,
       "theta_deg": -82.31,
       "biome": "Ring 2 — Aurelian Imperial",
-      "story_tr": "Buzkoru, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Buzkoru, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_020",
@@ -5731,7 +5731,7 @@
       "r_norm": 0.1664,
       "theta_deg": 146.63,
       "biome": "Ring 2 — Maritime Canal",
-      "story_tr": "Ayburun, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Ayburun, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_021",
@@ -5751,7 +5751,7 @@
       "r_norm": 0.19555,
       "theta_deg": 174.89,
       "biome": "Ring 2 — Aurelian Imperial",
-      "story_tr": "Demirtersane, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Demirtersane, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_022",
@@ -5851,7 +5851,7 @@
       "r_norm": 0.1829,
       "theta_deg": 107.63,
       "biome": "Ring 2 — Maritime Canal",
-      "story_tr": "Külkent, 2. Halka'da konumlanan bölgesel ticaret ve zanaat şehridir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Külkent, 2. Halka'da konumlanan bölgesel ticaret ve zanaat şehridir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_027",
@@ -5871,7 +5871,7 @@
       "r_norm": 0.21145,
       "theta_deg": -76.37,
       "biome": "Ring 2 — Aurelian Imperial",
-      "story_tr": "Buzkemer, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Buzkemer, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_028",
@@ -5891,7 +5891,7 @@
       "r_norm": 0.15058,
       "theta_deg": -91.73,
       "biome": "Ring 2 — Aurelian Imperial",
-      "story_tr": "Fırtınaburç, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış kuantum bağ-küresi odaları durur."
+      "story_tr": "Fırtınaburç, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış Nightosfer bağ-küresi odaları durur."
     },
     {
       "id": "city_r2_029",
@@ -5911,7 +5911,7 @@
       "r_norm": 0.15293,
       "theta_deg": 58.9,
       "biome": "Ring 2 — Pyroclast Basalt",
-      "story_tr": "Güneşiskele, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Güneşiskele, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_030",
@@ -5931,7 +5931,7 @@
       "r_norm": 0.17897,
       "theta_deg": -104.53,
       "biome": "Ring 2 — Aurelian Imperial",
-      "story_tr": "Yüceyayla, 2. Halka'da konumlanan çifte burçlu stratejik sınır kalesidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Yüceyayla, 2. Halka'da konumlanan çifte burçlu stratejik sınır kalesidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_031",
@@ -5991,7 +5991,7 @@
       "r_norm": 0.21668,
       "theta_deg": 62.481,
       "biome": "Ring 2 — Pyroclast Basalt",
-      "story_tr": "Yeldelta, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Yeldelta, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_034",
@@ -6071,7 +6071,7 @@
       "r_norm": 0.19684,
       "theta_deg": -140.3,
       "biome": "Ring 2 — Aurelian Imperial",
-      "story_tr": "Batıhisar, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış kuantum bağ-küresi odaları durur."
+      "story_tr": "Batıhisar, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış Nightosfer bağ-küresi odaları durur."
     },
     {
       "id": "city_r2_038",
@@ -6091,7 +6091,7 @@
       "r_norm": 0.17956,
       "theta_deg": 29.77,
       "biome": "Ring 2 — Pyroclast Basalt",
-      "story_tr": "Mermerburun, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Mermerburun, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_039",
@@ -6171,7 +6171,7 @@
       "r_norm": 0.13551,
       "theta_deg": -87.71,
       "biome": "Ring 2 — Aurelian Imperial",
-      "story_tr": "Altınhisar, 2. Halka'da konumlanan bölgesel ticaret ve zanaat şehridir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Altınhisar, 2. Halka'da konumlanan bölgesel ticaret ve zanaat şehridir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_043",
@@ -6191,7 +6191,7 @@
       "r_norm": 0.14593,
       "theta_deg": -102.37,
       "biome": "Ring 2 — Aurelian Imperial",
-      "story_tr": "Tuzkışla, 2. Halka'da konumlanan bölgesel ticaret ve zanaat şehridir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Tuzkışla, 2. Halka'da konumlanan bölgesel ticaret ve zanaat şehridir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_044",
@@ -6211,7 +6211,7 @@
       "r_norm": 0.19396,
       "theta_deg": -13.92,
       "biome": "Ring 2 — Heliopolis Sandstone",
-      "story_tr": "Yıldızvadi, 2. Halka'da konumlanan bölgesel ticaret ve zanaat şehridir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Yıldızvadi, 2. Halka'da konumlanan bölgesel ticaret ve zanaat şehridir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_045",
@@ -6251,7 +6251,7 @@
       "r_norm": 0.15534,
       "theta_deg": -153.67,
       "biome": "Ring 2 — Aurelian Imperial",
-      "story_tr": "Akiskele, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Akiskele, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_047",
@@ -6291,7 +6291,7 @@
       "r_norm": 0.17072,
       "theta_deg": 152.16,
       "biome": "Ring 2 — Maritime Canal",
-      "story_tr": "Karakemer, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış kuantum bağ-küresi odaları durur."
+      "story_tr": "Karakemer, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış Nightosfer bağ-küresi odaları durur."
     },
     {
       "id": "city_r2_049",
@@ -6391,7 +6391,7 @@
       "r_norm": 0.16067,
       "theta_deg": -17.26,
       "biome": "Ring 2 — Heliopolis Sandstone",
-      "story_tr": "Bakırkent, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış kuantum bağ-küresi odaları durur."
+      "story_tr": "Bakırkent, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış Nightosfer bağ-küresi odaları durur."
     },
     {
       "id": "city_r2_054",
@@ -6431,7 +6431,7 @@
       "r_norm": 0.19097,
       "theta_deg": 67.3,
       "biome": "Ring 2 — Pyroclast Basalt",
-      "story_tr": "Yelvadi, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Yelvadi, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_056",
@@ -6451,7 +6451,7 @@
       "r_norm": 0.15852,
       "theta_deg": 174.54,
       "biome": "Ring 2 — Aurelian Imperial",
-      "story_tr": "Akkale, 2. Halka'da konumlanan çifte burçlu stratejik sınır kalesidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Akkale, 2. Halka'da konumlanan çifte burçlu stratejik sınır kalesidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_057",
@@ -6491,7 +6491,7 @@
       "r_norm": 0.17221,
       "theta_deg": -172.44,
       "biome": "Ring 2 — Aurelian Imperial",
-      "story_tr": "Demirdelta, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış kuantum bağ-küresi odaları durur."
+      "story_tr": "Demirdelta, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış Nightosfer bağ-küresi odaları durur."
     },
     {
       "id": "city_r2_059",
@@ -6511,7 +6511,7 @@
       "r_norm": 0.17345,
       "theta_deg": 59.76,
       "biome": "Ring 2 — Pyroclast Basalt",
-      "story_tr": "Altınkent, 2. Halka'da konumlanan bölgesel ticaret ve zanaat şehridir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Altınkent, 2. Halka'da konumlanan bölgesel ticaret ve zanaat şehridir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_060",
@@ -6551,7 +6551,7 @@
       "r_norm": 0.19255,
       "theta_deg": 141.33,
       "biome": "Ring 2 — Maritime Canal",
-      "story_tr": "Yeldalyan, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Yeldalyan, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_062",
@@ -6671,7 +6671,7 @@
       "r_norm": 0.14691,
       "theta_deg": -12.476,
       "biome": "Ring 2 — Heliopolis Sandstone",
-      "story_tr": "Yıldıztersane, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Yıldıztersane, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_068",
@@ -6711,7 +6711,7 @@
       "r_norm": 0.14352,
       "theta_deg": 139.404,
       "biome": "Ring 2 — Maritime Canal",
-      "story_tr": "Buzsırt, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış kuantum bağ-küresi odaları durur."
+      "story_tr": "Buzsırt, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış Nightosfer bağ-küresi odaları durur."
     },
     {
       "id": "city_r2_070",
@@ -6731,7 +6731,7 @@
       "r_norm": 0.16273,
       "theta_deg": -28.51,
       "biome": "Ring 2 — Brasshaven Clockwork",
-      "story_tr": "Akvadi, 2. Halka'da konumlanan çifte burçlu stratejik sınır kalesidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Akvadi, 2. Halka'da konumlanan çifte burçlu stratejik sınır kalesidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_071",
@@ -6791,7 +6791,7 @@
       "r_norm": 0.19289,
       "theta_deg": 148.82,
       "biome": "Ring 2 — Maritime Canal",
-      "story_tr": "Doğutersane, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış kuantum bağ-küresi odaları durur."
+      "story_tr": "Doğutersane, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış Nightosfer bağ-küresi odaları durur."
     },
     {
       "id": "city_r2_074",
@@ -6811,7 +6811,7 @@
       "r_norm": 0.13524,
       "theta_deg": -96.9,
       "biome": "Ring 2 — Aurelian Imperial",
-      "story_tr": "Batıboğaz, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış kuantum bağ-küresi odaları durur."
+      "story_tr": "Batıboğaz, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış Nightosfer bağ-küresi odaları durur."
     },
     {
       "id": "city_r2_075",
@@ -6831,7 +6831,7 @@
       "r_norm": 0.14996,
       "theta_deg": -38.65,
       "biome": "Ring 2 — Brasshaven Clockwork",
-      "story_tr": "Yeniocak, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Yeniocak, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_076",
@@ -6891,7 +6891,7 @@
       "r_norm": 0.20163,
       "theta_deg": -16.207,
       "biome": "Ring 2 — Heliopolis Sandstone",
-      "story_tr": "Batıfener, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış kuantum bağ-küresi odaları durur."
+      "story_tr": "Batıfener, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış Nightosfer bağ-küresi odaları durur."
     },
     {
       "id": "city_r2_079",
@@ -6911,7 +6911,7 @@
       "r_norm": 0.21537,
       "theta_deg": 169.08,
       "biome": "Ring 2 — Aurelian Imperial",
-      "story_tr": "Batırıhtım, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış kuantum bağ-küresi odaları durur."
+      "story_tr": "Batırıhtım, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış Nightosfer bağ-küresi odaları durur."
     },
     {
       "id": "city_r2_080",
@@ -6951,7 +6951,7 @@
       "r_norm": 0.1829,
       "theta_deg": 124.18,
       "biome": "Ring 2 — Maritime Canal",
-      "story_tr": "Bazaltvadi, 2. Halka'da konumlanan çifte burçlu stratejik sınır kalesidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Bazaltvadi, 2. Halka'da konumlanan çifte burçlu stratejik sınır kalesidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_082",
@@ -6991,7 +6991,7 @@
       "r_norm": 0.19288,
       "theta_deg": 33.37,
       "biome": "Ring 2 — Pyroclast Basalt",
-      "story_tr": "Fırtınaköprü, 2. Halka'da konumlanan bölgesel ticaret ve zanaat şehridir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Fırtınaköprü, 2. Halka'da konumlanan bölgesel ticaret ve zanaat şehridir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_084",
@@ -7011,7 +7011,7 @@
       "r_norm": 0.14981,
       "theta_deg": 101.26,
       "biome": "Ring 2 — Maritime Canal",
-      "story_tr": "Buzsaray, 2. Halka'da konumlanan bölgesel ticaret ve zanaat şehridir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış kuantum bağ-küresi odaları durur."
+      "story_tr": "Buzsaray, 2. Halka'da konumlanan bölgesel ticaret ve zanaat şehridir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış Nightosfer bağ-küresi odaları durur."
     },
     {
       "id": "city_r2_085",
@@ -7071,7 +7071,7 @@
       "r_norm": 0.16834,
       "theta_deg": -125.22,
       "biome": "Ring 2 — Aurelian Imperial",
-      "story_tr": "Batıdalyan, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış kuantum bağ-küresi odaları durur."
+      "story_tr": "Batıdalyan, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış Nightosfer bağ-küresi odaları durur."
     },
     {
       "id": "city_r2_088",
@@ -7131,7 +7131,7 @@
       "r_norm": 0.18524,
       "theta_deg": 163.77,
       "biome": "Ring 2 — Aurelian Imperial",
-      "story_tr": "Altınocak, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış kuantum bağ-küresi odaları durur."
+      "story_tr": "Altınocak, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış Nightosfer bağ-küresi odaları durur."
     },
     {
       "id": "city_r2_091",
@@ -7171,7 +7171,7 @@
       "r_norm": 0.19016,
       "theta_deg": -145.24,
       "biome": "Ring 2 — Aurelian Imperial",
-      "story_tr": "Yıldızfener, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış kuantum bağ-küresi odaları durur."
+      "story_tr": "Yıldızfener, 2. Halka'da konumlanan derin rıhtımlı liman ve tersane kentidir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış Nightosfer bağ-küresi odaları durur."
     },
     {
       "id": "city_r2_093",
@@ -7191,7 +7191,7 @@
       "r_norm": 0.19775,
       "theta_deg": 62.31,
       "biome": "Ring 2 — Pyroclast Basalt",
-      "story_tr": "Karaburç, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-aether fenerleriyle yapar."
+      "story_tr": "Karaburç, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Taş dalgakıranları, fener kulesi ve ahşap iskeleleri doğrudan açık denize açılır; ticaret kalyonları gün boyu yük boşaltır. Hükümdarlık muhafızları Tek-Nefes Yasası nedeniyle gece devriyelerini çiftler halinde ve kızıl-cevher fenerleriyle yapar."
     },
     {
       "id": "city_r2_094",
@@ -7231,7 +7231,7 @@
       "r_norm": 0.17957,
       "theta_deg": 101.85,
       "biome": "Ring 2 — Maritime Canal",
-      "story_tr": "Siskale, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış kuantum bağ-küresi odaları durur."
+      "story_tr": "Siskale, 2. Halka'da konumlanan kervan ve tüccar yollarının kesiştiği canlı pazar kasabasıdir. Çevresindeki sur dışı tarım parselleri, taş değirmenleri ve ana yola bağlanan kemerli kapılarıyla geniş bir kırsal havzayı besler. Kentin yeraltı mahzenlerinde kıtlık kışlarından kalma tahıl siloları ve paslanmış Nightosfer bağ-küresi odaları durur."
     },
     {
       "id": "city_r3_096",
@@ -11917,7 +11917,7 @@
       "r_norm": 0.5662,
       "theta_deg": 116.0,
       "biome": "Extended Farlands Ring 6 Fracture Region",
-      "story_tr": "Kuantum uzay-adımı ayrışmasının başladığı sınırda tek bir ince kaya şeridine tünemiş yıkık keşiş kulesi. Merdivenleri bir basamak dolu, bir basamak boş olacak biçimde taşla örülmüştür.",
+      "story_tr": "Uzay-adımı ayrışmasının başladığı sınırda tek bir ince kaya şeridine tünemiş yıkık keşiş kulesi. Merdivenleri bir basamak dolu, bir basamak boş olacak biçimde taşla örülmüştür.",
       "urban_class": "collapsed_ruin",
       "arch_style": "farlands_cliff",
       "is_v6_farlands_lore": true,
@@ -57886,7 +57886,7 @@
       "status_type": "famous_vanished",
       "era_tr": "İkinci Çağ (Görünmez Sendika)",
       "known_region_tr": "Verdict Mesa · Katman Çukuru",
-      "legend_tr": "Yargıladığı hiçbir sanığın yüzünü görmeden karar veren, ancak tek bir fermanıyla imparatorlukları dize getiren efsanevi başyargıç. Dört-Diskli Çukur'daki kuantum bağ-küresi kemerlerini bizzat mühürlemiş, ardından Sendika'nın iç isyanı sırasında en dipteki bazalt diskten ayrılıp izini kaybettirmiştir. Halk arasında hâlâ büyük davalarda geceleri siyah mühürlü mektuplar bıraktığı söylenir.",
+      "legend_tr": "Yargıladığı hiçbir sanığın yüzünü görmeden karar veren, ancak tek bir fermanıyla imparatorlukları dize getiren efsanevi başyargıç. Dört-Diskli Çukur'daki Nightosfer bağ-küresi kemerlerini bizzat mühürlemiş, ardından Sendika'nın iç isyanı sırasında en dipteki bazalt diskten ayrılıp izini kaybettirmiştir. Halk arasında hâlâ büyük davalarda geceleri siyah mühürlü mektuplar bıraktığı söylenir.",
       "rumor_clues": [
         {
           "poi_id": "r2_four_disk_pit",
@@ -57909,7 +57909,7 @@
       "status_type": "famous_vanished",
       "era_tr": "Beşinci Çağ (Üç Cepheli Ufuk Savaşı)",
       "known_region_tr": "Brasshaven · Altıncı Halka Sınırı",
-      "legend_tr": "Kızıl-aether iletkenleriyle mesafeyi büküp ışınları saatler öncesinden yansıtan ayna-kulesi teorisini geliştiren dahi gökbilimci. Uzay-büküm sürgüsünün ilk prototipini çalıştırdığı anda gözlemevinin bütün camları içeri doğru patladı ve Lyra odadan yalnızca havada asılı duran kömürleşmiş bir cep saati bırakarak silindi.",
+      "legend_tr": "Kızıl-kızıl-cevher iletkenleriyle mesafeyi büküp ışınları saatler öncesinden yansıtan ayna-kulesi teorisini geliştiren dahi gökbilimci. Uzay-büküm sürgüsünün ilk prototipini çalıştırdığı anda gözlemevinin bütün camları içeri doğru patladı ve Lyra odadan yalnızca havada asılı duran kömürleşmiş bir cep saati bırakarak silindi.",
       "rumor_clues": [
         {
           "poi_id": "r2_brasshaven",
@@ -57955,7 +57955,7 @@
       "status_type": "famous_vanished",
       "era_tr": "Dördüncü Çağ",
       "known_region_tr": "Karstheim · Pelagia",
-      "legend_tr": "Ölümü tersine çevirmek için yasaklı cıva-aether serumları üzerinde çalışan ünlü simyacı-hekim. Konsey tarafından tutuklanmadan bir saat önce hastanesindeki tüm kayıtları kurutulmuş mercan tozuyla örttü ve buz-kızağı kanalından kaçtı. Şifa loncaları onun hâlâ denizaltı mağaralarında ölümsüzlük formülünü tamamladığına inanır.",
+      "legend_tr": "Ölümü tersine çevirmek için yasaklı durgunluk yağı serumları üzerinde çalışan ünlü simyacı-hekim. Konsey tarafından tutuklanmadan bir saat önce hastanesindeki tüm kayıtları kurutulmuş mercan tozuyla örttü ve buz-kızağı kanalından kaçtı. Şifa loncaları onun hâlâ denizaltı mağaralarında ölümsüzlük formülünü tamamladığına inanır.",
       "rumor_clues": [
         {
           "poi_id": "r2_karstheim",
@@ -57978,7 +57978,7 @@
       "status_type": "famous_vanished",
       "era_tr": "İkinci–Üçüncü Çağ",
       "known_region_tr": "Heliopolis · Hexagate",
-      "legend_tr": "Çöl fırtınalarını yararak elli ayrı manyetik ray hattını tek bir başkentte birleştiren efsanevi mühendis ve tüccar. Kendi inşa ettiği 50. Hattın son ucunun hangi boyuta açıldığını yalnızca kendisi biliyordu; kırk dokuzuncu yaş gününde zırhlı lokomotifiyle tünelin karanlığına girdi ve raylar içeriden kaynaklanmış halde bulundu.",
+      "legend_tr": "Çöl fırtınalarını yararak elli ayrı çarklı vagon rayı hattını tek bir başkentte birleştiren efsanevi mühendis ve tüccar. Kendi inşa ettiği 50. Hattın son ucunun hangi boyuta açıldığını yalnızca kendisi biliyordu; kırk dokuzuncu yaş gününde zırhlı lokomotifiyle tünelin karanlığına girdi ve raylar içeriden kaynaklanmış halde bulundu.",
       "rumor_clues": [
         {
           "poi_id": "r2_heliopolis",
@@ -58093,7 +58093,7 @@
       "status_type": "famous_vanished",
       "era_tr": "Altıncı Çağ Sonu",
       "known_region_tr": "Ouroboria · İlkçağ Avlusu",
-      "legend_tr": "Üç yüz on yedi graviton çekicinin lav kazanlarında eritildiği gün Ouroboria'nın batı avlusunu tek başına savunan efsanevi komutan. Savaşın ardından şehrin altın kapılarını dışarıdan değil içeriden mühürlemiş; yıllar sonra kapı zorla açıldığında avluda yalnızca tertemiz katlanmış beyaz kuvars zırhı bulunmuştur.",
+      "legend_tr": "Üç yüz on yedi ağır-çekim çekicinin lav kazanlarında eritildiği gün Ouroboria'nın batı avlusunu tek başına savunan efsanevi komutan. Savaşın ardından şehrin altın kapılarını dışarıdan değil içeriden mühürlemiş; yıllar sonra kapı zorla açıldığında avluda yalnızca tertemiz katlanmış beyaz kuvars zırhı bulunmuştur.",
       "rumor_clues": [
         {
           "poi_id": "r8_imperial_acropolis",
@@ -58162,7 +58162,7 @@
       "status_type": "famous_vanished",
       "era_tr": "Üçüncü–Dördüncü Çağ",
       "known_region_tr": "Far Lands · Amplified",
-      "legend_tr": "Özel uzay-büküm cihazı olmadan kırk üç yıl boyunca kuzeye yelken açıp Dördüncü Halka'nın delikli balpeteği duvarına ulaşan ilk efsanevi kaptan. Güvercin postası gibi çalışan küçük bir faz-kapsülüyle Orta Dünya'ya duvarın tek çizimini yolladı; ancak duvarın içindeki karanlık tünellere adım attığı günden beri bir daha haber alınamadı.",
+      "legend_tr": "Özel uzay-büküm cihazı olmadan kırk üç yıl boyunca kuzeye yelken açıp Dördüncü Halka'nın delikli balpeteği duvarına ulaşan ilk efsanevi kaptan. Güvercin postası gibi çalışan küçük bir mühürlü tüple Orta Dünya'ya duvarın tek çizimini yolladı; ancak duvarın içindeki karanlık tünellere adım attığı günden beri bir daha haber alınamadı.",
       "rumor_clues": [
         {
           "poi_id": "r4_pearl_cannon_gate",
@@ -58300,7 +58300,7 @@
       "status_type": "unheard_enigma",
       "era_tr": "Tarihsiz",
       "known_region_tr": "Onuncu Halka — Terakota Viyadükleri",
-      "legend_tr": "İnsanlığın varlığını bile bilmediği Onuncu Halka'nın güney bataklıklarında, sular altında kalmış binlerce köy çatısının üzerinde sessizce dolaşan adsız bir siluet. Yalnızca uzaktan kayıt alan bir faz-sondasının bulanık görüntüsünde, elinde uzun bir fener sırığıyla terakota sütunlar arasındaki yıkık köprüleri onarırken yakalanmıştır.",
+      "legend_tr": "İnsanlığın varlığını bile bilmediği Onuncu Halka'nın güney bataklıklarında, sular altında kalmış binlerce köy çatısının üzerinde sessizce dolaşan adsız bir siluet. Yalnızca uzaktan kayıt alan bir kayıt kapsülünın bulanık görüntüsünde, elinde uzun bir fener sırığıyla terakota sütunlar arasındaki yıkık köprüleri onarırken yakalanmıştır.",
       "rumor_clues": [
         {
           "poi_id": "r10_terracotta_rooftops",
@@ -58526,17 +58526,17 @@
     {
       "id": "char_f16_hyrulle",
       "name_tr": "Hyrulle — Gök-Yıkan Sürgün",
-      "epithet_tr": "Karadüşüş'ün Efendisi ve Yüz-Namlulu Batarya'nın Son Ateşleyicisi",
+      "epithet_tr": "Karadüşüş'ün Taşıyıcısı ve Yüz-Namlulu Batarya'nın Son Ateşleyicisi",
       "status_type": "famous_vanished",
       "era_tr": "Altıncı–Yedinci Çağ",
       "known_region_tr": "Heliopolis · Verdict Mesa · Karstheim · Ouroboria",
-      "legend_tr": "Ana Dünya'nın hiçbir krallığına bağlılık yemini etmeyen, yaşlanmayan yalnız stratejist ve ağır çekirdekli Graviton Çekici (Karadüşüş) ustası. İlk sınır savaşlarında krallar mor-damarlı obsidyen surları yıkmak için onu kullanıp barış gecesi gizlice idam fermanı çıkarınca, Vitrifia Dördüncü Krateri'nde sahte bir kızıl-aether camlaşmasıyla kendi ölümünü kurguladı. Dört ay boyunca Heliopolis garında Sarn takma adıyla Peron 0 nöbetçisi olarak saklandıktan sonra Bozkır-Kıran Bölüğü'nün baskınında yeniden ortaya çıktı; yolu Dört-Diskli Çukur'dan Karstheim İstiridye Kasa'sına, Yüz-Namlulu Yörünge Bataryası'ndan Ouroboria ve Onuncu Halka'ya uzanır.",
+      "legend_tr": "Özgür yolların, atlı kervanların ve canlı pazar kentlerinin dünyasında hiçbir krallığa bağlılık yemini etmeyen gezgin stratejist; efsanevi bir nadir mucit eseri olan ağır çekirdekli Karadüşüş çekicinin son taşıyıcısı. İlk sınır savaşlarında krallar obsidyen surları yıkmak için onu kullanıp barış gecesi gizlice ödül fermanı çıkarınca, Vitrifia Dördüncü Krateri'nde güçlü patlayıcı barut ve basit bir bakır-tel kıvılcım düzeneğiyle sahte ölümünü kurguladı. Dört ay boyunca güneşli Heliopolis pazarlarının kıyısındaki çoklu vagon garında Sarn takma adıyla Hat 0 bekçisi olarak huzurla yaşadıktan sonra Bozkır-Kıran Bölüğü baskınında yeniden ortaya çıktı.",
       "rumor_clues": [
         {
           "poi_id": "r2_heliopolis",
-          "district_name_tr": "50 Ray Gar Meydanı",
-          "building_name_tr": "Peron 0 Drenaj Çukuru",
-          "clue_tr": "Sökülmüş asma kilidin altında kırk arşınlık düşüşten çatlamış iki çelik ray ve kurşun-kalay sandığın boş yuvası duruyor."
+          "district_name_tr": "50 Hatlı Çoklu Vagon Garı",
+          "building_name_tr": "Hat 0 Alet Çukuru",
+          "clue_tr": "Kırılmış demir asma kilidin altında kırk arşınlık düşüşten çatlamış kaldırım taşları ve yağlı ahşap-demir sandığın boş yuvası duruyor."
         },
         {
           "poi_id": "r2_four_disk_pit",
@@ -58555,17 +58555,17 @@
     {
       "id": "char_u16_eron",
       "name_tr": "Sükût-Taşıyan Eron",
-      "epithet_tr": "Çalınan Bağ-Küresi'nin Gölge Haritacısı",
+      "epithet_tr": "Çalınan Nightosfer Çekirdeğinin Gölge Haritacısı",
       "status_type": "unheard_enigma",
       "era_tr": "Altıncı–Yedinci Çağ",
       "known_region_tr": "Heliopolis · Dört-Diskli Çukur · Karstheim",
-      "legend_tr": "Hyrulle'ün yıllar önce Pyroclast borç ocaklarına giden zincirli bir kervandan kurtardığı, sönük bakır fener taşıyan sessiz şifre çözücü ve gölge haritacı. Resmî fermanların hiçbirinde adı geçmez; ancak büyük krallıklar Hyrulle'ü doğrudan yenemediğinde hep onun çalınan Kuantum Bağ-Küresi üzerinden ipotek kurmuştur.",
+      "legend_tr": "Hyrulle'ün yıllar önce paralı askerlerin elindeki bir fidye arabasından kurtardığı, sönük bakır fener taşıyan sessiz şifre çözücü ve gezgin haritacı. Resmî fermanlarda adı geçmez; ancak büyük güçler Hyrulle'ü doğrudan yenemediğinde hep onun üretilemeyen çok nadir Nightosfer Bağ-Küresi üzerinden baskı kurmuştur.",
       "rumor_clues": [
         {
           "poi_id": "r2_four_disk_pit",
           "district_name_tr": "Üst Obruk Terası",
-          "building_name_tr": "Çatlak Akustik Sütun",
-          "clue_tr": "Boş bırakılan sütun tabanında akuamarin cam kıymıkları ve +8 Silinti Dili ile çizilmiş üç küçük yön işareti duruyor."
+          "building_name_tr": "Çatlak Durgunluk Kuyusu",
+          "clue_tr": "Boş bırakılan taş kuyunun dibinde koyu-parlak Nightosfer çekirdeği kıymıkları ve +8 Silinti Dili ile çizilmiş üç küçük yön işareti duruyor."
         },
         {
           "poi_id": "r2_karstheim",

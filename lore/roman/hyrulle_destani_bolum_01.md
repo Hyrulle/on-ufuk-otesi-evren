@@ -1,484 +1,461 @@
 # HYRULLE DESTANI — BÖLÜM I
-## *Kül-İmzalı Sahte Ölüm ve Peron 0 Nöbetçisi*
+## *Barut Dumanı, Güneşli Pazarlar ve Hat 0 Bekçisi*
 
-> **Heliopolis Merkezi Tahakkuk ve İnfaz Arşivi, Mühürlü Ferman Kaydı #419-B:**
-> *“Buzul Ötesi’nde hiç kimse zamana yenilip toprağa düşmez; dolayısıyla hiçbir kaçak dosya da sessizlikle kapanmaz. Bir arananın adı kırmızı mürekkeple silinmek isteniyorsa, Üç-Kademeli Çürüme Yasası uyarınca ya tek parça bedeni taş meydanda zincirlenip sayım kâtibine teşhir edilecek, ya parçalanmış kemiklerinin ilk seksen yılı mühürlü kalsinasyon sandığına kaydedilecek ya da yörünge derecesinde bir kızıl-aether camlaşmasıyla geride ölçülebilecek hiçbir uzuv kalmadığı üç ayrı krallık gözcüsünce tasdik edilecektir. Yokluk kanıt değildir; yalnızca külün sıcaklığına dokunan gözler tanıklık eder.”*
-> — **Baş-Tahakkukçu Malen**, *Güneş Kulesi, 104. Kat*
+> **Heliopolis Kervan Hanı’nın Giriş Kapısına Çivilenmiş Eski Bir Yol Duyurusu:**
+> *“Şu krallık muhasebecilerine laf anlatmak, katırı yüzmeye ikna etmekten zordur. Bizim buralarda bir adamın öldüğüne kimse sadece lafla inanmaz; çünkü Üç-Kademeli Çürüme Yasası bellidir: taşta tek parça kalan gövde bozulmaz, parçalanan seksen-doksan yılda dağılır, toprağa verilen yüz yirmi ile iki yüz yılda karışır. Dolayısıyla bir kaçağın kellesine altın koyan taç sahibi, dumanı kendi gözüyle gören üç şahit getirilmedikçe kese ağzını açmaz. Gezgin kardeşler, işiniz bittiğinde kılıçlarınızı kınına koyun, atlarınızı suluğa bağlayın ve şu ödül duvarındaki yüzlere pek güvenmeyin — çoğu ya uzak bir köyde ekmek pişiriyordur ya da hâlâ bir hanın köşesinde zar atıyordur.”*
+> — **Kervanbaşı Halar**, *Güneş Meydanı, Altıncı Yaz*
 
 ---
 
-## Sahne I — *Dördüncü Kraterin Camdan Gölgesi*
+## Sahne I — *Dördüncü Kraterde Barut Dumanı*
 *(Üçüncü Halka · Vitrifia Camlaşmış Kalderaları — Yüz Yirmi Gün Önce)*
 
-Ozon, bu yükseklikte yağmur gibi değil, ağızda paslı bir iğne gibi tadılırdı.
+Bu yükseklikte yıldızlar o kadar yakın görünürdü ki, Hyrulle bazen uzansa birini cebine koyabileceğini düşünürdü.
 
-Hyrulle, Üçüncü Halka’nın askıda kalmış bazalt sırtlarından birinin keskin kenarına çömelip parmaklarını çatlak taşın içine gömdü. Altında iki yüz arşınlık bir uçurum açılıyordu; uçurumun dibinde ise ne toprak vardı ne de sıradan bir vadi — yalnızca yıllar önceki ilk yörünge bombardımanında eriyip donmuş, kırık bir ayna gibi solgun gri gökyüzünü yansıtan kara cam göletleri duruyordu. **Vitrifia**, adını bu ölü camdan almıştı. Buraya gelenler normal gemilerle değil, `1:32` oranlı **Kızıl-Damar Alt-Boyutu**’nun dar ve boğucu boğazlarından sürünerek çıkardı; ciğerlere oturan o keskin metal yanığı saatlerce geçmez, kulak zarları yüksek irtifadaki yerçekimi kırılması yüzünden her nefes alışta ince bir cam tıkırtısı duyardı.
+Altında, Üçüncü Halka’nın basamaklı kaya sırtları rüzgâra karşı bıçak sırtı gibi dikiliyor, yüzlerce arşın aşağıdaki derin vadilerde ise yıllar önceki ilk gökyüzü topunun eritip dondurduğu siyah cam göletleri ay ışığını kırık bir ayna gibi geri yansıtıyordu. **Vitrifia** tehlikeliydi, keskin rüzgârı insanın yüzünü ısırırdı ama aynı zamanda özgürdü; burada ne gümrük bariyeri vardı ne atlı devriye ne de her köşe başında duran vergi kâtibi. Sadece taş, gökyüzü ve *Kızıl-Damar Geçidi*’nden tırmanmayı göze alabilen birkaç serüvenci.
 
-Hyrulle’ün sırtında, beş yıldır kıta sınırlarındaki hemen her büyük gedikte görülen siyah-altın şeritli ağır göğüslük vardı. Sağ omuzluktaki üç paralel yarık, *Aurelia*’nın güney istihkâmlarını yaran mızraklara aitti; sol dirsekliğindeki mor leke ise *Umbrawood*’daki bir pusu gecesinde damlamış obsidyen kıymığından kalmaydı. Ama o akşam, göğsünün tam ortasındaki zırh tokasını kendi elleriyle sökerken, ne *Aurelia*’nın kibirli generallerini düşünüyordu ne de sırtına saplanan eski okları. Tek düşündüğü şey, zırhın artık bir kalkandan çok bir pranga olduğuydu.
+Hyrulle, sırt çantasını düz bir bazalt çıkıntının üzerine bırakıp gerindi. Omzu hâlâ iki hafta önceki nehir baskınından hafifçe sızlıyordu ama yüzünde tuhaf, neredeyse neşeli bir rahatlama vardı. Beş yıldır aynı oyunu oynamıştı: bir kasabanın taş duvarı çökerken atının dizginlerini sıkmış, bir başka şehrin hanında bir baronun kumpasını bozmuş, sonra ertesi sabah adını yeni bir ödül kâğıdının tepesinde bulmuştu.
 
-Karşısında, rüzgârın aşındırdığı dik bir bazalt dikme yükseliyordu. İki gün boyunca o taşın üst yüzeyini keskiyle düzlemiş, omuz hizasına kuru çam çıtalarından bir iskelet çakmıştı. Şimdi siyah-altın göğüslüğü, dizlikleri ve kırık bir miğferi o soğuk kayanın üzerine geçirirken, sanki kendi eski suretini bir mezara değil de açık bir yargı kürsüsüne yerleştiriyor gibiydi.
+Karşısındaki dik bazalt sütunun önünde durdu ve yanına getirdiği iki parçayı yavaşça yere indirdi.
 
-“Ağır mı geldi?” diye mırıldandı kendi kendine. Sesi rüzgârın cam göletlerinde çıkardığı uğultuda anında eridi.
+Birincisi, beş yıldır *Ana Dünya*’nın her büyük pazarında, her kervan hanında ezbere bilinen o siyah-altın şeritli eski savaş göğüslüğü ve çatlak miğferdi. Sağ omuzlukta *Aurelia* köprüsündeki mızrak çiziği duruyordu; sol göğüs levhasında ise *Pelagia*’lı bir korsan kaptanın fırlattığı demir bıçağın izi. Hyrulle eski zırhı taş sütuna dikkatlice geçirip omuzlarına kuru çam dallarından bir çerçeve çattı. Uzaktan bakıldığında, uçurumun kenarında tek başına bekleyen yorgun bir savaşçı gibi duruyordu.
 
-Beş yüz yıl yaşayan kralların ne kadar çabuk unuttuğunu ilk kez o sınır duvarı savaşlarında öğrenmişti. Bir krallık kuşatıldığında, mor-damarlı obsidyen surların önünde bütün ordular haftalarca eriyip giderken, ulaklar diz çöküp **Gök-Yıkan**’ın kapısını çalardı. *“Bir tek vuruş yeter,”* derlerdi. *“Çekicini al, suru indir, yarısı senin.”* Hyrulle o günlerde kâğıttan sözlere inanmayacak kadar yaşlanmıştı ama yine de her seferinde gökyüzüne yükselip çekicini indirmişti. Surlar un ufak olmuş, krallar zafer şarabını içmiş, oysa mürekkebi kurumayan barış antlaşmalarının arka sayfasında aynı gece tek bir gizli madde belirmişti: *“Çekici taşıyan adam serbest kaldığı sürece, yeni duvarlarımızın hiçbiri güvenli değildir.”*
+İkincisi ise, *Karadüşüş*’ün birebir boyunda ama içi ağır kurşunla doldurulmuş sıradan bir demir taklidiydi. Sahte çekici sütunun dibine yasladı.
 
-Üç ay içinde yedi ayrı suikast girişimi atlatmıştı. Yedincisinde, *Verdict Mesa*’nın batı geçidinde bir tuzak mahzeninin duvarına sırtını dayayıp kendi kanını silerken acı gerçeği idrak etmişti: Tek başına krallıkları yenebilirdi ama beş yüz yıl boyunca uyumayan, vergiyle ve kütüphanelerle beslenen bir kıta bürokrasisini yalnızca kuvvetle susturamazdı. İkinci Halka’nın her limanında, her kervansarayında, her menzil değirmeninde adının karşısına tek bir rakam yazılıydı. Uyku uyuduğu her taş, bir casusun haritasına iğneleniyordu.
+“Yıllardır beni kiralayacak altın buldular,” diye mırıldandı kendi kendine, dudaklarının kenarında kuru bir tebessümle. “Bir kez bile oturup ‘Acaba bu adam biraz nefes almak ister mi?’ diye sormadılar.”
 
-Buzul Ötesi’nde bir efsaneyi öldürmenin tek yolu, efsaneyi yenmek değil, **onu bürokratik olarak kapatmaktı.**
+Aslında *Ana Dünya* öyle boğucu, zincirli bir yer değildi. Ovalar açıktı, orman yollarında atlılar şarkı söyleyerek giderdi, kasabalar kendi meclislerini kurup meydanlarda şenlik yapardı. Çoğu insan **Buzul Ötesi**’nde özgürlüğün tadını çıkarıyordu: yaşlanmadığın için bir köyde üç yüz yıl boyunca şarap mahzeni işletmek, bir harita çıkarıp kırk yıl boyunca adaları dolaşmak ya da canın sıkılınca bir başka kıtaya yelken açmak sıradan şeylerdi. Ama işte büyük krallıkların tahtında oturan birkaç kibirli efendi, bir türlü kendi surlarının dışındaki özgür adamlara tahammül edemiyordu. Hyrulle’ün elindeki o **nadir mucit** yadigârı ağır-çekim çekici ne zaman bir kalenin kapısını açsa, ertesi gün o kapının yeni sahibi aynı çekicin kendisine dönmesinden korkuyordu.
 
-Hyrulle bunu başarabilmek için **Üç-Kademeli Çürüme Yasası**’nın bütün soğuk ayrıntılarını ezberlemişti. Ana Dünya’da insanlar yaşlanıp solmazdı; bir adamın gövdesi tek parça hâlde taşta, buzda ya da açık bir mahzende bırakılırsa yüzyıllar sonra bile ilk günkü kadar diri ve tanınabilir kalırdı. Parçalanıp dağıtılmış bir cesedin çürümesi seksen ila doksan yılı bulurdu; tek parça hâlde toprağa gömülen bir beden ise ancak yüz yirmi ile iki yüz yıl arasında yavaşça toprağa karışırdı. Demek ki ormanda terk edilmiş bir zırh ya da dağ başında bırakılmış birkaç parça kemik, *Heliopolis*’teki kâtiplerin kırmızı mührünü durdurmazdı. Krallıkların arşivi yalnızca mutlak bir yok oluşu, yani etin ve demirin kızıl-aether ısısında siyah cama dönüştüğü bir **camlaşma olayını** nihai ölüm sayardı.
+Bu yüzden Hyrulle’ü yenmek için değil, **onu rahat bırakmamak için** peşine ödül avcıları takmışlardı.
 
-Hyrulle, bazalt dikmenin üzerine geçirdiği boş zırhın göğüs oyuğuna eski bir bronz pusula ile sahte bir çekirdek kutusu sıkıştırdı. İki metre ötedeki düz kayaya, çekicin birebir boyutlarında yontulmuş ama içi ağır kurşun cürufuyla doldurulmuş sahte bir kabza yasladı. Ardından zırhın eteğinin altına, **Pyroclast** kaçakçılarından fahiş fiyata aldığı üç silindir yüksek saflıkta kızıl-aether camı ve bir avuç magnezyum tozu gömdü. Bu karışım ateşlendiğinde ortaya çıkacak sıcaklık, bazaltı saniyenin yarısında eritecek, rüzgârda yayılacak beyaz-siyah kül bulutu ise uzak dürbünlerden bakan her göze bir insanın parçalanıp buharlaştığı yanılsamasını verecekti.
+“Pekâlâ,” dedi Hyrulle, elindeki deri torbanın bağını çözerek. “İstediğiniz duman olsun.”
 
-Güneş, Üçüncü Halka’nın keskin ufuk sırtlarının arkasına ağır ağır batarken Hyrulle başını kaldırıp kuzeybatıdaki üç ayrı kaya çıkıntısını süzdü.
+Torbadan **güçlü patlayıcı barut** dolu üç kalın bez kese ve iki küçük bakır çemberli **temel elektrik kıvılcım hücresi** çıkardı. Bu sıradan bir maden barutu değildi; *Brasshaven*’daki genç bir çırak arkadaşına bir sepet *Brinewatch* balı ve iki at nalı karşılığında hazırlattığı, taşı bile un ufak edecek kadar keskin bir karışımdı. Keseleri boş zırhın göğsüne ve taş sütunun dibine sıkıştırdı. Ardından uzun, ince bir **bakır teli** kaya çatlağının arasından sürükleyip iki yüz adım gerideki küçük mağara ağzına kadar çekti.
 
-Onların orada olduğunu üç gündür biliyordu.
+Bu işin büyüsü, *Üç-Kademeli Çürüme Yasası*’nı bilen herkesin kafasını karıştırmakta yatıyordu. Çünkü açık taş üzerinde tek parça kalan bir beden hiç çürümezdi; parçalanmış kemikler bile seksen-doksan yılda dağılırdı. Sadece zırhı bırakıp gitse, atlı iz sürücüler bir hafta sonra izini bulurdu. Ama üç kese keskin barut sütunun tepesinde patladığında, taş bile siyah duman olup rüzgâra karışacak, uzak dürbünlerden bakan gözcüler *"İşte, gitti"* diye rapor yazacaktı.
 
-İlki, dört yüz arşın kuzeydeki eğik kemerin gölgesine sinmiş **Aurelia** iz sürücüsüydü; bakır dürbününün camı akşam güneşinde kısa, soğuk bir parıltı vermişti. Adam kımıldamadan duruyor, nefesini buhara dönüştürmemek için ağzına ıslak bez bağlıyordu. Hyrulle onun eski bir *Taç-Kışla* çavuşu olduğunu yalnızca botlarının duruşundan bile çıkarabilmişti.
+Güneş batıdaki yüksek kayaların arkasına inerken Hyrulle, başını çevirip çevredeki üç uzak tepeyi kontrol etti.
 
-İkincisi, daha alçaktaki yarık taşların arasında bekleyen **Verdict Mesa** Nizam kâtibiydi. Yanında beyaz mermer tozuyla işaretlenmiş bir ölçü sehpası vardı; elindeki gümüş kalem, birazdan yükselecek dumanın çapını ve sıcaklığını yasal rapora geçirmek üzere kâğıdın üzerinde asılı bekliyordu. Bu kâtibin onay damgası olmadan *Nizam Şehri*’ndeki yüksek yargıçlar ödülü geri çekmezdi.
+İki gündür takip edildiğini fark etmişti.
 
-Ama Hyrulle’ün ensesindeki tüyleri diken diken eden, üçüncü kaya kütlesiydi.
+Birincisi, kuzey sırtındaki ardıç çalısının dibine sinmiş bir *Aurelia* iz sürücüsüydü; pirinç dürbününün camı akşam ışığında küçük bir ateş böceği gibi parlamıştı. Adam atını iki yüz adım aşağıda, kuru dere yatağında bırakmış, rüzgâr sesinden başka ses çıkmaması için çizmesinin ökçesine bez sarmıştı.
 
-Doğu-kuzeydoğu yönündeki çatlak sütunun arkasında kimse görünmüyordu. Dürbün parıltısı yoktu, duman yoktu, ayak izi yoktu. Yine de Hyrulle, yıllar süren avlanma içgüdüsüyle gözlerini o boş kayaya kilitlediğinde havada belli belirsiz bir kırılma fark etti — sanki ışığın kendisi o sütunun sağında bir parmak genişliğinde bükülüyor, mor-mavi çok solgun bir faz çizgisi gri havayı sessizce kesiyordu. Bir an için o kırılmanın *Vitrifia*’daki yerçekimi dalgalanmalarından biri olduğunu düşündü.
+İkincisi, alçaktaki gri çıkıntıda defterine eğilmiş duran **Verdict Mesa** kâtibiydi. Elindeki küçük kum saatini gözlüyor, bir yandan da kuş tüyü kalemiyle kâğıdın kenarına rüzgâr yönünü not alıyordu. Kervancılar boşuna söylemiyordu: bu kâtip imzayı bastı mı, hiçbir ödül avcısı atını boş yere koşturmazdı.
 
-*Yanıldığını ancak dört ay sonra anlayacaktı.*
+Hyrulle üçüncü noktaya baktığında ise kaşları hafifçe çatıldı.
 
-Hyrulle, sırtında taşıdığı asıl silahı — ağır, mat siyah çelik ve yontulmuş karanlık çekirdekten yapılma gerçek **Karadüşüş** çekicini — bez çuvalın içine sıkıca sarıp belinden aşağı sarkıttı. İki yüz arşın geride, camlaşmış bir kaya çıkıntısının altındaki dar tünel ağzı onu bekliyordu. Kızıl-aether silindirlerine bağlı ince pirinç fitil, ıslak bazalt çatlağı boyunca sessizce elinin altına kadar uzanıyordu.
+Doğu-kuzeydoğudaki çatlak taş sütunun hemen arkasında ne at vardı, ne dürbün ne de ateş yakacak odun. Hatta orada biri olup olmadığından bile emin olamadı; ama gözünü birkaç saniye ayırmayıp dikkat kesildiğinde, akşamın koyu lacivert gölgesinde **çok kısa, morumsu bir titreşim** gördü — sanki ıssız bir ormanda birden ışınlanıp kaybolan nadir bir **Nightosfer** canlısının ardında bıraktığı o soluk hava dalgası gibi.
 
-Son bir kez, karşıdaki dikmede duran kendi boş zırhına baktı.
+“Vay canına,” diye mırıldandı kendi kendine, başını yana eğerek. “Buraya kadar bir *Nightosfer* mi indi acaba?”
 
-*“Beş yıl,”* diye geçirdi içinden. *“Bütün bu duvarlar, bütün bu kan, bütün bu antlaşmalar… Tek bir kıvılcımla susacaksınız.”*
+O an bunu fazla kurcalamadı. Çünkü sırt çantasındaki gerçek hazineyi — kalın yağlı çuvala sardığı **Karadüşüş**’ü ve üç deri **rüzgâr kesesini** — omuzlayıp mağara ağzına girme vakti gelmişti. Mağaranın öte ucu doğrudan `1:32` **Kızıl-Damar Geçidi**’nin eski taş merdivenine açılıyordu; yarın sabaha kalmadan çok uzak, güneşli ve gürültülü bir başka kıtada at sırtında olabilirdi.
 
-Fitilin ucuna çakmaktaşını vurdu.
+Son bir kez, dik taşta duran eski siyah-altın zırhına gülümseyerek el salladı.
 
-Turuncu bir iğne karanlık taşın üzerinde koşarak uzaklaştı. Hyrulle arkasını dönüp dar kaya tüneline kendini bıraktığı saniyede, üç yüz arşın gerisindeki **Dördüncü Krater**’in sırtında güneşin doğuşunu andıran korkunç bir kızıl-beyaz ışık patladı. Önce sessizlik oldu — çünkü ses dalgası ışık gibi aceleci değildi — hemen ardından dağların göğsünü ezen derin bir gök gürültüsü tünele doldu. Tavan taşlarından dökülen ince tozlar Hyrulle’ün saçlarına ve sırtındaki ağır çuvala yağdı.
+“Hoşça kal, efsane,” dedi. “Biraz da ben dinleneyim.”
 
-Tünelin diğer ağzından nefes nefese çıkıp doğu yamacına tutunurken geriye dönüp baktı. Bazalt dikmenin olduğu yer artık yoktu; yalnızca dumanı göğe yükselen, kenarları erimiş kapkara bir cam çanağı vardı. Rüzgâr, siyah kül bulutlarını uçurumdan aşağı sürüyordu. İki yüz arşın ötede *Aurelia* gözcüsünün fenerini yaktığını, Nizam kâtibinin ise hızla harita sandığına eğildiğini seçebiliyordu.
+İki bakır telin ucunu küçük kıvılcım taşının pirinç düğmesine dokundurdu.
 
-Bir tek doğu-kuzeydoğudaki çatlak sütunun arkasındaki o solgun mor kırılma artık orada değildi.
+*Çıt.*
 
-Hyrulle, rüzgârın soğuğunda omuzlarını kaldırıp çuvalın kayışını sıktı ve `1:32` Kızıl-Damar kestirmesine inen karanlık yarığa doğru yürüdü. O gece, kıtanın dört bir yanına aynı telgraf ve ulak notu dağıldı:
+Mağaranın girişindeki kaya kenarı bir anlığına portakal rengi aydınlandı. İki yüz adım ötede **Dördüncü Krater**’in sırtı korkunç bir *GÜM!* sesiyle sarsıldı. Koyu siyah barut dumanı yıldızların önüne kalın bir şal gibi yükseldi; taş parçaları cam göletlerine yağdı, *Aurelia* iz sürücüsünün atı uzakta kişneyerek şaha kalktı. Hyrulle sırtındaki çuvalı kavrayıp taş merdivenlere dalarken son bir kez doğu-kuzeydoğudaki sütunun olduğu yöne baktı.
 
-> *“Gök-Yıkan Hyrulle, Vitrifia Dördüncü Krater’de buharlaştı. Dosya kapatıldı.”*
+Boş kayanın arkasındaki o morumsu kıvılcım artık yoktu.
 
-Ve Hyrulle, o geceden sonra ilk kez, ölü bir adamın hafifliğiyle uyudu.
+Ertesi sabah, **Ana Dünya**’nın dört bir yanındaki hanların kapısında atlı ulakların getirdiği aynı kısa parşömen çivilendi:
+
+> *“Gök-Yıkan Hyrulle, Vitrifia Dördüncü Krater’de barut patlamasıyla kül oldu. Yollar açık, ödül kapandı.”*
+
+Ve Hyrulle, belki de hayatında ilk kez, kimsenin aramadığı sıradan bir gezgin gibi kahkahasını tutup güneşli doğu ovalarına doğru yola çıktı.
 
 ---
 
-## Sahne II — *Yüzde Doksanın Gölgesinde*
+## Sahne II — *Güneşli Pazarlar, Atlı Kervanlar ve Elli Vagon Hattı*
 *(İkinci Halka · Heliopolis — Dördüncü Ay, `118. Gün`)*
 
-![Heliopolis — Güneş Kulesi ve 50 Peronlu Gar](../visuals/04_heliopolis_gunes_kulesi.webp)
+Sabahın yedisinde **Heliopolis**, kavrulmuş susam, taze nane, sıcak at teri ve yeni biçilmiş buğday gibi kokardı.
 
-Kimse yaşayan bir efsaneyi, çamurlu bir yağ kandilinin ışığında paslı ray makası yağlarken aramazdı.
+Kimse burayı dışarıdan anlatan yaşlı bilginlerin yazdığı gibi soğuk, taş duvarlı bir bürokrasi kalesi sanmamalıydı. Evet, meydanın tam doğu ucunda **Güneş Kulesi** dedikleri o yüksek, düz tepeli kumtaşı kule yükseliyordu; evet, iki yanındaki köşeli büyük aslan heykelleri hâlâ rüzgârla yarışıyordu ve kentin yüksek katlı odalarında ticaret vergilerini hesaplayan ciddi kâtipler oturuyordu. Ama o kulenin eteklerinden dışarı doğru açılan **Heliopolis Meydanı**, İkinci Halka’nın en özgür, en gürültülü ve en renkli pazarlarından biriydi.
 
-**Heliopolis**, İkinci Halka’nın doğu çöl eşiğinde (`R = 0.173, θ = -12.0°`) kurulmuş, mermerden çok bürokrasiyle ve kireçtaşından çok gümüş vergiyle ayakta duran dev bir dişli gibiydi. Şehrin merkezine bakan her yolun sonunda, gökyüzünü cetvelle kesilmiş bir balta gibi yaran yüz arşınlık düz tepeli **Güneş Kulesi** yükselirdi. Dış yüzeyi solgun kumtaşı ve kararmış pirinçten örülüydü; duvarlarında tek bir süsleme, tek bir kemer ya da yuvarlak kubbe bulunmazdı — yalnızca yukarılara kadar dik birer bıçak yarası gibi tırmanan dar pencere şeritleri. Kulenin en üstündeki yüz dördüncü katta **Baş-Tahakkukçu Malen** oturur, bütün doğu ticaret yolunun yüzde doksanlık transit vergisini soğuk hesap kütüklerine işlerdi. Aşağıdaki taş avluda ise kulenin ayaklarına çökmüş, köşeli ve düz yüzeylerden yontulmuş iki dev kumtaşı aslan heykeli, her şafak vakti sarı toz fırtınasının içinden gelen katarlara sessizce bakardı.
+Çizgili kırmızı-beyaz bez tentelerin altında meyve satıcıları bağırıyor, *Mercatoris*’ten yeni gelmiş yelkenlilerin taşıdığı baharat çuvalları tahta el arabalarına yükleniyor, *Brinewatch* yönünden toz kaldırarak giren uzun **atlı kervanların** çıngırakları neşeyle çınlıyordu. **Büyük Kervan Hanı**’nın açık verandasında üç gezgin çalgıcı telli bir saz eşliğinde eski bir denizci türküsü söylüyor, etrafta oturan çiftçiler, demirciler ve yolcular tahta kupalarını birbirine vurarak eşlik ediyordu.
 
-Hyrulle’ün yeni adı burada **Sarn**’dı. *Yedinci Sınıf Hat Bekçisi*. Aylık ücreti dört bakır mühür ve günde iki dilim sert *Brinewatch* çavdar ekmeğiydi.
+Şehirlerarası yolların neredeyse tamamı hâlâ böyleydi: nalları tozlu **atlar**, gıcırdayan **ahşap arabalar**, yelkenlerini doldurup gölleri aşan **ticaret tekneleri**, meşale ve yağ fenerleriyle aydınlanan açık hanlar.
 
-Sabahın dördüncü saatinde, güneşin kızgın kehribar sisi henüz Göl #30’un kıyısından gar sahasına yeni inerken, Hyrulle elindeki ince uçlu demir yağdanlığı on dördüncü rayın makas dişlilerine eğdi. Sırtında ucuz, ter kokan gri bir bez tunik; göğsünde pas lekelerini örten ince bir gar demiri; başında ise kaşlarını yarıya kadar kapatan düz siperlikli ucuz bir kask vardı. Dört ay boyunca bu yüz elli metrelik beton sahanın taşlarını o kadar yakından incelemişti ki, elli paralel demir rayın hangisinin kış geceleri yarım parmak genleştiğini, hangisinin ağır *Brasshaven* kömür katarları geçerken inceden inlediğini gözleri kapalı bile söyleyebilirdi.
+Yine de *Heliopolis*, *Brasshaven*’lı usta zanaatkârlarla ortaklaşa kurduğu tek bir büyük gurur kaynağına sahipti: pazarın hemen güney yamacına yayılan **elli hatlı çoklu vagon garı**.
 
-İki ray ötede, yaşlı makas şefi **Kâtip Dovan** dizlerini ovuşturarak taş bir kütüğe çöktü.
+İçinde uçan makineler ya da akıl almaz mucizeler yoktu. Sadece sağlam demir raylar üzerine dizilmiş, kömür, tuz, buğday ve bakır külçe taşıyan yüzlerce kalın ahşap-ve-demir **yük vagonu**. Rayların başındaki ahşap kulelerde büyük **dişli çarklı vinçler**, gürül gürül nefes alan **demir pistonlar** ve vagon makaslarını birbirine bağlayan **bakır telli temel elektrik şalterleri ile pirinç uyarı zilleri** çalışırdı. Ağır yükü kervandan vagonlara aktardılar mı, on atın iki günde çekeceği unu tek bir çarklı halat çekicisi bir saatte doğu ambarına ulaştırırdı.
 
-Dovan, Buzul Ötesi’nin en sessiz ama en acımasız hastalığını — **Yüzyıl Sislenmesi**’ni — yaşayan yüzlerce yaşlı işçiden biriydi. Üç yüz seksen yaşındaydı; yüzü hâlâ kırk yaşında bir adam kadar gergin ve canlıydı ama zihni, dört asra yakın kesintisiz anının ağırlığını artık tek bir rafta tutamıyordu. Belindeki kalın meşin kemere asılı on iki ince kurşun plaka, her adımında birbirine çarpıp donuk bir çıngırtı çıkarırdı. Dovan ne zaman bir ismi ya da bir yıl tarihini unutsa, cebinden küçük bir demir kalem çıkarıp plakaların üzerine kazınmış kendi el yazısını okur, bazen beş saniye boyunca kaşlarını çatıp sonra gülümseyerek hatırladığını sanırdı.
+Hyrulle’ün buradaki adı **Sarn**’dı. *Yedinci Sınıf Ray Yağcısı ve Gece Bekçisi*.
 
-“Yine on dördü yağlıyorsun Sarn,” dedi Dovan, kuru ama sıcak bir sesle. Yanındaki toprak matarasından iki teneke maşrapaya ılık adaçayı ve tuz karışımı döktü. “Oysa bu hatta katar yalnızca salıları uğrar.”
+Üzerinde ter kokan ama tertemiz yıkanmış keten bir gömlek, omzunda eski bir deri yelek ve başında güneşten korunmak için kenarları hafif yamulmuş bir keçe şapka vardı. Günde yalnızca altı saat çark dişlilerini yağlar, paslanan makas kollarını düzeltir ve geceleri çay demleyip kervancıların hikâyelerini dinlerdi. Ne ödül avcısı vardı kapısında ne de gece yarısı yatağını deviren bir suikastçı.
 
-Hyrulle yağdanlığı bezle sildi, yavaşça kalkıp maşrapayı aldı. İki eliyle tutarken avuçlarındaki eski nasırların görünmemesine özen gösteriyordu — o nasırlar bir hat bekçisine değil, ağır çekirdekli bir silahı yüzlerce kez havadan yere indirmiş bir savaşçıya aitti.
+“Sarn! Yine on dördüncü hattın pimini sıkmamışsın diye mi gülümsüyorsun, yoksa dün geceki zarı yine benden mi kazandın?”
 
-“Nem çöl tozuyla birleşince salıyı beklemez, Usta Dovan,” dedi. Sesi dört aydır özellikle alçak, biraz yorgun ve tekdüze tutmaya alıştığı o renksiz bekçi tonundaydı. “Salı sabahı makas kilitlenirse Malen’in memurları hepimizin yarım haftalık ekmeğini keser.”
+İki ray öteden gelen ses **Usta Dovan**’a aitti. Üç yüz seksen yaşında bir adamdı ama güneşte yanmış yüzü kırkında bir değirmenci kadar neşeliydi; sadece uzun yüzyılların anılarını **Yüzyıl Sislenmesi**’ne kaptırmamak için belindeki kalın deri kemere onlarca küçük kalay ve kurşun madalyon asmıştı. Her madalyonun üstünde kendi el yazısıyla sevdiği bir fıkra, bir yol tarifi ya da eski bir dostunun adı kazılıydı. Adımlarını attıkça kemeri küçük bir şenlik çıngırağı gibi *tıngır-mıngır* öterdi.
 
-Dovan başını salladı, eli ister istemez belindeki kurşun plakalardan birine gitti. “Kırk yıl önce… yoksa yüz kırk yıl önce miydi?” diye mırıldandı kendi kendine, gözleri elli rayın tozlu ufkunda bir noktaya dalıp gitti. “Bir katar raydan çıktığında altı genç adam taşın altına sıkışmıştı. İkisinin gövdesi tek parçaydı ama bacakları kopmuştu. Memurlar bizi zorla içeri sokup kürek verdi… Neden biliyor musun? Çünkü *taşta tek parça kalan ölü* meydanda kalırsa yüz yıl sonra bile katarın önünü keser. Parçalananlar ise seksen yıl sonra dağılır diye onları ray altındaki kireç çukuruna taşıdılar…”
+Hyrulle yağdanlığı bezle silip sırıttı. “Pim sapasağlam, Usta Dovan. Ama dün geceki zarda dördü iki kez ben atmadım; senin dördüncü madalyonuna bak, kesin *‘Bir daha Sarn’la iddiaya girme’* yazıyordur.”
 
-Yutkundu. Maşrapasını sıktı. “O altı adamın isimleri altıncı plakamda kazılı olmalı. Bazen okuyunca hatırlıyorum, bazen başkasının hikâyesi gibi geliyor.”
+Dovan kahkahayı patlatıp belindeki küçük yuvarlak kalaylardan birini gerçekten çevirip gözüne yaklaştırdı, sonra göz kırptı. “Yok, burada *‘Sarn’a borç çay yazma, şekeri çok atıyor’* yazıyor!”
 
-Hyrulle sessizce çayından bir yudum aldı. Güneş Kulesi’nin tabanında her sabah gördüğü bürokrasiyle Dovan’ın belindeki kurşun plakalar aynı gerçeğin iki yüzüydü: **Ölmemek, özgürlük değildi; yalnızca daha uzun bir nöbetti.**
+İkisi birden gülerek on dördüncü rayın yanındaki taş bankın üzerine oturdular. Dovan hemen hasır sepetinden sıcak bir *Brinewatch* çavdar somunu ve iki toprak bardak taze nane çayı çıkardı. Hyrulle’ün elinde bu sıcak bardağı tutarken gözü ister istemez güneşin altında parlayan meydan yollarına takıldı.
 
-Tam o sırada, yirmi basamak aşağıdaki **Yeraltı Vergisiz Çarşısı**’nın keskin dikdörtgen yarığından ağır bir bez çuval sırtlamış genç bir hamal tırmandı. Yirmi yaşında görünüyordu ama gözlerindeki o taze, hâlâ çevresindeki her taşa şaşırarak bakan parlaklık, onun bu topraklarda yalnızca birkaç aydır nefes aldığını haykırıyordu. Adı **Miren**’di — güneybatıdaki bir çalı sırtında hiçbir anneden doğmadan, evrenin o `%3`’lük eksik tamamlama akışıyla uyanmış bir **Yeni-Uyanan**.
+At sırtında yanlarından geçen genç bir çiftçi şapkasını kaldırıp selam verdi: “Kolay gelsin Usta Dovan! Kolay gelsin Sarn!”
 
-Miren çuvalı beton platforma bırakıp nefes nefese oturdu. Çuvaldan keskin bir **Pyroclast kalsinasyon tuzu** ve ıslak **Pelagia mercan-tuz serumu** kokusu yayılıyordu. Yukarıdaki Güneş Kulesi `%90` vergi kestiği için, sıradan tüccarlar bütün alım-satımını gar meydanının altına kazılmış bu basamaklı karanlık galeriye indirmişti. Sekiz yüz odalı *Büyük Rehin Hanı*’nda borcunu ödeyemeyip rüzgâr kanatlarını rehin bırakan yolcular bile geceleri bu yeraltı geçitlerinde su ve tuz taşıyarak ekmek kazanıyordu.
+“Yolun açık olsun!” diye seslendi Hyrulle.
 
-“Duyduğunuz mu?” dedi Miren, çenesiyle kuzey ufkunu, yani Güneş Kulesi’nin solundan bile görünmeyen çok uzak sis hattını işaret ederek. “Dün gece yeraltı çayevinde *Bozkır* yönünden gelen bir kervancı konuştu. Dedi ki, kuzeyde… Buzul Duvarı’nın çok gerisinde…”
+Tam o sırada, yirmi adım ötedeki kervan suluğundan su taşıyan **Miren** koşarak yanlarına geldi. Miren, bu topraklarda yalnızca yedi aydır nefes alan genç ve enerjik bir **Yeni-Uyanan**’dı; kimsenin bilmediği uzak bir tepede, `%3`’lük o nadir akışla bir sabah uyanmış, ilk iş bir kervancının yanına çırak yazılıp **Ana Dünya**’yı gezmeye koyulmuştu. Elindeki bakır kovaları bırakıp taş bankın köşesine çöktü.
 
-Dovan hemen kaşlarını çattı, teneke maşrapasını yere sertçe vurdu. “Yine o kervan masalları mı evlat? Duvarın arkasında ne olabilir ki? Yüzlerce arşınlık donmuş mavi buzdan ötesi yalnızca Kuzey Kutbu gibi cansız bir kar çölüdür. Hiçbir gemi geçmez, hiçbir insan yaşamaz. Orası ölü bir kutup.”
+“Usta Dovan! Sarn!” dedi Miren, gözleri heyecanla parlayarak. “Az önce **Büyük Kervan Hanı**’nda *Pelagia*’dan gelen bir denizciyle konuştum! Bir şişe elma şarabı karşılığında neler anlattı, inanamazsınız!”
 
-“Ama o kervancı yemin etti,” dedi Miren, gözlerinde çocuksu bir merakla. “Dedi ki, geçen yıl **Buzul Kapısı**’nın çakıl kıyısında donmuş bir savaş gemisinin gövdesi görünmüş; buzun içinde yüz yıllık kül şeritleri varmış ve kıyıda kendi kendine yeşil ışık yakan altıgen bir kurşun kutu bulunmuş—”
+Dovan gülümseyerek somundan bir parça koparıp Miren’e uzattı. “Anlat bakalım evlat, denizcilerin hikâyesi şarap bitene kadar büyür ama dinlemesi hoştur.”
 
-“*Ana Kıta* burasıdır,” diye kesti Dovan kesin bir sesle. “Bizi buraya atan neyse, dünyanın geri kalanını da o buzun altında dondurmuştur. Sen gençsin, Miren. Böyle hikâyelere kulak asıp da kendini *Güneş Kulesi*’nin göz hapsine sokma. Başka dünya yok; yalnızca on beş yüz yıllık taş, elli ray ve yüzde doksan vergi var.”
+“Yok yok, cidden yemin etti!” dedi Miren, ağzındaki ekmeği hızla yutup. “İki şey anlattı. Birincisi: geçen hafta **Umbrawood**’un aysız çam sırtlarında gerçek bir **Nightosfer** canlısı görmüşler!”
 
-Hyrulle başını eğdi ve elindeki bezle demir yağdanlığın ağzını sildi.
+Bunu duyunca yan raydaki iki katar işçisi bile işini bırakıp yaklaştı. Çünkü bütün *Ana Dünya*’da bir insanın ömrü boyunca — ki burada insanlar yaşlanmadığı için yüzyıllardan söz ediliyordu — bir **Nightosfer** canlısını canlı canlı görmesi bile efsane sayılırdı.
 
-Dovan gibi yaşlı işçilerin de, Miren gibi yeni uyanan gençlerin de gerçeği bilmediğini biliyordu — **1. Halka**’nın varlığından bu kıtada tek bir tüccarın, tek bir kralın haberi yoktu. Herkes gibi Hyrulle de kuzeydeki duvarın ardını sessiz bir donmuş çöl sanıyordu. Ama Dovan’ın az önce söylediği o tek ayrıntı — *buzun içinde donmuş kül şeridi ve altıgen kurşun kutu* — kulağına nedense **Vitrifia** gecesinde doğu-kuzeydoğu sütununda gördüğü o mor-mavi faz kırılması kadar yabancı ve soğuk gelmişti.
+“Eee, nasıl bir şeymiş?” diye sordu işçilerden biri merakla.
 
-“Çuvalı on dördün altındaki kemere taşıma, Miren,” dedi Hyrulle, ayağa kalkıp elini Miren’in omzuna kısa bir an dokundurarak. “Yukarıdan kâtip inerse kalsinasyon tuzu için gümrük mührü sorar. Üçüncü merdiven ağzındaki gölge sütuna bırak; nöbet değişiminde aşağı çekerim.”
+“Gökyüzünden düşmüş mürekkep lekesi gibi simsiyahmış,” dedi Miren, sesini fısıltıya indirerek. “Gözleri menekşe gibi parlıyormuş. Kervancı yayını kaldırmaya bile fırsat bulamamış; canlı bir göz kırpmasında *vızz!* diye elli adım ötedeki kayanın tepesinde belirmiş. Denizci diyor ki, dünyada hiçbir mucit, hiçbir demirci **Bağ-Küresi** üretemezmiş; bütün o paha biçilmez küreler aslında işte o **Nightosfer** canlılarının doğal çekirdeğiymiş!”
 
-Miren minnetle gülümsedi. “Sağ ol, Kül-Nöbetçi. Bu şehirde karşılıksız bir laf eden tek kişi sensin.”
+Hyrulle çayından yavaşça bir yudum aldı. Bu gerçeği iyi biliyordu — çünkü *Eron*’la birlikte yedi yıl önce bir tane bulabilmek için kırk gece boyunca sissiz çam tepelerinde kamp kurmuşlardı. Ne *Brasshaven*’ın dev dökümhaneleri ne de *Aurelia*’nın bilginleri tek bir **Nightosfer Bağ-Küresi** üretebiliyordu. Sahipleri onları basit taş **Durgunluk Kuyuları**’ndaki kabarcıklı kaynak suyunda, küçük bir **piston mandalıyla** veya ahşap kapakla asılı tutup gözü gibi saklardı.
 
-O sözler Hyrulle’ün içinde tuhaf, uzun süredir unuttuğu ince bir sızı uyandırdı. Yüz yirmi gündür ilk kez kimse ondan bir sur yıkmasını, bir başı getirmesini ya da bir orduyu dağıtmasını istememişti. Onu yalnızca **Sarn** olarak tanıyorlardı: sessiz, yavaş yürüyen, kırk bakırın hesabını bilen bir hat bekçisi.
+“Ya ikincisi?” diye sordu Dovan, kaşlarını kaldırıp. “Denizci iki şey dediğini söyledi.”
 
-Bir an için, *Karadüşüş*’ün sonsuza dek **Peron 0**’ın altındaki kurşun sandıkta paslanmasına izin verebileceğini bile düşündü.
+Miren hafifçe öne eğildi. “Dedi ki, kuzeyde **Büyük Buzul Duvarı**’nın kıyısında bir balıkçı teknesi donmuş buzun içinde dev bir gemi omurgası görmüş. Ama daha garibi… buzun dibindeki siyah çakıllarda kendi kendine yeşil kıvılcım çakan altıgen bir kurşun kutu bulmuşlar. Bazıları orada eskiden başka bir dünya varmış diyor!”
+
+Bu kez Dovan gülüp elini salladı. “Ah be Miren, hep aynı denizci masalı! Buzul Duvarı’nın ötesinde ne olacak ki? Kuzey Kutbu gibi ucu bucağı olmayan donmuş bir kar çölü işte! Bizim **Ana Dünya**’mız burasıdır; ne varsa bu güneşli ovalarda, göllerde, adalarda var. Bak, para biriktir de kendine güzel bir doru at al; güneydeki *Virelia* ormanlarını ya da *Pelagia*’nın mercan koylarını gör. Buz duvarının arkasında rüzgârdan başka bir şey bulamazsın.”
+
+Miren biraz hayal kırıklığıyla omuz silkti ama hemen yine sırıttı. “Tamam Usta Dovan, önce şu doru atı alayım da… bir gün merakımı yenemezsem yine de kuzeye bir bakarım.”
+
+“Bak bakalım,” dedi Hyrulle, elini Miren’in omzuna sıcakça vurarak. “Ama yanına kalın bir yün pelerin al; oranın rüzgârı buranın pazar dedikodusuna benzemez.”
+
+Üçü birlikte gülerken *Heliopolis*’in pazarından yeni pişmiş tarçınlı çörek kokusu yükseldi. Hyrulle’ün elinin değdiği çarklı vagon kolunun yanında bir **serçe** gelip paslı demire kondu, etrafa bakınıp öttü. Güneş tam tepeye tırmanmış, çizgili tenteler hafif rüzgârda şişmişti.
+
+Hyrulle o an gerçekten, içten içe düşündü: *“Ne güzel bir dünya. Bir daha hiç kimseden kaçmak zorunda kalmasam, bir yüz yıl da burada çay içsem fena mı olur?”*
+
+Güneş batarken **Güneş Kulesi**’nin büyük bronz saati çaldı ve gar işçileri fenerlerini yakıp evlerine dağıldı.
+
+Hyrulle ise gece nöbetini almak için her zamanki gibi garın en ucundaki sessiz **Hat 0**’a yürüdü.
 
 ---
 
-## Sahne III — *Saat `03:17`: Peron 0 ve Kırağılı Katar*
-*(İkinci Halka · Heliopolis Garı — Yüz Yirminci Gece)*
+## Sahne III — *Saat `03:17`: Sessiz Hat ve Kırağılı Vagon*
+*(İkinci Halka · Heliopolis Çoklu Vagon Garı — Yüz Yirminci Gece)*
 
-![Altıgen-Kapı Gümrük Kenti ve 03:17 Hayalet Katarı](../visuals/22_altigen_kapi_hayalet_katar.webp)
+Gündüzleri pazar şenliğiyle, at kişnemeleriyle ve güvercin sesleriyle taşan *Heliopolis*, gece yarısından sonra çöle has berrak, huzurlu bir sessizliğe bürünürdü.
 
-Heliopolis’in diğer kırk dokuz rayı gündüzleri kömür tozuyla, terle ve gümrük çanlarıyla çınlarken, en soldaki **Peron 0** yalnızca sessizlikle yaşardı.
+Gökyüzünde ne bulut vardı ne de ağır sis — yalnızca yıldızlarla dolu geniş bir çöl gecesi ve **Büyük Kervan Hanı**’nın penceresinden çok uzaklara sızan sıcak sarı bir lamba ışığı. Cırcır böcekleri kumtaşı duvarların çatlaklarından ince ince ötüyor, kırk dokuz vagon hattındaki ahşap tekerlekler soğudukça ara sıra hafifçe *çıt…* diye esniyordu.
 
-Onu diğer peronlardan ayıran şey yalnızca dört arşın boyundaki kara demir parmaklıklar ve her gece kilitlendiği söylenen kalın pirinç asma kilit değildi. Peron 0’ın rayları, çölün elli adım ötesinde **bıçakla kesilmiş gibi aniden biterdi**; ne bir köprüye bağlanırdı ne de *Altıgen-Kapı*’ya uzanan kuzey hattına. Buna rağmen garın en kıdemli bekçileri bile saat üçü geçtikten sonra o parmaklıkların üç adım yakınına yaklaşmaz, gece lambasını o yöne çevirmemeye özen gösterirdi.
+En soldaki **Hat 0** ise yıllardır kullanılmayan kısa bir kenar rayıydı. İki tarafı yüksek taş direklerle çevriliydi, ucu elli adım ötede **hiçbir yere bağlanmadan** çölde bitip gidiyordu. Kasabanın gençleri gündüzleri bile orada ot bittiğini görüp yanından geçmezdi; Hyrulle de sırf bu yüzden *Hat 0*’ın gece bekçiliğini kendi üstüne almıştı. Çünkü rayın sonundaki eski tahta tamponun altında, yağlı bezlere sarılı sağlam bir meşe-ve-demir alet sandığı duruyordu — içinde **Karadüşüş** ve üç adet deri **rüzgâr kesesi** sessizce uyuyordu.
 
-Hyrulle’ün özellikle Peron 0 vardiyasını seçmesinin sebebi ise hurafeler değil, saf akıldı.
+Saat üçü on beş geçerken Hyrulle, elinde yarım kalmış sıcak ıhlamur kupası ve yanan yağ feneriyle tamponun yanındaki taş basamağa oturmuş, eski bir haritaya kurşun kalemle küçük bir kıyı çiziyordu. *Pelagia*’daki o balıkçı köyünün yerini hep merak etmişti; belki yaz sonunda Dovan’a veda edip iki at alır, *Eron*’u da bulup güneye inerlerdi.
 
-Kimsenin yaklaşmak istemediği bir yer, **saklanacak en güvenli mahzendi.**
+Derken **Güneş Kulesi**’nin tepesindeki büyük **çarklı pirinç saat** sustu.
 
-Ayak seslerinin tamamen kesildiği gece yarısından iki saat sonra, Hyrulle fenerini kısmış hâlde parmaklığın hemen dışındaki kör sütunun dibinde oturuyordu. Üzerinde yağ kokan kalın yün kaput, dizlerinin üzerinde ise yarıya kadar sökülmüş bir gar kilidi vardı. Aslında parmaklığın öte yanındaki beton drenaj kapağının altında, ağır kurşun-kalay bir sandık gömülüydü; sandığın içinde **Karadüşüş**, yağlanmış üç yüksek basınçlı **rüzgâr kapsülü** ve siyah-altın bir yedek pelerin sessizce uyuyordu.
+Normalde o kalın dişli çarkların düzenli vuruşu — *tik… tak… tik… tak…* — garın her taşından hafifçe duyulurdu. Saat **03:16:59**’u vurduğunda ise o ses kesildi.
 
-Saat **03:16**’yı gösterdiğinde gar meydanındaki üç katlı dev pirinç sarkacın vuruşu değişti.
+Hem de bir nefeslik değil. **Tam bir bütün saniye** boyunca.
 
-Normalde her saniye, *tak… tak… tak…* diye kalın ve güven veren bir yankıyla taş duvarlarda dolaşan sarkaç, **03:16:59**’da aniden **durdu**.
+Aynı anda cırcır böcekleri sustu. Kervan Hanı’ndan gelen uzak ud sesi bir an kesilir gibi oldu. Sanki birisi, yıldızlı gökyüzünün görünmez bir yerinde ağır bir tahta dişliyi parmağıyla durdurup bir saniye sonra yeniden bırakmıştı.
 
-Hyrulle başını hızla kaldırdı.
+Sonra büyük çark ağır bir *TAK!* sesiyle tekrar döndü.
 
-Sarkaç yalnızca bir salise değil, **tam bir bütün saniye** boyunca havada asılı kaldı. Ne rüzgâr esti ne de yeraltı çarşısından gelen o uzak su damlama sesi duyuldu. Yüz yirminci gecenin bütün havası, sanki birisi evrenin derin bir yerindeki dev bir kolu geri çekip bırakmış gibi bir anda **dondurulmuştu**. Hemen ardından sarkaç ağır bir pirinç çatırtısıyla tekrar sallandı; duvardaki ibre **03:17**’nin üzerine oturdu.
+İbre **03:17**’nin üzerine oturdu.
 
-Ve çöl sıcağının ortasına, **kutup rüzgârı kadar buz gibi** mavi-gri bir sis aktı.
+Ve sıcak çöl gecesinin ortasına, **kış gölünden çıkmış gibi buz gibi** mavi-gri bir sis süzüldü.
 
-Hyrulle ayağa fırladı, sağ eli farkında olmadan boş beline — beş yıldır çekicinin kabzasının durduğu yere — gitti. Nefesi ağzından kalın beyaz bir bulut hâlinde fışkırdı. Ayaklarının altındaki sıcak kumtaşı döşemeler, birkaç saniye içinde ince beyaz bir kırağı tabakasıyla kaplandı. Uzaktaki elli rayın hiçbiri görünmüyordu artık; *Güneş Kulesi* bile kendi tepesindeki solgun fener ışığı dışında yoğun mavi-gri siste eriyip kaybolmuştu.
+Hyrulle’ün keyifli gülümsemesi bir anda silindi. Ihlâmur kupasını taşın üzerine bırakıp yavaşça doğruldu. Ağzından çıkan nefes, yaz ortasında bembeyaz bir duman hâlinde havada asılı kaldı. Hemen ayaklarının dibindeki sıcak kumtaşı döşemeler, birkaç saniye içinde ince, parlak bir **kırağı tabakasıyla** örtüldü. Uzaktaki çarşı tenteleri, kervan arabaları ve kule duvarları birdenbire solgun mavi-gri bir sessizliğin ardında kayboldu.
 
-Sonra raylardan ses gelmedi.
+Hyrulle’ün sağ eli içgüdüsel olarak tahta tamponun altındaki meşe sandığa doğru kaydı.
 
-Bir trenin yaklaşmadığı, bir lokomotifin tıslamadığı o mutlak sessizlikte, **Peron 0’ın kesik raylarının üzerinde** kara demirden bir kütle yavaşça sisin içinden sıyrıldı.
+Sonra **Hat 0’ın kesik, çölde biten raylarında** yavaşça bir şekil — hayır, ağır, köşeli bir **demir gölge** — belirdi.
 
-Ne farı vardı ne bacasında dumanı ne de vagon pencerelerinde tek bir soluk lamba. Öndeki ağır zırhlı lokomotif ve arkasındaki beş mühürlü kurşun vagon, sanki yüzlerce yıllık bir buzul kanyonunun içinden henüz çıkarılmış gibi kalın bir kırağı kabuğuyla örtülüydü. Normal bir demiryolu vagonunun demir gıcırtısı yoktu; yalnızca altındaki manyetik kızaklardan gelen, insanın diş köklerini sızlatan çok alçak ve düzenli bir uğultu vardı — **kırk altı virgül yirmi beş hertz** dolayında, uzaktaki bir kalp atışı gibi boğuk bir titreşim.
+Çark sesi yoktu. At yoktu. Halat çeken pistonların buharı ya da kıvılcımı yoktu.
 
-Katar, tam **Hyrulle’ün durduğu kara demir parmaklığın hizasında** hiçbir fren sesi çıkarmadan durdu.
+Hiçbir lokomotife ve hiçbir koşum atına bağlı olmayan **tek bir kara demir yük vagonu**, kalın bir beyaz kırağı kabuğuyla kaplanmış hâlde, tamamen sessizce ölü rayın üzerinde kayarak **Hat 0**’a girdi. Sadece altındaki tekerlek eksenlerinden, insanın göğsünde garip bir titreme bırakan çok derinden, çok boğuk bir uğultu geliyordu.
 
-Sanki makinistsiz bu dev metal yılan, bütün bu kıtanın elli rayını aşıp özellikle *onun* adını yoklamak için gelmişti.
+Vagon, Hyrulle’ün durduğu taş basamağın tam **üç adım önünde** yavaşça durdu.
 
-Hyrulle, soğuktan uyuşan parmaklarını gevşetip iki yavaş adım attı. Elindeki kısık yağ fenerini parmaklıkların arasından dışarı uzattı. Fenerin sarı ışığı, üçüncü mühürlü kurşun vagonun kırağı kaplı düz çelik duvarına düştü.
+Güneşli, sıradan, neşeli **Heliopolis**’in ortasında, bir anlığına bütün gerçeklik soğumuştu. Hyrulle yavaşça elindeki yağ fenerini kaldırıp o buzlu demir duvara doğru iki adım attı. Fenerin sıcak sarı ışığı, vagonun paslı ama pürüzsüz çelik kapısının ortasına düştüğünde, Hyrulle’ün boğazı kurudu.
 
-Kalbi göğsünde tek bir ağır vuruşla taşlaştı.
-
-Vagonun yüzeyindeki taze kırağının üzerine — sanki yalnızca saniyeler önce ince ve buz gibi bir parmakla kazınmış gibi — **on iki harf** yazılmıştı. İlk bakışta anlamsız bir kargaşa gibi duruyordu:
+Taze kırağının üzerinde — sanki yalnızca göz açıp kapayıncaya kadar soğuk bir parmakla kazınmış gibi — **on iki harf** parlıyordu:
 
 `O F Z Ç Ş Ş K — F Ğ B Ğ Z`
 
-Ama Hyrulle, eski sınır savaşlarında şifreli ulak pusulalarını çözmeden hayatta kalamayanlardandı. *Heliopolis* ve *Altıgen-Kapı* kaçakçılarının kullandığı en eski **+8 Silinti Dili** kaydırmasını saniyeler içinde kafasında geriye saydı; her harfi yirmi dokuz harfli sabit Türk alfabesinde sekiz basamak geri çekti.
+Hyrulle ilk bakışta bunun bir tüccar işareti ya da eski bir vagon numarası olmadığını anladı. Yıllar önce sınır boylarında kaçakçıların ve kâşiflerin birbirine not bırakmak için kullandığı o eski **+8 Silinti Dili** kaydırması hemen aklına düştü. Dudakları sessizce kıpırdadı; yirmi dokuz harfli sabit Türk alfabesinde her harfi sekiz basamak geri saydı:
 
 **`H Y R U L L E — Y A Ş A R`.**
 
-Çözdüğü iki kelime, elindeki fenerin titremesine neden oldu.
+Hemen altında ise ince, keskin bir çizgiyle kazınmış **Vitrifia Dördüncü Krater**’in eski pusula açıları ve tek bir kısa cümle duruyordu:
 
-Hemen vagonun alt köşesinde ise daha küçük, jilet kadar keskin başka bir çizgi vardı: üç yüz arşın kuzeyde bıraktığı **Vitrifia Dördüncü Krater**’in tam kutupsal koordinatları ve altında tek bir kısa not:
+> *“Kül soğudu. Ama çekiç hâlâ burada.”*
 
-`“Kül soğudu. Ama demir hâlâ nefes alıyor.”`
+Hyrulle bir an kımıldayamadı. Parmaklarını uzatıp buzlu harflere dokunmak istedi; fakat parmağı demirden yarım karış uzaktayken, **Güneş Kulesi**’nin büyük çarklı saati tekrar *TIK!* diye **03:18**’e sıçradı.
 
-Hyrulle bir an nefes alamadı.
+Mavi-gri sis, tıpkı geldiği gibi sessizce ve hızla geriye — çölün kuzey karanlığına — çekildi. Kırağılı demir vagon, sanki hiç orada olmamış gibi sisin içinde eriyip kayboldu.
 
-Parmaklıkların arasından elini uzatıp kırağıya dokunmak istedi; oysa parmağının ucu çelik duvara yarım karış kala, vagonun altındaki o alçak uğultu bir ton derinleşti. İstasyon saatindeki pirinç sarkaç tekrar ince bir çatırtıyla sıçradı — **03:18** — ve bütün mavi-gri sis, kara demir vagonları da beraberinde yutarak bir anda geriye, çölün kuzey karanlığına çekildi.
+Üç saniye sonra, ılık yaz rüzgârı tekrar **Heliopolis** garına esti. Cırcır böcekleri yeniden ötmeye başladı; uzak bir handan neşeli bir kahkaha sesi geldi.
 
-On saniye sonra, sıcak çöl rüzgârı tekrar *Heliopolis* garına doldu.
+Hyrulle yavaşça yere, parmaklarının ucuna baktı. Kırağı eriyip gitmişti ama parmağında hâlâ *Vitrifia* gecesinde doğu-kuzeydoğu sütununda gördüğü o morumsu titreşimi hatırlatan **ince, soğuk, mor-siyah bir toz** vardı.
 
-Kırağı buharlaştı. Raylar yine bomboştu; en sondaki kesik ray tamponunun üzerinde dört aylık pasından başka tek bir iz kalmamıştı.
+O gece sabaha kadar uyumadı.
 
-Hyrulle yavaşça elini geri çekti. Parmaklarının ucunda buz değil, **uzay boşluğunu andıran mor-gri, kuru bir metal tozu** vardı. O gece şafak sökene dek gözünü kırpmadı; sırtını kör sütuna dayayıp yüz yirmi gündür ilk kez, *Vitrifia*’daki o üçüncü kayanın arkasında parlayan solgun mor kırılmayı yeniden düşündü.
+İyi huylu bekçi **Sarn** olarak geçirdiği o güzel dört ayın, sandığı kadar gizli olmadığını anlamıştı. Birileri *Vitrifia*’daki barut dumanının bir oyun olduğunu ilk günden beri biliyordu.
 
-Biri, onun yaşadığını ilk geceden beri biliyordu.
-
-Ve o birisi, şimdi **neden yüz yirmi gün boyunca susup beklediğini** ona sabah güneşinde değil, çok yakında gösterecekti.
+Ve o birileri, şimdi **sabah güneşini** bekliyordu.
 
 ---
-## Sahne IV — *Kehribar Fırtınası ve Bozkır-Kıran Bölüğü*
-*(İkinci Halka · Heliopolis Garı — Yüz Yirmi Birinci Sabah)*
+## Sahne IV — *Kervan Meydanında Nal Sesleri: Bozkır-Kıran Bölüğü*
+*(İkinci Halka · Heliopolis Pazar Meydanı — Yüz Yirmi Birinci Sabah)*
 
-Sabahın altıncı saatinde çöl güneşi yükselmedi; yalnızca Göl #30’un kurak batı kıyısından kopup gelen kehribar rengi toz bulutu **Heliopolis**’in gökyüzünü kalın bir bakır kubbe gibi kapattı.
+Sabah rüzgârı çölden hafifçe eser, güneş **Heliopolis**’in çizgili pazar tentelerini altın rengine boyarken, garın demir raylarında henüz hiçbir şey olağandışı görünmüyordu.
 
-Hyrulle uyumamıştı. Gece yarısından beri parmaklarının ucundaki mor-gri metal tozunu mendiliyle temizlememiş, **Peron 0**’ın soğuk beton duvarına yaslanıp elli rayın tozlu ufkunu dinlemişti. Çıraklık yıllarından kalan eski bir alışkanlıkla, avucunu sık sık soğuk ray demirine bastırıp uzaktaki titreşimleri ölçüyordu. Normalde *Altıgen-Kapı*’dan gelen sabah tahıl katarı iki fersah ötedeyken raylarda ağır, düzenli bir tekerlek şarkısı uyandırırdı — *tak-tak… rrrr… tak-tak…*
+Kervan sürücüleri atlarını büyük taş sulukta suluyor, fırıncılar sıcak susamlı ekmekleri tahta tezgâhlara diziyor, **Usta Dovan** ise on dördüncü rayın yanında ıslık çalarak çarklı halat çekicisinin zincirlerini kontrol ediyordu. Genç **Miren** elinde yarısı dolu iki su kovasıyla az önceki şakaların ardından hâlâ gülümsüyordu.
 
-Ama o sabah saat altıyı çeyrek geçe rayların içinden gelen ses bir lokomotife ait değildi.
+Bir tek **Hyrulle**, sabahın ilk ışığından beri *Hat 0*’ın kenarındaki alçak duvara oturmuş, bir gözünü çay bardağında, diğer gözünü ise kuzeyden şehre giren geniş toprak kervan yolunda tutuyordu.
 
-Tekerleklerin yuvarlanışı yoktu. Buhar düdüğü yoktu. Yalnızca toprağın ve çeliğin üzerinden aynı anda, ölümcül bir disiplinle yürüyen **yüz çift ağır demir çizmenin** boğuk, ritmik darbesi vardı.
+Saat sekizi çeyrek geçe, atların su içtiği taş oluğun yüzeyinde **ince halkalar** titredi.
 
-Hyrulle yavaşça doğruldu. Gözlerini daralttı.
+Hyrulle başını yavaşça kaldırdı. Bu bir tahıl arabası ya da tüccar kervanı değildi. Toprak yolun üzerinden, toz bulutunu göğe kaldırarak gelen **elli ağır zırhlı atlı ile iki barut yüklü savaş arabası** vardı.
 
-“Usta Dovan,” dedi, sesi fırtınanın ıslığı arasında alçak ama keskin çıktı.
+“Usta Dovan!” diye seslendi Hyrulle, elindeki bardağı yere bırakıp doğrulurken. “Şu köprü başındaki zili çal! Pazar esnafını içeri alın!”
 
-Yaşlı kâtip üçüncü raydaki kontrol kulübesinden başını uzattı. Elinde yine küçük demir kalemi ve belinde birbirine çarpan on iki kurşun plakası vardı. “Ne oldu Sarn? Sabah katarı erken mi geldi?”
+Dovan şaşkınlıkla gözlerini kısıp kuzey yoluna baktı; güneşin parladığı toz bulutunun içinden önce kızıl-kara sancaklar, ardından demir zırhlı atların geniş göğüsleri fırladı. Sancakların ortasındaki yarım kırılmış tekerlek işaretini görünce yaşlı adamın yüzündeki gülümseme bir anda dondu:
 
-“Katar değil,” dedi Hyrulle. “Çan çalın. Yeraltı çarşısına giden merdivenleri hemen kapatın.”
+**Bozkır-Kıran Bölüğü.**
 
-Dovan şaşkınlıkla elli rayın kaybolduğu kehribar duvara baktı. Birkaç saniye hiçbir şey görünmedi; yalnızca rüzgârın ıslığı ve kulenin yüksek pencerelerinden sızan solgun sarı lambalar vardı. Ardından, birinci ila on ikinci rayların tam ortasındaki toz perdesi ağır ağır yarıldı.
+Dovan hemen ahşap kontrol kulübesine koşup **temel elektrik uyarı zilinin** bakır şalterini aşağı indirdi. *ZING-ZING-ZING!* diye tiz pirinç sesleri bütün meydanda çınladı. Ama **Heliopolis**’in küçük yerel muhafız birliği yalnızca yirmi mızrakçıdan ibaretti; şehrin doğu kapısında şaşkına dönen muhafızlar daha atlarına binemeden, elli kişilik paralı asker bölüğü rüzgâr gibi pazarın açık kemerlerinden içeri daldı.
 
-Önce kızıl-kara sancaklar çıktı sisin içinden.
+Ahşap tezgâhlar devrildi, kavunlar ve baharat çuvalları kumtaşı döşemelere saçıldı. Atlar şaha kalkıp kişnedi. Pazar halkı korkuyla birbirine seslenerek **Büyük Kervan Hanı**’nın avlusuna ve vagonların arasındaki dar ara sokaklara doğru dağıldı. **Güneş Kulesi**’nin birkaç okçusu yukarıdaki teraslardan yay gerdi ama aşağıda sivil halkla paralı askerler birbirine girdiği için ok atamadılar; meydanın ortası bir anda atlı eşkıyaların eline geçti.
 
-Üzerlerinde **Verdict Mesa**’nın kuzey dış kanyonlarında korkulan o yarım kırılmış demir tekerlek arması vardı: **Bozkır-Kıran Bölüğü**. Başlarında, siyah kaplama çeliğinin kenarları kırmızı oksit boyayla çerçevelenmiş, miğferinin önü geniş bir kartal gagası gibi öne eğilmiş iri yarı bir adam yürüyordu — **Yüzbaşı Borak**. Arkasındaki elli asker, sıradan eşkıyalar gibi düzensiz değildi. İki paralel sıra hâlinde kalkanlarını birbirine yaslayarak ilerliyor, omuzlarında kısa namlulu **kızıl-aether arbaletleri** ve bellerinde ağır zincir ağları taşıyorlardı.
+Bölüğün önünde, iri siyah bir savaş atının üzerinde **Yüzbaşı Borak** duruyordu. Miğferi demir bir kartal gagası gibi öne uzanıyor, kalın kırmızı pelerini omuzlarından eyerine dökülüyordu. İki yanında duran yardımcıları ise omuzlarında gergin çelik **arbaletler** ve eyer heybesinde siyah fitilli **güçlü patlayıcı barut fıçıları** taşıyordu.
 
-İki saniye içinde *Heliopolis*’in yüz arşınlık **Güneş Kulesi** uyandı — ama şehri savunmak için değil, kendini kilitlemek için.
+Borak, atının dizginlerini çekip şaha kaldırdı ve gümbürdeyen sesiyle pazar meydanını inletti:
 
-Dev bir pirinç çan yukarıdan üç kez tok bir sesle vurdu. Hemen ardından kulenin altındaki altı devasa bronz kepenk, taş oluklardan gürültüyle aşağı kayıp giriş kapılarını mühürledi. **Baş-Tahakkukçu Malen**’in bürokrat muhafızları, elli kişilik zırhlı bir bölükle meydanda çarpışıp maaşlı kellelerini tehlikeye atmak yerine, yüzde doksanlık vergi kasalarını korumayı seçmişti. Kulenin dış merdivenlerinde bekleyen yirmi kadar gar memuru içeri atılıp kapıları içeriden sürgüledi.
+“Korkmayın iyi insanlar! Biz kan dökmeye gelmedik! Yalnızca şu elli hatlı garın gümrük sandıklarıyla **Brasshaven**’dan yeni inen bakır külçe vagonunu, bir de en iyi on beş kervan atınızı istiyoruz. Kıpırdamadan kenara çekilin, kimsenin burnu kanamasın!”
 
-Ve **Dovan**, genç hamal **Miren** ve aşağıdaki **Yeraltı Vergisiz Çarşısı**’nda yaşayan iki yüz borçlu, açık gökyüzünün altında çaresizce dışarıda kaldı.
+Ama arkada, su kovalarını düşürmemek için koşturan genç **Miren** ile dizleri ağırlaşan **Usta Dovan**, tezgâhların arasında kalan at arabası tekerleğine takılıp meydanın tam ortasında açıkta kaldılar.
 
-Çarşı yarığından çığlıklar ve telaşlı ayak sesleri yükseldi. İnsanlar merdivenlere koştu ama yukarıdaki bronz kepenklerin duvar gibi kapandığını görünce panik içinde birbirlerine çarptı. Miren, elindeki kaba taş takozla çarşı ağzının önünde dikilip nefes nefese yukarıya, elli rayın ortasındaki boşluğa baktı.
+İki paralı asker atlarını hemen onların önüne sürüp mızraklarını indirdi. Biri gülerek eğildi: “Bakın burada kimin kemerinde bir sürü parlak madalyon şıngırdıyor!”
 
-Orada, diğer bütün gar nöbetçileri kaçıp gitmişken, **Peron 0**’ın kara demir parmaklıklarının önünde tek bir gri tunikli adam hâlâ ayaktaydı.
+Ve tam o anda, bütün meydanın kenarında tek bir kişi yerinden kıpırdamamıştı.
 
-“Sarn!” diye bağırdı Miren, sesi toz fırtınasında yırtılıyordu. “Geri çekil! Aşağı in! Kapağı arkamızdan kilitleriz!”
+**Hat 0**’ın taş direğine yaslanmış, başında hafif yamulmuş keçe şapka, elinde ise ucu yontulmuş sıradan bir ahşap makas sırığı tutan **Sarn**.
 
-Hyrulle başını bile çevirmedi. Sol elini belindeki paslı gar anahtarına, sağ elini de ucu körelmiş o ucuz bekçi mızrağına gevşekçe yaslamıştı. Aklından tek bir soğuk hesap geçiyordu:
+“Hey!” dedi Hyrulle, sesi ne bağıran ne titreyen, tuhaf bir şekilde sakin ve biraz da alaycı bir tonda çıktı. “O kemerdekiler altın değil, kalay. Üzerlerinde de en fazla fıkra ve çay borcu yazıyor. Bir de… şu devirdiğiniz baharat çuvalları benim öğle yemeğimden daha güzel kokuyordu; bari çuvalları toplayıp gidin.”
 
-*“Yüz yirmi gün,”* diye düşündü. *“Buraya kadar kimse beni görmedi. Eğer şimdi Peron 0’ın altındaki sandığı açarsam, çekici kaldırırsam… bütün bu dört aylık sessizlik tek bir sabahın tozunda dağılacak. Ama öte yandan… dün geceki kırağılı katar zaten beni bulmuştu.”*
+Meydandaki sessizlik bir anda kırıldı. Birkaç paralı asker kahkahayla başını çevirdi. **Usta Dovan** ise gözlerini faltaşı gibi açıp eliyle Hyrulle’e susması için işaret etti: “Sarn! Delirdin mi evlat, geri çekil!”
 
-Yüzbaşı Borak, on ikinci rayın ortasında elini kaldırıp elli adamını durdurdu. On çift çizme aynı anda kumtaşına vurup sustu. Toz fırtınası adamların pelerinlerini yana savuruyor, miğfer yarıklarından yalnızca soğuk ve açgözlü gözler parlıyordu.
+Yüzbaşı Borak siyah atını yavaşça döndürüp **Hat 0**’a doğru üç adım sürdü. Şu yamuk şapkalı, keten gömlekli gar bekçisine yukarıdan aşağıya baktı ve kılıcının kabzasını pat pat vurarak güldü.
 
-Borak öne üç adım attı. Önündeki ucuz gar kasklı adama yukarıdan aşağıya baktı ve miğferinin ardından kısa, kuru bir kahkaha savurdu.
+“Bu sıcakta şarabı fazla mı kaçırdın, ray yağcısı?” dedi Borak, alayla. “Elli atlıya, iki barut arabasına ve şu kadar arbalete karşı elinde bir tahta sırıkla mı duruyorsun?”
 
-“Bütün şehir yüz arşınlık taşın içine saklandı,” dedi Borak, sesi beton sütunlardan yankılanıp çarşının karanlık deliğine kadar indi. “Malen’in vergi fareleri kapıları kendi yüzlerine sürgüledi. Ve bu koca istasyonu… sen mi bekliyorsun, ihtiyar?”
+“Vagonların olduğu tarafa bakma, Yüzbaşı,” dedi Hyrulle, elindeki tahta sırığı omzuna yaslayıp rahatça gülümseyerek. “İçindeki bakırlar zaten üç gün önce *Mercatoris*’e gitti. Doğu kemerinin altında bir çuval gümüş sikke var, bir de hanın önünde bağlı iki yaşlı yük atı. Dürüst olalım: bugünkü ganimet için ne o çocuğu korkutmaya değer ne de bu güzel sabahı berbat etmeye. Gümüşü alın, toz kaldırıp kuzeye dönün.”
 
-“Bu hat kapalı,” dedi Hyrulle. Sesi yine o alçak, duygusuz bekçi tonundaydı. “Peron 0’dan hiçbir kervan geçmez.”
+Borak’ın kaşları çatıldı. Atı huzursuzca kişneyip toynağını taşa vurdu. Yüzbaşı bir an bu sıradan bekçinin duruşuna baktı — çünkü korkan bir adam omuzlarını böyle gevşek ama dengeli tutmazdı. Yine de bir an sonra omuz silkip yüzündeki alayı öfkeye çevirdi.
 
-Borak’ın arkasındaki askerlerden birkaçı güldü; biri arbaletini kurup yay telini *çıt* diye oturttu.
+“Ben senin gibi bir yağcıdan izin almam,” diye hırladı Borak. “Şu köşedeki genç hamalın kolunu bükün, ihtiyarın da kemerini kesin — görelim bakalım bizim ‘pazar muhafızımız’ o zaman da şaka yapabiliyor mu?”
 
-Borak omuz silkip başıyla **Güneş Kulesi**’nin sağ kanadındaki açık taş kemeri gösterdi. “Ben senin ölü rayını istemiyorum bekçi. Kulenin doğu mahzeninde üç gün önceki tahıl ve bakır gümrüğünden kalan sekiz sandık mühürlü gümüş var. Bir de aşağıdaki delikte yüzlerce tüccarın vergisiz **kalsinasyon tuzu** ve **mercan-tuz serumu** yatıyor. Kenara çekil. Mızrağını yere bırak. Bu fırtınada bir gar işçisinin kanıyla uğraşmak istemem.”
+Atlılardan ikisi hemen kılıçlarını çekip **Miren** ile **Dovan**’a doğru at sürdü.
 
-Hyrulle gözlerini kırpmadı. Üç derin nefes alıp son bir kez **Sarn** olarak konuşmayı denedi:
+Hyrulle’ün yüzündeki o rahat tebessüm anında kayboldu.
 
-“Doğu kemerindeki dış gümrük sandığı kilitli değil,” dedi ağır ağır. “Üç aylık bakır ve iki mühürlü kasa orada. Alın. Yukarıdaki kepenkleri zorlamayın ve aşağıdaki merdivene inmeyin. Oradakiler sadece ekmek ve tuz taşıyan borçlu işçiler.”
+İçinden ağır, küçük bir iç çekiş geçti. *“Ne güzel dört ay oldu ya,”* diye düşündü. *“Biraz daha çay içseydim keşke.”*
 
-Borak başını hafifçe yana eğdi. Bakışları bir anlığına bu sıradan nöbetçinin duruşuna — omuzlarının sarsılmaz simetrisine ve rüzgârın ortasında hiç kırpılmayan gözlerine — takıldı. Sonra bu düşünceyi hemen küçümseyerek silkeledi.
+Tahta makas sırığını yavaşça yere bıraktı. Yamuk keçe şapkasını çıkarıp **Usta Dovan**’ın oturduğu yöne doğru fırlatır gibi bir hareketle yana attı — sonra da geriye, **Hat 0**’ın paslı tahta tamponuna doğru tek bir çevik adım attı.
 
-“Pazarlık mı ediyorsun benimle?” dedi Borak, sesi bir anda ağırlaşıp soğudu. “Ben *Verdict Mesa*’nın dış kanyonlarından buraya sekiz sandık bakır toplamak için gelmedim, bekçi. Aşağıda yüz seksen tane taze sırt, iki yüz tane **Yeni-Uyanan** ve yaşlanmayan işçi var. **Pyroclast**’ın borç ocakları her kafa başına beş gümüş mühür ödüyor. Anladın mı? Gümüş sandığı zaten bizim. Ama o aşağıdaki insanları da zincire vuracağız.”
-
-Hyrulle’ün parmakları ucuz bekçi mızrağının ahşap sapını sıktı; kuru ahşap ince bir sesle çıtırdadı.
-
-“İkinci kez söylüyorum,” dedi Hyrulle, sesi bu kez bir ton daha derinleşmişti. “Dış gümrüğü alın ve geri dönün. Bugün bu raylarda kimsenin bedeni taşa serilmesin.”
-
-Borak gülmeyi tamamen kesti. Kılıcını kınından yavaşça çekti; çelik, kehribar tozunun içinde soğuk bir çizgi gibi parladı.
-
-“Burası taş bir gar,” dedi Borak, buz gibi bir neşeyle. “**Üç-Kademeli Çürüme Yasası**’nı bilirsin herhalde? Tek parça ölürsen bu soğuk betonda yüzlerce yıl kaskatı yatarsın, her geçen tren seni yüzünden tanır. Ama seni **parçalarsak**… seksen yılda kuruyup toza dönersin. Yüzün bile kalmaz.”
-
-Arkasındaki bölüğe döndü ve kılıcını doğrudan **Peron 0**’a ve çarşı merdivenlerine doğru indirdi:
-
-“Öncü mangası! Şu bekçiyi parçalara ayırın. İkinci manga — çarşı yarığından çıkan herkesin dizini kırıp zincirleyin!”
-
-On ağır zırhlı asker, siyah **mor-damarlı obsidyen** kalkanlarını birbirine kenetleyip omuz omuza koşmaya başladı. Arkalarındaki arbaletçiler ise tek diz çöküp kızıl-aether uçlu demir okları aynı anda Hyrulle’ün göğsüne hizaladı.
-
-Hyrulle’ün yüzünde hiçbir korku belirmedi.
-
-Sadece derin, ağır bir yorgunluk.
-
-Elindeki ucuz gar mızrağını beton zemine yavaşça bıraktı. Metal ucun taşın üzerinde çıkardığı ince çınlama, elli askerin ağır çizme gürültüsünün arasından bıçak gibi geçip kayboldu.
-
-*“Dört ay,”* dedi kendi kendine, *Vitrifia*’daki cam göletlerini son kez hatırlayarak. *“Dört ay yetti.”*
-
-Ve **Sarn**, o an geriye tek bir adım atarak öldü.
+“Yüzbaşı,” dedi, sesi bir anda bütün pazar meydanını titretecek kadar keskinleşmişti. “Ben sana ikinci şansı gerçekten verdim.”
 
 ---
 
 ## Sahne V — *Kırk Arşınlık Düşüş: Karadüşüş’ün Hükmü*
-*(İkinci Halka · Heliopolis, 50 Ray Meydanı — Aynı Sabah)*
+*(İkinci Halka · Heliopolis Pazar ve Gar Meydanı — Aynı Sabah)*
 
-Öncü mangası aradaki otuz adımı on saniyede kapattı.
+Miren’e doğru uzanan iki paralı asker, daha dizginlerini toplayamadan **Borak** bağırdı:
 
-Hyrulle onlara doğru koşmadı. **Geriye** — Peron 0’ın kara demir parmaklıklarına — tek bir çevik hamleyle sıçradı. Arkadan vınlayarak gelen ilk üç kızıl-aether oku, tam omzunun üstündeki demir parmaklıklara çarpıp turuncu kıvılcım sağanaklarıyla sekti. Hyrulle’ün sağ dirseği, parmaklığın yüz yıllık pirinç asma kilidine tek bir düz vuruşla indi; ağır paslanmış halka menteşesinden ayrılıp betona yuvarlandı.
+“Durmayın! İkisini de yakalayın! Arbaletçiler — şu bekçinin bacaklarına sıkın, atını alamazsa koşamasın!”
 
-Demir kapı gürültüyle içeri açıldı.
+Üç çelik ok ıslık çalarak **Hat 0**’ın taş direğine çarptı; taşlardan ince kıvılcımlar sıçradı. Hyrulle ise o taş direğin arkasından bir sıçrayışta tahta tamponun dibine indi, elindeki demir makas anahtarıyla **meşe-ve-demir alet sandığının** asma kilidini tek vuruşta parçaladı.
 
-“Kaçıyor!” diye bağırdı öncü çavuşu, kalkanını kaldırıp peşinden atılırken. “Köpük sıkın, köşeye sıkıştırın! Zincir ağlarını hazırlayın!”
-
-Hyrulle, kesik rayların en ucundaki drenaj kapağının metal kolunu iki eliyle kavrayıp yukarı savurdu. Altındaki dar yağ çukurunda, dört aylık sabrın beklediği kurşun-kalay sandık parlıyordu. Sağ eli kapağı kopardığı saniyede, parmakları o tanıdık, soğuk, mat siyah dokuya sarıldı — **dört parmak genişliğinde örülmüş koyu deri kabzaya**, kabzanın ucundaki **dörtgen kara çekirdeğe** ve çekirdeğin içinde uyuyan o belli belirsiz **ağır-çekim uğultusuna**.
+Ağır kapağı yana devirdiğinde, güneş ışığı dört aydır yağlı bezlerin içinde uyuyan o efsanevi silaha vurdu.
 
 **Karadüşüş.**
 
-Ağırlığı tek elle kaldırılamayacak kadar yoğun görünürdü ama Hyrulle’ün eline oturduğu anda bütün kolu yıllardır eksik olan uzvuna kavuşmuş gibi dengelendi. Sol eliyle sandığın yanındaki üç küçük pirinç tüpü — sıkıştırılmış yüksek basınçlı **rüzgâr kapsüllerini** — kapıp bel kuşağına sıkıştırdı.
+Sıradan bir demirci ocağında dökülecek bir şey değildi; yıllar önce adını kimsenin bilmediği bir **nadir mucit**, soğuk koyu bir gök-taşının çekirdeğini mat siyah demirle çerçeveleyip uzun meşe-çelik bir sapa kenetlemişti. Ne düğmesi vardı ne de parlayan karmaşık kabloları — ama havadan düşen bir adamın bütün hızını ve ağırlığını emip, yere indiği saniyede tek bir sarsıcı dalga hâlinde taşın içine boşaltırdı.
 
-Öncü çavuşu ve arkasındaki dokuz kalkanlı asker tam parmaklığın eşiğinden içeri dalarken, **Borak**’ın bölüğü de boş durmadı: İki kanattan açılan askerler, **Graviton Çekici** taşıyan savaşçılara karşı yıllardır çalıştıkları o eski düzeni kurmaya koyuldu — **çift katmanlı obsidyen kalkan kubbesi** ve alçaktan savrulan ağırlıklı **zincir ağları**.
+Hyrulle ağır çekici kavrayıp omzuna aldı; yanında duran üç mantar tıpalı, pirinç halkalı deri **rüzgâr kesesini** de hızlıca kemerine taktı.
 
-“Yukarı bakmayın!” diye haykırdı Borak, arkalardan. “Ağırlık merkezini kesin! Zıplarsa arbaletler havada tarasın!”
+O saniyede **Borak**’ın öncüleri hemen toparlandı. Çünkü bu adamlar ne acemiydi ne de korkak: Meydandaki yaya paralı askerlerin onu hemen kenetlenip **mor-damarlı obsidyen** kaplama geniş kalkanlarıyla dar bir yarım ay oluşturdu. İki atlı ise ağır ağırlıklı **demir ip ağlarını** savurarak *Hat 0*’a dörtnala sürdü; arkada kalan iki adam barut arabasının üzerinden fitilli bir **el bombası kesesini** ateşlemeye hazırlandı.
 
-Birinci zincir ağı ıslık çalarak Hyrulle’ün dizlerine doğru fırlatıldı.
+“Barutu yakmayın, pazar yanar!” diye bağırdı Borak bile — ama kılıcını kaldırıp ekledi: “Ağları atın! Ayağını bağladınız mı çekiç işe yaramaz!”
 
-Hyrulle kaçmadı; çekici yere çarpacakmış gibi savurup son salisede döndürdü ve demir ağın merkez halkasını çekicin düz yüzüyle yakalayıp sağdaki beton sütuna yapıştırdı. Aynı anda sol eliyle belinden **birinci rüzgâr kapsülünü** koparıp doğrudan ayaklarının önündeki kumtaşına vurdu.
+Birinci demir ağ havada açılıp Hyrulle’ün üzerine indi.
 
-*PATT—!*
+Hyrulle kaçmadı. Çekici sağ eliyle yarım daire savurup ağın kurşun ağırlığına tersinden dokundu; dönen ağ kendi hızıyla savrulup yandaki boş ahşap yük vagonunun tekerleğine dolandı! Hemen ardından kemerinden **birinci deri rüzgâr kesesini** koparıp mantarını başparmağıyla fırlattı ve keseyi doğrudan ayaklarının dibindeki kumtaşına çaldı.
 
-Büyük bir alev yoktu, duman yoktu — yalnızca havayı bir cam levhaymış gibi içeri büküp patlatan bembeyaz bir **basınç halkası** koptu.
+*FOOŞŞŞ—!*
 
-Öndeki dört asker kalkanlarıyla birlikte iki yana savruldu. Hyrulle ise o bükülen havanın tepme kuvvetiyle bir kuş gibi değil, bir ok gibi çapraz yukarı fırladı. Hedefi dümdüz gökyüzü değildi; çünkü doğrudan yükselen adam açık bir arbalet hedefiydi. Bunun yerine **Güneş Kulesi**’nin önündeki **sol dev kumtaşı aslan heykelinin** düz ve dik köşeli böğrüne çarpmadan yarım metre önce, belindeki **ikinci rüzgâr kapsülünü** yatay açıyla heykelin taşına patlattı.
+Patlama yoktu, ateş yoktu — sadece bir köy fırtınasının bütün gücünü tek bir nefeslik anda açığa çıkaran bembeyaz, yoğun bir **rüzgâr patlaması**.
 
-İkinci basınç dalgası onu doksan derece yana ve tekrar yukarı fırlattı. Kehribar toz fırtınasının içine daldı; aşağıdaki okçuların savurduğu altı kızıl-aether oku, Hyrulle’ün yalnızca bir saniye önce geçtiği boş havayı delip geçti.
+Yerdeki samanlar, baharat tozları ve önündeki iki atlıyı şaşkınlık içinde yana savuran bu hava dalgası, Hyrulle’ü olduğu yerden **on beş arşın yukarı** fırlattı. Havada arbalet okları altından geçerken, Hyrulle **Güneş Kulesi**’nin önündeki **dev kumtaşı aslan heykelinin** düz köşeli sırtına doğru yöneldi. Ayağı taş yüzeye değmeden bir adım önce **ikinci rüzgâr kesesini** taşın üzerine patlattı.
 
-Ve Hyrulle, yerden tam **kırk arşın yukarıda**, elli rayı boydan boya kesen ağır çelik **yük vinci viyadüğünün** dar platformuna sessizce kondu.
+İkinci bembeyaz hava halkası onu yeniden fırlattı — bu kez dimdik yukarı, pazar tentelerinin ve kalkan duvarının çok tepesine, tam **kırk arşın yükseklikte** güneşin altında uzanan büyük **dişli çarklı ahşap-ve-demir yük vincinin** dar kirişine!
 
-Aşağıda, tozların içinden Borak’ın öfkeli sesi yükseldi:
-“Kalkan kubbesi! Hemen! Üçüncü ve dördüncü saflar baş üstü kalkan açsın!”
+Hyrulle iki ayağıyla kirişin üzerine hafifçe kondu. Aşağıdaki pazar meydanı, renkli çizgili tenteler ve elli şaşkın atlı bir anda karıncalar gibi ayaklarının altına serildi.
 
-Yirmi asker anında tek bir makine gibi kenetlendi. Kalın **mor-damarlı obsidyen** kaplama kare kalkanlarını yalnızca öne değil, omuz hizasından yukarı — dümdüz bir siyah taş tavan gibi — kaldırdılar. Kalan yirmi kişi ise yaylarını ve kılıçlarını viyadüğün dar ayaklarına çevirip çarşı yarığının ağzını tuttu. Hyrulle’ün doğrudan bu siyah tavanın üzerine inmesi, bütün darbe enerjisinin o kalkanlarda bölünüp ayak bileklerinin sıkışması demekti.
+“Yukarıda!” diye bağırdı Miren, heyecanından az önceki korkusunu bile unutarak. “Usta Dovan, baktınız mı?! Kül-Nöbetçi uçuyor!”
 
-Viyadüğün üzerindeki soğuk rüzgâr Hyrulle’ün ucuz gri bekçi tuniğini yırtarcasına geriyordu. Kırk arşın aşağıya, o kusursuz siyah kalkan dizisine ve kalkanların hemen arkasında korkuyla birbirine sokulan **Miren** ile **Dovan**’a baktı.
+Dovan’ın ağzı açık kalmış, elindeki küçük demir kalem kumtaşına düşmüştü.
 
-*“Düşün,”* dedi kendi kendine. *“Obsidyen çatlamaz. Ama onu taşıyan bacaklar taşa basar.”*
+Aşağıda Yüzbaşı Borak’ın gözleri korkuyla büyüdü; ama yine de çabuk düşündü: “Kalkanları baş üstüne kaldırın! **Sıkı duvar!** Arbaletler, şu vinç kirişini tarayın!”
 
-Gözü, hemen sağında duran ağır **kömür vinci karşı-ağırlık halatına** kaydı. Sekiz tonluk bir dökme demir ağırlık bloğu, paslı bir çarkın ucunda, tam siyah kalkan kubbesinin sağ arkasındaki boşluğa asılı duruyordu.
+Yirmi paralı asker hemen atlarından inip ağır siyah obsidyen kalkanlarını başlarının üzerinde düz bir çatı gibi birleştirdi. Eğer Hyrulle doğrudan o kalkan çatısına atlarsa, hızı kırılır ve alttaki kargıların ucuna düşebilirdi.
 
-Hyrulle üç hızlı adım atıp halat makarasının gergin çelik dişlisine *Karadüşüş*’ün sivri yan çengeliyle tek, keskin bir darbe indirdi.
+Hyrulle kırk arşın yukarıdan aşağı bakıp sırıttı. Güneş gözlerine vuruyor, ılık çöl rüzgârı gömleğini dalgalandırıyordu.
 
-Çelik tel korkunç bir çığlıkla koptu.
+*“Güzel duvar,”* diye düşündü. *“Ama biraz ağır bir çatı olmuş.”*
 
-Sekiz tonluk demir blok, rüzgârı yırtarak doğrudan aşağı — **Borak**’ın kalkan kubbesinin hemen arka köşesine — gömüldü. Beton zemin çatladı, kulakları sağır eden bir çan sesi gibi metal patladı; havaya sıçrayan taş ve toz bulutu, siyah kalkan kubbesinin tam **yarısını** dengesini kaybedip ikiye ayırdı.
+Gözü hemen solundaki **çarklı vinç makarasına** ilişti. Makaranın ucundan kalın bir kendir halat aşağı sarkıyor, tam paralı askerlerin kalkan dizisinin arka köşesinde havada duran **beş tonluk kesme taş bloğunu** taşıyordu. Hyrulle üç hızlı adım atıp *Karadüşüş*’ün yan çengeliyle halatı geren tahta mandalı tek darbede kırdı.
 
-“Şimdi!” diye kükredi bir ses — ama ses artık Sarn’ın o kısık, yorgun sesi değildi.
+Makaradaki dişli çarklar korkunç bir *GICIR-TAK-TAK!* sesiyle dönmeye başladı.
 
-Hyrulle, kırk arşın yüksekteki viyadükten, kehribar toz bulutunun tam kalbine doğru **baş aşağı bıraktı kendini.**
+Beş tonluk taş blok, güneş ışığında ağır bir gölge bırakarak aşağı indi ve kalkan duvarının hemen **yarım metre arkasına**, boş bir taş kaldırım şeridine büyük bir gümbürtüyle çarptı. Kaldırım çatladı, toz bulutu yükseldi, arka sıradaki on asker korkuyla sağa sola sıçrayıp kalkan düzenini **ikiye yardı**!
 
-Onun için düşüş bir tehlike değildi; düşüş, **Karadüşüş**’ün yakıtıydı. İlk on arşında rüzgâr kulaklarını yaktı. Yirminci arşında *Bozkır-Kıran* okçularının aceleyle sıktığı üç ok cübbesinin eteğini sıyırdı. Otuzuncu arşında iki elini çekicin kabzasında birleştirdi; çekicin ağır çekirdeği, havanın sürtünmesini emip koyu, boğuk bir uğultuyla titremeye başladı. Çevresindeki toz tanecikleri, sanki görünmez bir girdaba çekilmiş gibi çekicin ucuna doğru büküldü.
+“Şimdi!” dedi Hyrulle, neşeyle değil ama bütün kararlılığıyla.
 
-Yere beş arşın kala, bütün vücudu bir mızrak gibi kilitlendi.
+Ve kırk arşınlık ahşap kirişten, açık mavi çöl gökyüzünün altından, **baş aşağı aşağıya bıraktı kendini.**
 
-Ve **Karadüşüş**, kırk arşınlık düşüşün bütün ağırlığıyla, ikiye yarılmış kalkan duvarının tam ortasındaki **birinci ve ikinci ray traverslerinin üzerine** indi.
+Onun için rüzgâr her zaman en iyi dostuydu. İlk yirmi arşında iki arbalet oku omuz başının yanından *vızz!* diye geçti ama ikisi de ona yetişemedi. Otuzuncu arşında iki elini birden *Karadüşüş*’ün meşe-çelik sapında kilitledi. Çekicin ucundaki o eski **nadir mucit** çekirdeği, düşüşün bütün hızını emerken derinden, ağır bir bronz çan gibi uğuldamaya başladı.
 
-Dünya bir anlığına **sustu**.
+Yere beş arşın kala, bölünmüş kalkan hattının tam ortasındaki geniş boşluğa doğru hizalandı.
 
-Hemen ardından, **Güneş Kulesi**’nin elli metre yükseklikteki kalın alt gözlem camlarını bile çatlatan korkunç bir **gök gürültüsü** patladı. Çarpma noktasındaki beton zemin yarım arşın çöktü; iki ağır çelik ray, kâğıt şeritler gibi kıvrılarak havaya savruldu. Genişleyen şok halkası, çevresindeki yirmi beş zırhlı askeri aynı anda yerden kesip on arşın geriye, diğer rayların üzerine fırlattı. Asit-tuzu şişelerinden ikisi kırılıp mor duman yaydı; kırık kalkan parçaları toz bulutunun içinde yağmur gibi yağdı.
+Ve **Karadüşüş**, kırk arşınlık düşüşün bütün gücüyle **Heliopolis Pazar Meydanı**’nın tam göbeğindeki kumtaşı döşemelere indi.
 
-Hyrulle yere çömelmiş hâlde tek dizinin üzerinde durdu. Sol elindeki ağır çekicin ucundan ince, beyaz bir buhar çizgisi yükseliyordu.
+Tek bir korkunç **GÜMBÜRTÜ** bütün şehri sarstı.
 
-Toz dumanı ağır bir perde gibi açılırken, sol şakağından çarpan bir şarapnel parçası ucuz gar miğferinin çene kayışını kopardı. Teneke kask ağır ağır yana devrilip kırık rayların arasına yuvarlandı.
+Güneş Kulesi’nin yüksek camlarından birkaç tanesi şıngırdayarak çatladı. Meydanın ortasındaki taşlar bir daire hâlinde havaya sıçradı; yayılan görünmez şok dalgası, çevredeki yirmi kadar zırhlı paralı askeri **hiçbirini kılıçtan geçirmeden** kalkanlarıyla birlikte havalandırıp saman balyalarının, meyve arabalarının ve devrilen tentelerin içine savurdu. Atların yarısı kişneyerek geriye şaha kalktı, **Miren** ile **Dovan**’ı tutmaya çalışan iki atlı ise eyerlerinden kayıp tozların içine yuvarlandı.
 
-Ve kehribar güneş ışığı, tozların arasından ilk kez **doğrudan yüzüne** vurdu.
+Toz bulutu sıcak güneş ışığında ağır ağır dağılırken, bir kırık tahta parçası havada dönerek tam Hyrulle’ün alnının yanından geçti; o an sıradan keten başlığını sıyırıp gömleğinin yakasını yırttı.
 
-Sol kaşından yanağına inen o ince, gümüşi eski yara izi. Ne korku ne de öfke taşıyan, yalnızca buz gibi bir keskinlikle bakan koyu gözler. Ve sırtında, yırtılan gri bekçi tuniğinin arasından görünen o ağır siyah deri omuz bağı.
+Hyrulle tek dizinin üzerinde yavaşça doğruldu. Çekicin ucundan ince bir toz ve sıcak taş kokusu yükseliyordu.
 
-Çatlamış rayların arasındaki askerlerden biri sürünerek geri çekildi. Zırhlı eldiveni titriyor, boğazından anlaşılmaz bir hırıltı çıkıyordu.
+Başını kaldırıp doğrudan **Yüzbaşı Borak**’a baktı.
 
-“O…” diye inledi adam. “O yüz… *Aurelia*’daki ferman…”
+Güneş ışığı doğrudan yüzüne vurduğunda, sol kaşından yanağına inen o ince gümüşi yara izi, sakin koyu gözleri ve omuzlarındaki ağır **Karadüşüş** — bütün meydanda bir saniye içinde mutlak bir sessizlik doğdu.
 
-Yüzbaşı Borak, şok dalgasıyla sırtüstü devrildiği taşın üzerinden güçlükle doğruldu. Kılıcı beş adım öteye fırlamıştı; miğferi çatlamış, dudağının kenarından ince bir kan çizgisi akıyordu. Başını kaldırıp tozun ortasında yavaşça ayağa kalkan adama — ve omuz hizasında hafifçe titreşen o mat siyah **Graviton Çekici**’ne — baktığında yüzündeki bütün kibir tek bir saniyede küle döndü.
+Yere düşen paralı askerlerden biri kalkanını bırakıp geri geri süründü. Sesi titriyordu:
 
-“Hayır…” dedi Borak, sesi kısılarak. “Bu… bu imkânsız. **Vitrifia**! Üç gözcü mühürledi! Dördüncü Krater’de camlaştın!”
+“Bu… o yüz… Yüzbaşı, bu o…!”
 
-Hyrulle, kalan üçüncü ve son **rüzgâr kapsülünü** belinden çıkarmadı bile. Yavaşça ilerledi; her adımında kırık beton taşları çizmesinin altında çıtırdıyordu. Çevresinde ayağa kalkmaya çalışan on beş asker bir anda kılıçlarını indirdi, kalkanlarını siper etmek yerine birbirlerine bakıp geri çekilmeye başladı.
+**Yüzbaşı Borak**’ın eli kılıcının kabzasında donakaldı. Siyah atı bir adım geri geriledi. Yüzbaşı bir **Karadüşüş**’e, bir de güneşte açıkça görünen bu yüze baktı; bütün cüreti bir anda çöl tozu gibi uçup gitti.
 
-“Sana iki kez söyledim, Yüzbaşı,” dedi Hyrulle. Sesi fırtınanın uğultusunda bile **Güneş Kulesi**’nin kapalı kepenklerine kadar yankılandı. “Dış gümrüğü al ve git. Kimsenin bedeni taşa serilmesin.”
+“İmkânsız!” diye kekeledi Borak, sesi çatlayarak. “**Vitrifia**! Üç gözcü mühürledi! Dördüncü Krater’de barutla havaya uçtun!”
 
-Öne sıçrayıp Borak’ın diz çöktüğü taşın yanına geldi ve *Karadüşüş*’ün yassı başını adamın yüzünün iki parmak önüne, beton zemine indirdi. Taş yine un ufak oldu.
+Hyrulle, *Karadüşüş*’ü yavaşça omuz hizasına kaldırıp hafifçe gülümsedi — ama bu kez gülümsemesinde pek şaka yoktu.
 
-“Üçüncü kez söylemeyeceğim,” diye fısıldadı Hyrulle. “Çünkü bu kıtada taşta tek parça kalan ölü hiç çürümez; ama ben seni tek parça bile bırakmak zorunda değilim.”
+“Barut çok iyi çıkmış, değil mi?” dedi. “Yalnız Yüzbaşı… ben artık atımı sulayıp çay içen bir adamım. Şimdi şu yaralı adamlarınızı, atlarınızı ve devirdiğiniz kavunları toplayın. Bir daha *Heliopolis* pazarında **Usta Dovan**’ın madalyonlarına el uzatan birini görürsem, bir sonraki düşüşte taş yerine doğrudan eyerinize inerim.”
 
-Bölüğün geri kalanı o son cümleyi beklemedi.
+Meydanda kılıçlar *tıkır-tıkır* yere bırakılmaya başlandı.
 
-Arka saftaki arbaletçiler silahlarını çakıllı raylara bırakıp kehribar fırtınasının içine doğru panikle koşmaya başladı. Onları yaralanmamış kalkanlılar, sonra da ağır aksak sürüklenen arkadaşlarını omuzlayan öncü askerler izledi. Yüzbaşı Borak, birkaç saniye gözünü Hyrulle’ün soğuk bakışlarından ayıramadı; sonra titreyen elleriyle geri geri sürünüp ayağa kalktı ve iki yaralı çavuşunun koluna tutunarak elli rayın güney sisinde kayboldu.
+Borak ne ikinci bir emir verdi ne de gurur yaptı. Barut arabasındaki adamına “Çek arabayı, dönüyoruz!” diye haykırdı; yerde inleyen beş altı paralı askeri arkadaşları apar topar eyerlere bindirdi ve **Bozkır-Kıran Bölüğü**, geldiği toz bulutunun içinden kuzey yoluna doğru iki kat hızlı dörtnala kaçıp gitti.
 
-Beş dakika içinde, *Heliopolis*’in en geniş gar meydanında kırık demir raylardan, çatlamış bir vinç bloğundan ve havada asılı kalan asit kokusundan başka hiçbir şey kalmamıştı.
+Beş saniye kadar koca pazar meydanında yalnızca bir kavunun yuvarlanma sesi duyuldu.
 
-Hyrulle derin bir nefes verdi, çekici yavaşça indirip omzuna yasladı.
+Sonra **Büyük Kervan Hanı**’nın verandasından bir alkış koptu — ardından bütün çarşı halkı, tüccarlar, kervancılar ve pencerelerden bakan çocuklar aynı anda sevinçle bağırmaya, şapkalarını havaya atmaya başladı!
 
-Arkasında, **Yeraltı Vergisiz Çarşısı**’nın merdiven ağzından ağır, çekingen ayak sesleri geldi.
+“Yaşa be Kül-Nöbetçi!” diye bağırdı **Miren**, koşup Hyrulle’ün elini tutmaya çalışarak, gözleri parlayarak. “Ama sen… sen **Sarn** değilsin! Sen gerçekten **Gök-Yıkan Hyrulle**’sün!”
 
-**Kâtip Dovan** en üst basamakta duruyordu. Yanındaki **Miren**’in gözleri dehşetle değil, sarsılmış bir hayranlıkla açıktı. Dovan’ın elleri titriyordu; bir elini belindeki on iki kurşun plakanın üzerine bastırmıştı, sanki gözlerinin önünde duran bu gerçeği unutursa delirecekmiş gibi.
+**Usta Dovan** ağır ağır yanına geldi. Kemerindeki kalay madalyonlar hafifçe tıngırdadı. Bir an Hyrulle’ün elindeki efsanevi çekice baktı, sonra da yüzüne — ardından yavaşça gülümsedi.
 
-“Sarn…” diye fısıldadı yaşlı adam. Sesi kırılmıştı. “Dört ay… her sabah on dördüncü rayda… benimle aynı maşrapadan adaçayı içen…”
+“Dört ay…” dedi yaşlı adam, başını iki yana sallayarak. “Ben de diyorum ki bu çocuk neden şekeri bu kadar çok atıp hiç yorulmuyor. Bir dahaki sefere dördüncü madalyonuma şunu kazıyacağım: *‘Sarn’a inanma, gökten inerse çatıyı kırar.’*”
 
-Hyrulle bir an yüzünü Dovan’dan kaçırdı. İlk kez kendini suçlu gibi hissetti.
+Hyrulle de kendini tutamayıp içten bir kahkaha attı — ama gözü aynı saniyede doğu kapısından dörtnala çıkan iki **atlı kervan ulakına** takıldı.
 
-“Özür dilerim, Usta Dovan,” dedi alçak sesle. “Burada kalırsam artık size yalnızca bela getiririm.”
+Birkaç saat içinde *Mercatoris*’ten *Aurelia*’ya, *Brasshaven*’dan *Verdict Mesa*’ya kadar bütün hanların duvarındaki o eski duyurular sökülecekti.
 
-Tam o anda, yüz arşın yukarıda — **Güneş Kulesi**’nin doksanıncı katındaki dar pencere yarıklarında — üç farklı **pirinç dürbün** camı aynı anda sabah tozunun içinde soğuk bir parıltı verdi. Kulenin tepesindeki bronz telgraf kulesi, seri ve keskin **tıkırtılarla** çalışmaya başladı.
-
-Yüz yirmi günlük sessizlik resmen ölmüştü. Akşam olmadan önce **Aurelia**, **Brasshaven**, **Virelia** ve **Verdict Mesa**’daki bütün yüksek mahkemeler tek bir haberi okuyacaktı:
-
-*“Gök-Yıkan Hyrulle yaşıyor.”*
+Dört aylık güzel tatil bitmişti.
 
 ---
 
-## Sahne VI — *Sönük Bakır Fener ve Dört-Diskli Çukur’un İpoteği*
-*(İkinci Halka · Peron 0 Drenaj Tüneli — Aynı Gece, Alacakaranlık Öncesi)*
+## Sahne VI — *Akşam Ateşi, Çalınan Nightosfer Çekirdeği ve Kuzeybatı Yolu*
+*(İkinci Halka · Heliopolis Batı Kemeri — Aynı Gün, Gün Batımı)*
 
-Güneş batarken **Heliopolis** sokaklarına ağır bir sokağa çıkma sessizliği çöktü.
+Gün batarken gökyüzü bakır ve pembe çizgilerle boyandı; **Heliopolis**’in batı kapısının hemen dışındaki eski taş su kemerinin altında küçük, çıtırdayan bir çalı ateşi yanıyordu.
 
-Gar meydanı hâlâ boştu; *Güneş Kulesi*’nin memurları aşağıya tek bir muhafız bile indirmemişti. Herkes, yüz arşın yukarıda **Baş-Tahakkukçu Malen**’in *Verdict Mesa*’ya mı yoksa *Aurelia*’ya mı önce telgraf çekeceğine karar vermesini bekliyordu. Hyrulle ise o kargaşadan yararlanıp kırık rayları aşmış, **Peron 0**’ın arka duvarındaki dar bakım tüneline — fener ışığının bile zor ulaştığı nemli beton dehlize — çekilmişti.
+Hyrulle o akşamı kalabalık handa değil, burada — yıldızların yeni doğmaya başladığı sakin çöl eşiğinde — geçirmeyi seçmişti. Kırk dört çakıl taşını dizip küçük bir ocak yakmış, Usta Dovan’ın zorla heybeye sıkıştırdığı iki sıcak somunla bir parça keçi peynirini kenara koymuştu. *Karadüşüş* yanında, bez bir örtünün üzerinde dinleniyordu.
 
-Sol omzundaki sığ sıyrığı soğuk suyla yıkayıp bez şeritle sardı. *Karadüşüş*’ü dizlerinin önüne koydu; ağır kara çekirdeğin üzerinde hâlâ sabahki çarpışmanın beyaz beton tozu vardı.
+Alacakaranlığın mor ışığında, batı kervan yolundan ağır ama neşeli bir **katır nal sesi** yaklaştı.
 
-Tam tünelin demir ızgarasına doğru dönüp çıkış yolunu kontrol edecekti ki, ilerideki karanlıktan **son derece tanıdık, sakin ve yumuşak** bir çizme sesi geldi.
-
-Sırtında paslı ama sönük duran bir **bakır fener**, üzerinde toz rengi bol bir yolcu cübbesi ve boynunda ucu kırık bir kervan pusulası taşıyan genç bir figür karanlığın içinden sıyrıldı.
+Üzerinde toz içinde kalmış bol bir gezgin cübbesi, sırtında sönük ama tertemiz parlatılmış bir **bakır fener**, boynunda ise küçük bir pirinç büyüteç taşıyan genç bir yolcu ateşin başına gelip katırdan indi.
 
 **Eron.**
 
-Yıllar önce Hyrulle onu **Pyroclast**’ın borç ocaklarından çıkan bir zincirli köle kervanının arka vagonunda bulmuştu. O gece Eron’un üzerinde ne bir zırh ne de bir silah vardı — yalnızca konuşmayan, tek bir fısıltıyla kilitleri açan, kervan kâtiplerinin şifrelerini saniyeler içinde çözen ve bütün o vahşetin ortasında gözlerinde hâlâ sakin bir ışık taşıyan ince yapılı bir çocuktu. Hyrulle onu o vagonun demirlerini kırarak kurtardığından beri aralarında ne bir efendi-hizmetkâr ilişkisi kurulmuştu ne de bir çıkar ortaklığı. Hyrulle’ün bütün bu acımasız, beş yüz yıllık krallar dünyasında **“Eğer o giderse ben ne için duracağım?”** diyebildiği tek gerçek bağ Eron’du.
+Yıllar önce Hyrulle onu güneydeki kurak bir geçitte, paralı askerlerin elindeki zincirli bir fidye arabasının kilidini kırarak kurtarmıştı. O gün Eron’un üzerinde zırh ya da silah yoktu — ama daha beş dakika geçmeden, esir alan yüzbaşının kendi kasasının şifresini yalnızca parmak izlerinden ve kurşun çiziklerinden çözüp atların yemliğine bırakmıştı. O günden beri Hyrulle ile Eron, bu geniş ve özgür dünyanın bütün yollarını iki kardeş gibi paylaşmışlardı: Hyrulle kapıları açar, Eron şifreleri okurdu.
 
-Ve bütün düşmanları bunu biliyordu.
+“İyi akşamlar, *‘ölü’* adam,” dedi Eron, katırını taş kemerin halkasına bağlayıp gülümseyerek ateşin yanına çöktü. “Yüz yirmi gün. Tahminimden tam on gün daha uzun dayandın.”
 
-Hyrulle hızla ayağa kalktı, sesi endişeyle sertleşti: “Burada ne işin var, Eron? Sana bu şehrin adını bile yazmamıştım. *Güneş Kulesi* birazdan yüzlerce muhafızı raylara indirecek!”
+Hyrulle gözlerini kısarak peynirin yarısını Eron’a uzattı. “İyi de ben sana *Heliopolis*’te olduğumu yazmamıştım ki. Bu kadar çabuk mu yayıldı?”
 
-Eron sönük bakır feneri beton bir çıkıntıya bıraktı. Yüzünde her zamanki o sakin, ölçülü ifade yoktu; dudakları solgundu, parmak uçları ise ince ince titriyordu.
+“Haberin bugün öğleden sonra uçarak çıktığı doğru,” dedi Eron, sıcak ekmekten bir ısırık aldı; sonra gülümsemesi ağır ağır soldu. “Ama beni buraya sabahki pazar kavgası getirmedi, Hyrulle.”
 
-“Yüz yirmi gün,” dedi Eron, sesi ıslak tünel duvarlarında boğukça yankılandı. “Tahminimden tam on gün daha uzun dayandın. Ama yine de kendini tutamayacağını biliyordum.”
+Ateşin çıtırtısı bir an yükseldi. Hyrulle’ün eli duraksadı.
 
-Hyrulle gözlerini kıstı. “Dün gece **Peron 0**’a kırağılı bir katar geldi, Eron. Üzerinde *+8 Silinti Dili*’yle şifrelenmiş bir mesaj ve *Vitrifia*’nın koordinatları vardı. Sabah da tam vaktinde elli kişilik bir bölük buraya indi. Bu tesadüf değil.”
+“Dün gece **Hat 0**’a… kırağılı bir vagon geldi, Eron,” dedi Hyrulle, sesi bu kez tamamen ciddiydi. “Üzerinde *+8 Silinti Dili*’yle şifrelenmiş iki kelime ve *Vitrifia*’nın açıları vardı.”
 
-Eron başını yavaşça salladı. Cübbesinin iç cebinden ağır, kenarları preslenmiş **kurşun bir zarf** çıkardı. Zarfın balmumu mührü kırmızı değildi; kapkara balmumunun üzerine **dört adet eşmerkezli ince çember** bastırılmıştı.
+Eron başını yavaşça aşağı yukarı salladı. Cübbesinin iç cebinden ağır, köşeleri bükülmüş **kurşun bir zarf** çıkardı. Siyah balmumu mührünün üzerinde **dört eşmerkezli ince çember** basılıydı.
 
-“Seni ben bulmadım,” dedi Eron, zarfı Hyrulle’ün eline bırakarak. “**Vitrifia**’daki o patlama gecesi… üçüncü kaya kütlesinin arkasında mor bir kırılma gördüğünü söylemiştin, hatırlıyor musun?”
+“*Vitrifia*’da patlamayı yaptığın akşam… doğu-kuzeydoğu sütununda mor bir titreşim gördüm demiştin, hatırlıyor musun?” diye sordu Eron.
 
-Hyrulle’ün çenesi kasıldı. “Evet.”
+“Evet. Bir **Nightosfer** canlısı sanmıştım.”
 
-“O bir yerçekimi dalgası değildi,” dedi Eron alçak sesle. “O **Dört-Diskli Çukur**’un bir gözcüsüydü. Kimin tarafından yönetildiklerini, adlarını ya da kaç kişi olduklarını hâlâ kimse bilmiyor. Ama *Vitrifia*’da zırhını patlattığın saniyede, sahte ölümü izleyen tek kişiler onlardı. Seni **bilerek** ifşa etmediler. Yüz yirmi gün boyunca *Heliopolis*’te hat bekçisi gibi yaşamana göz yumdular.”
+“Canlı değil,” dedi Eron, alçak ve gergin bir sesle. “O **Dört-Diskli Çukur**’daki gizli meclisten biriydi. *Nightosfer* çekirdeğiyle ışınlanan bir gözcü. Senin barut numaranı ilk saniyede çözdüler. Kimseye söylemediler — çünkü senin *Heliopolis*’te saklanmanı beklerken sessizce **benim izimi** sürüyorlardı.”
 
-“Neden?” diye sordu Hyrulle, sesi buz gibiydi.
+Hyrulle zarfı alıp tek hareketle mührü kırdı.
 
-“Çünkü senden önce **beni** arıyorlardı.”
+İçinden kâğıt çıkmadı. Avucuna yalnızca tırnak büyüklüğünde, derin geceden kesilmiş gibi duran ve kenarları soluk menekşe ışığıyla parlayan **çatlak bir cam kıymığı** düştü.
 
-Hyrulle’ün eli dondu. Kurşun zarfın mührünü tek bir başparmak hareketiyle kırdı. Zarfın içinden katlanmış bir parşömen çıkmadı; avucuna yalnızca tırnak büyüklüğünde, ışığı soğukça kıran **çatlak bir akuamarin cam kıymığı** ile ince bir demir şerit düştü.
+O an, akşamın sıcak rüzgârı bir anda üşüttü.
 
-Cam kıymığını gördüğü anda Hyrulle’ün göğsündeki bütün hava çekildi.
+Bu bir demirci işi değildi, bir simyacı iksiri de değildi. Bu, yıllar önce kırk gece sissiz çam tepelerinde bekleyerek buldukları — ve dünyada hiçbir ustanın **üretimini bilmediği** — Eron’un nadir **Nightosfer Bağ-Küresi**’nin dış kabuğundan kopmuş bir parçaydı.
 
-Bu sıradan bir cam değildi. Bu, yıllar önce ikisinin de ortak sığınağında, yüksek basınçlı akustik sütunun içinde asılı bıraktıkları — Eron’un başı belaya girdiğinde tek bir tetikle onu güvenli mahzene çekecek olan — **Kuantum Bağ-Küresi**’nin dış kabuğuydu.
+“Dün gece,” dedi Eron, parmaklarını ateşin sıcaklığına tutarak ama gözlerini ateşten ayırmadan. “Kasabanın dışındaki taş **Durgunluk Kuyu**mu bulmuşlar. Küreyi su sütunundan söküp **Verdict Mesa**’daki çukurlarına götürmüşler. Kuyunun kapağına da yalnızca bu zarfı bırakmışlar.”
 
-![Verdict Mesa — Nizam Kanyonu ve Dört-Diskli Çukur](../visuals/11_verdict_mesa_kanyon.webp)
+Hyrulle zarfın içindeki ince pirinç levhayı ateşin ışığına eğip üzerine iğneyle kazınmış kısa mesajı okudu:
 
-“Dün gece yarısı,” diye devam etti Eron, bakışlarını o kırık akuamarin kıymıktan kaçırmadan. “*Heliopolis* dışındaki güvenli mahzenin kilidini açmamışlar bile. Doğrudan akustik sütunu söküp **Bağ-Küremi** kendi çukurlarına taşımışlar. Geriye sadece bu zarfı ve şu kısa koşulu bıraktılar.”
+> *“Üçüncü şafak sökmeden Verdict Mesa’daki Dört-Diskli Çukur’a tek başına in. Yoksa Eron’un Nightosfer çekirdeği, tabanı olmayan Hiçlik oluğunda kırılır. — Vitrifia’daki barut gösterisi fena değildi.”*
 
-Hyrulle, zarfın iç duvarına ince bir çelik iğneyle kazınmış tek satırı fenerin zayıf ışığına doğru çevirdi:
+Hyrulle avucundaki menekşe kıymığı sıktı. Bir **Nightosfer Bağ-Küresi** yalnızca ışınlanma aracı değildi; bir insan **Tek-Nefes Yasası**’nın hüküm sürdüğü bu dünyada bir kez o çekirdeği kötü ellere kaptırdı mı, ne kadar uzak kıtalara at sürerse sürsün tek bir piston mandalıyla karanlık bir uçurumun ortasına çekilebilirdi.
 
-> *“Üçüncü şafak sökmeden Verdict Mesa’nın Dört-Diskli Çukur’una tek başına in. Yoksa Eron’un küresi, hiçbir tabanı olmayan Hiçlik oluğunda kırılır. — Ve unutmadan: Vitrifia’nın dördüncü krateri güzel bir tiyatroydu.”*
+“Bunun düpedüz bir tuzak olduğunu biliyoruz,” dedi Eron, sesinde ağır bir pişmanlık vardı. “Üstelik **Verdict Mesa** sadece o çukurdan ibaret değil. Kanyonun bir yakasında **Nizam Şehri**’nin beyaz duvarlı ordusu bekliyor; diğer yakasında ise *Kızıl-Kanyon*’un en dürüst ama en ölümcül kılıç ustası **Vaelor**. İki taraf da bugün senin yaşadığını duyduğunda gözlerini kızıl platoya çevirecek. Benim yüzümden tekrar kılıçların ortasına düşme, Hyrulle.”
 
-Tünelin içinde dakikalarca yalnızca dışarıdan gelen rüzgâr uğultusu ve yukarıdaki **Güneş Kulesi**’nin uzak telgraf tıkırtıları duyuldu.
+Hyrulle bir an sessizce ateşe baktı.
 
-Hyrulle avucundaki akuamarin kıymığı sıktı; keskin kenar derisini hafifçe çizdi ama o acıyı duymadı bile. Tek bir **Kuantum Bağ-Küresi**’nin düşman eline geçmesi, Buzul Ötesi’nde bir insanın kılıcını değil, doğrudan **Tek-Nefes Yasası**’ndan kaçabileceği son ipini kaybetmesi demekti. Üstelik Eron’u bir kere çukurun oluğuna bağladıklarında, ne kadar uzağa kaçarsa kaçsın tek bir kol hareketiyle onu boşluğa çekip öldürebilirlerdi.
+*Heliopolis*’teki güzel güneşli sabahı, Usta Dovan’ın madalyonlarını, Miren’in doru at hayalini ve *Pelagia*’nın mavi koylarını düşündü. Gerçekten orada kalmak, bir yüz yıl daha çay içmek güzel olurdu.
 
-“Bunun bir tuzak olduğunu ikimiz de biliyoruz,” dedi Eron, sesi titremeyi bırakmıştı ama gözlerinde ağır bir pişmanlık vardı. “**Verdict Mesa** yalnızca o dört diskli çukurdan ibaret değil. Kanyonun bir yakasında **Nizam Şehri**’nin beyaz duvarlı ordusu bekliyor; diğer yakasında ise *Kızıl-Kanyon*’un en tehlikeli düellocusu **Vaelor**. İki taraf da bugün senin yaşadığını öğrendiğinde gözlerini o platoya çevirecek. Benim yüzümden tekrar o bataklığa inme, Hyrulle. Bırak küreyi kırsınlar; gerekirse ben burada saklanırım—”
+Sonra başını kaldırıp ateşin karşısındaki dostuna sıcak ama sarsılmaz bir gülümsemeyle baktı.
 
-“Hayır.”
+“Beni kervanlardan kurtaracak birine ihtiyacım yoktu Eron; ama dürüstçe söylemek gerekirse,” dedi Hyrulle, ayağa kalkıp *Karadüşüş*’ün kalın deri kayışını omzuna geçirerek, “tek başına dünyayı dolaşmak da çok sıkıcı oluyor. Seni o çukurda bırakıp güneye insem, *Pelagia*’nın suyu bile tuzsuz gelirdi.”
 
-Tek kelimeydi ama dehlizin bütün karanlığını kesti.
+Ateşin üzerine birkaç kürek kum atıp koru dikkatlice örttü. Menekşe kıymığı küçük bez mendiline sarıp göğüs cebine — tam kalbinin üzerine — sakladı.
 
-Hyrulle doğruldu. Avucundaki kırık cam parçasını bez mendiline sarıp göğüs cebine — tam kalbinin üzerine — yerleştirdi. Ardından *Karadüşüş*’ü sırt kayışına taktı; ağır demir toka omzuna tok bir sesle oturdu.
+Ardından sönük bakır feneri yerden alıp Eron’un eline uzattı ve kendi doru atının eyer kayışını kontrol etti.
 
-“Dört ay önce *Vitrifia*’da ölmek istemiştim, Eron,” dedi, gözlerini karanlık tünel çıkışından ayırmadan. “Çünkü yalnız yaşamakla ölmek arasında pek fark kalmamıştı. Ama bugün… seni o **Dört-Diskli Çukur**’un ipoteği olarak bırakırsam, dört ay önceki o boş zırhtan hiçbir farkım kalmaz.”
+“İki kuralımız var,” dedi Hyrulle, dizginleri eline alıp eyere sıçrarken. “Birincisi: O dört diskli çukura indiğimde arkamdan tek adım bile atmıyorsun. İkincisi: Eğer köprüde **Vaelor** kılıcıyla karşımıza çıkarsa… *onunla sohbet etmeye kalkmıyorsun.*”
 
-Sönük bakır feneri yerden alıp Eron’un eline tutuşturdu. Çıkış ızgarasının ötesinde, *Heliopolis*’in en uç yük hattında gece seferi hazırlayan ağır bir **Kızıl-Damar aktarma katarının** boğuk düdüğü çaldı. Katar, birkaç saat içinde şehrin kuzeybatı kapısındaki `1:32` **Katlama Kemeri**’ne girip *Verdict Mesa*’nın kızıl kumtaşı platolarına açılacaktı.
+Eron katırının üzerine çıkarken uzun süredir ilk kez hafifçe güldü. “Hiç merak etme. Sohbet senin işin; ben sadece şifreleri okurum.”
 
-“Yalnızca iki kural,” dedi Hyrulle, demir ızgarayı yavaşça yukarı iterken. “Biri: O çukura indiğimde arkamdan asla tek adım bile gelmiyorsun. İkisi: **Vaelor** kılıcıyla karşımıza çıkarsa… onunla konuşmaya çalışmıyorsun.”
+Yıldızlı çöl gecesinde, iki siluet — biri geniş omuzlu doru atın üzerinde **Karadüşüş**’ü taşıyan, diğeri katırın yanında sönük bakır feneriyle giden — *Heliopolis*’in taş kemerinden çıkıp kuzeybatı kervan yoluna doğru hafif tırıs hızlandılar.
 
-Eron, karanlıkta hafifçe gülümsedi — o solgun yüzünde uzun süredir ilk kez sıcak bir iz belirdi. “Hiçbir zaman konuşmak benim işim olmadı zaten. Ben sadece şifreleri okurum.”
+Arkalarında sıcak pazar kokuları ve yeni başlayan bir efsanenin dedikoduları kalmıştı.
 
-Kızıl toz bulutlarının altında, *Güneş Kulesi*’nin tepesindeki gözcü fenerleri elli rayı taramaya başladığı anda, iki karanlık siluet hareket eden yük katarının son açık vagonuna sessizce sıçradı.
+Önlerinde ise **açık gökyüzü**, **yüz arşınlık kızıl kanyon**, **dört eşmerkezli kara taş disk**, gölgelerde bekleyen **gizli bir meclis** ve bütün *Ana Dünya*’da yalnızca saf kılıçla dövüşen o büyük rakip vardı.
 
-*Heliopolis* geride kalıyor, kehribar tozunun içinde kayboluyordu.
+Hyrulle’ün yüz yirmi günlük tatili bitmişti.
 
-Önlerinde ise **yüz arşınlık kızıl kanyon**, **dört eşmerkezli kara taş disk**, gölgede bekleyen bir **Gölge-Meclis** ve bütün bu kıtada tuzaksız, yalnızca saf kılıçla dövüşen tek efsanevi rakip vardı.
-
-Hyrulle’ün yüz yirmi günlük barışı sona ermişti.
-
-**Ama efsane, daha yeni başlıyordu.**
+**Ama asıl yolculuk, işte şimdi başlıyordu.**
 
 ---
 
 > ### Sıradaki Bölüm Önizlemesi
-> **Bölüm II — *Dört-Diskli Çukur ve Bağ-Küresi Şantajı***
-> *Verdict Mesa’nın kızıl altıgen platosunda, yerin yüzlerce arşın altına inen dört asılı kara taş diskin üzerinde Hyrulle ilk kez görünmez bir düşmanla — Gölge-Meclis’le — yüzleşir ve Kızıl-Kanyon Köprüsü’nün ucunda Vaelor’un çekilmiş kılıcını bulur.*
+> **Bölüm II — *Dört-Diskli Çukur ve Kızıl-Kanyon Köprüsü***
+> *Atlı yolculuğun sonunda Verdict Mesa’nın kızıl altıgen platosuna ulaşan Hyrulle ve Eron, yerin altına inen dört asılı kara taş diskin üzerinde gizli meclisle yüzleşir ve Kızıl-Kanyon Köprüsü’nün ucunda Vaelor’un çekilmiş kılıcını bulur.*
