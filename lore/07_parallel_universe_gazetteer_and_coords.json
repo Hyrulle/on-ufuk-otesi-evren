@@ -1445,7 +1445,7 @@
       "r_norm": 0.322,
       "theta_deg": -90.0,
       "biome": "Rectilinear Phase-Aligned Flooded Breach Corridor",
-      "story_tr": "Kuzey Far Lands duvarını cetvelle açılmış bir koridor gibi boydan boya yaran ana keşif gediği ve kıtalararası kızıl-cevher İnci Fırlatma Topu'nun varış boğazıdır. Orta Dünya'nın sınır kulelerinden ateşlenen ağır menzilli inciler milyonlarca arşınlık denizi tek sıçrayışta aşarak bu dar su koridorunun girişindeki taş iskeleye düşer. İki ünlü yolcu bu gedikten yalnızca birkaç yüz adım arayla içeri girdikleri halde, duvarın içindeki kayan-nokta sapması yüzünden Beşinci Halka'nın bambaşka iki ucuna savrulmuştur. Koridor duvarlarına paslı demir mesafe halkaları çakılıdır.",
+      "story_tr": "Kuzey Far Lands'in gökyüzüne yükselen delikli balpeteği duvarını cetvelle açılmış bir koridor gibi boydan boya yaran ana keşif gediği ve duvarın ayna durgunluğundaki suları üzerinde havada asılı duran Kadim Mucit Yörünge-İnci Hızlandırıcı Eseri'nin varış boğazıdır. Sol yakada ufuk ışığına doğru ok gibi uzanan beyaz-alaşım senkronizasyon viyadüğü ile sağdaki dev balpeteği uçurumu arasındaki boşlukta, yalnızca çok nadir mucitlerin inşa edebildiği çok katmanlı açık-kafes beyaz metal güverteler, yatay mat-siyah karbon-çelik hızlandırıcı kirişler ve mor-erguvan ışık saçan dikdörtgen odaklama kapıları süzülür. İki ünlü yolcu bu gedikten yalnızca birkaç yüz adım arayla içeri girdikleri halde, duvarın içindeki kayan-nokta sapması yüzünden Beşinci Halka'nın bambaşka iki ucuna savrulmuştur.",
       "urban_class": "ruin_sanctuary",
       "arch_style": "farlands_cliff",
       "is_coastal": false,
@@ -1992,7 +1992,7 @@
       "r_norm": 0.58228,
       "theta_deg": 91.7,
       "biome": "1D Extruded Southern Selector Causeway",
-      "story_tr": "Uzay-dokusu fazının tek eksende donmasıyla cetvelle çizilmiş gibi dümdüz uzanan güney kara şeridi üzerine kurulmuş, uzay-tekrarı hatası yüzünden yan yana seksen ila yüz kez kendini kopyalamış devasa kızıl-cevher Yörünge Bombardıman Bataryası'dır. Yanındaki yerel zaman-büküm bobinli (zaman-büküm bobinli) kule çarklı saat vuruşlarını katlayarak İkinci ve Üçüncü Halka'daki zorba kalelerini bulutların tepesinden tek atışla camlaştırmıştır. Batarya o kadar tehlikeli bir caydırıcıya dönüşmüştür ki, sonunda Sekizinci Halka'dan gönderilen mavi kafatası hava bombardımanıyla ana kontrol rayları eritilerek susturulmuştur. Bugün yüz paralel demir namlu dumanı tüten sessiz bir anıt dizisi halinde ufka uzanır.",
+      "story_tr": "Uzay-dokusu fazının tek eksende donmasıyla cetvelle çizilmiş renkli paralel şeritler ve 90 derecelik dik bir uçurum yarığı halinde uzanan güney sınırında, yalnızca çağını aşan çok nadir bir mucidin tasarlayabildiği ve uzay-tekrarı hatası yüzünden uçurum boyunca yan yana seksen ila yüz kez kendini kopyalamış bilim-kurgu düzeyinde Kadim Yörünge Eseri'dir. Uçurumun sağ yakasında ufka ok gibi uzanan bembeyaz kuvars-alaşım çift hatlı senkronizasyon viyadüğüne ve kesintisiz üst eşzamanlama kirişine kenetli açık-kafes beyaz-titanyum modüller boşluğun üzerinde havada asılı durur; her modülden yarığın üzerine uzanan mat-siyah karbon-obsidyen nişan kolları, kızıl-zümrüt enerji hücreleri ve mor-erguvan faz bobinleri, İkinci ve Üçüncü Halka'daki zorba kalelerini stratosfer tepesinden tek atışla camlaştırmıştır. Sonunda Sekizinci Halka'dan gönderilen Kafatası Hava Gemisi saldırısıyla ana senkronizasyon raylarının bir bölümü eritilerek susturulmuş; yüz paralel konsol modülü ve siyah nişan kirişi uçurum sularının üzerinde sessiz bir hızlandırıcı dizisi halinde kalmıştır.",
       "urban_class": "fortress_citadel",
       "arch_style": "farlands_cliff",
       "is_coastal": true,
@@ -58546,9 +58546,9 @@
         },
         {
           "poi_id": "r6_orbital_battery",
-          "district_name_tr": "Yörünge Siper Hattı",
-          "building_name_tr": "Kuzey Ateşleme Konsolu",
-          "clue_tr": "Yüz namludan yalnızca kırk yedincisinin bronz ateşleme kolunda gümüşi bir eldiven çiziği ve Vitrifia koordinatı bulunuyor."
+          "district_name_tr": "Beyaz-Alaşım Senkronizasyon Viyadüğü",
+          "building_name_tr": "Kırk Yedinci Açık-Kafes Yörünge Modülü",
+          "clue_tr": "Uçurum boşluğuna uzanan yüz özdeş hızlandırıcı modülden yalnızca kırk yedincisinin kızıl kondansatör şalterinde gümüşi bir eldiven çiziği ve Vitrifia koordinatı bulunuyor."
         }
       ]
     },

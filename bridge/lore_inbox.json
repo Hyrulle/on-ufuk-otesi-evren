@@ -248,6 +248,37 @@
         "map_change_required": false,
         "poi_coords_modified": false
       }
+    },
+    {
+      "id": "lore_0008",
+      "ts": "2026-12-30T12:52:58Z",
+      "status": "pending",
+      "submitted_by": "lore-chat",
+      "type": "world_law",
+      "title": "Nadir Mucit Kadim Yörünge Eserleri Yasası ve 4 Bilim-Kurgu Yörünge Paftası (Pafta 21, 25, 26, 27)",
+      "payload": {
+        "summary_tr": "Evren Anayasası Bölüm 6.3 genişletilerek Yörünge Bataryaları ve Far Lands Asılı Hızlandırıcılarının yalnızca çok nadir mucitlerin yapabildiği bilim-kurgu düzeyinde Kadim Mucit Eserleri (Yadigâr Makineler) olduğu kanonlaştırıldı. Pafta 21 fotogerçekçi bilim-kurgu konsol-kafes yörünge hızlandırıcısıyla yenilendi ve 3 yeni bilim-kurgu yörünge eseri paftası (25, 26, 27) eklendi (toplam 27 pafta). Harita çizimi veya koordinat değişikliği gerekmez.",
+        "map_render_change_required": false,
+        "coordinate_change_required": false,
+        "changed_files": [
+          "lore/UNIVERSE_RULES.md",
+          "lore/08_yan_evren_kronikleri_ve_mikro_hikayeler.md",
+          "lore/07_parallel_universe_gazetteer_and_coords.json",
+          "lore/visuals/manifest.json",
+          "lore/visuals/21_yorunge_bataryasi_kafatasi.webp",
+          "lore/visuals/25_cetvel_yarik_yorunge_dizisi.webp",
+          "lore/visuals/26_farlands_aski_yorunge_eseri.webp",
+          "lore/visuals/27_vitrifia_yorunge_darbesi.webp"
+        ],
+        "changed_poi_stories_only": [
+          "r6_orbital_battery",
+          "r4_pearl_cannon_gate"
+        ],
+        "changed_figure_clues_only": [
+          "char_f16_hyrulle"
+        ],
+        "visual_archive_note_for_map_chat": "manifest.json toplam pafta sayısı 24 -> 27 oldu (battlefield: 6, trade_prison_arg: 4, kingdom: 13, monument: 4). public/visuals/ dizinine 21, 25, 26 ve 27 numaralı .webp dosyaları kopyalanıp kulliyat.html filtre sayaçları güncellenebilir."
+      }
     }
   ]
 }

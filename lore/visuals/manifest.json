@@ -4,14 +4,16 @@
   "aesthetic_profile": "exploration_medieval_artisan_monumental",
   "resolution": "1280x720",
   "format": "webp",
-  "total_plates": 24,
+  "total_plates": 27,
   "map_change_required": false,
   "plates": [
     {
       "plate_id": "plate_01_aurelia",
       "file": "lore/visuals/01_aurelia_tac_ocak.webp",
       "category": "kingdom",
-      "poi_ids": ["r2_aurelia"],
+      "poi_ids": [
+        "r2_aurelia"
+      ],
       "ring": 2,
       "r_norm": 0.169,
       "theta_deg": -92.0,
@@ -22,7 +24,9 @@
       "plate_id": "plate_02_brasshaven",
       "file": "lore/visuals/02_brasshaven_demirzirh.webp",
       "category": "kingdom",
-      "poi_ids": ["r2_brasshaven"],
+      "poi_ids": [
+        "r2_brasshaven"
+      ],
       "ring": 2,
       "r_norm": 0.175,
       "theta_deg": -52.0,
@@ -33,7 +37,9 @@
       "plate_id": "plate_03_mercatoris",
       "file": "lore/visuals/03_mercatoris_ateskes.webp",
       "category": "kingdom",
-      "poi_ids": ["r2_mercatoris"],
+      "poi_ids": [
+        "r2_mercatoris"
+      ],
       "ring": 2,
       "r_norm": 0.144,
       "theta_deg": -29.5,
@@ -44,7 +50,9 @@
       "plate_id": "plate_04_heliopolis",
       "file": "lore/visuals/04_heliopolis_gunes_kulesi.webp",
       "category": "kingdom",
-      "poi_ids": ["r2_heliopolis"],
+      "poi_ids": [
+        "r2_heliopolis"
+      ],
       "ring": 2,
       "r_norm": 0.173,
       "theta_deg": -12.0,
@@ -55,7 +63,9 @@
       "plate_id": "plate_05_brinewatch",
       "file": "lore/visuals/05_brinewatch_kitlik_feneri.webp",
       "category": "kingdom",
-      "poi_ids": ["r2_brinewatch"],
+      "poi_ids": [
+        "r2_brinewatch"
+      ],
       "ring": 2,
       "r_norm": 0.164,
       "theta_deg": 26.0,
@@ -66,7 +76,9 @@
       "plate_id": "plate_06_pyroclast",
       "file": "lore/visuals/06_pyroclast_magma_ocagi.webp",
       "category": "kingdom",
-      "poi_ids": ["r2_pyroclast"],
+      "poi_ids": [
+        "r2_pyroclast"
+      ],
       "ring": 2,
       "r_norm": 0.179,
       "theta_deg": 52.5,
@@ -77,7 +89,9 @@
       "plate_id": "plate_07_virelia",
       "file": "lore/visuals/07_virelia_ikiz_sur.webp",
       "category": "kingdom",
-      "poi_ids": ["r2_virelia"],
+      "poi_ids": [
+        "r2_virelia"
+      ],
       "ring": 2,
       "r_norm": 0.17,
       "theta_deg": 92.0,
@@ -88,7 +102,9 @@
       "plate_id": "plate_08_pelagia",
       "file": "lore/visuals/08_pelagia_batik_kubbe.webp",
       "category": "kingdom",
-      "poi_ids": ["r2_pelagia"],
+      "poi_ids": [
+        "r2_pelagia"
+      ],
       "ring": 2,
       "r_norm": 0.195,
       "theta_deg": 128.0,
@@ -99,7 +115,9 @@
       "plate_id": "plate_09_chantry",
       "file": "lore/visuals/09_chantry_hayalet_kule.webp",
       "category": "kingdom",
-      "poi_ids": ["r2_chantry_isles"],
+      "poi_ids": [
+        "r2_chantry_isles"
+      ],
       "ring": 2,
       "r_norm": 0.149,
       "theta_deg": 147.2,
@@ -110,7 +128,9 @@
       "plate_id": "plate_10_karstheim",
       "file": "lore/visuals/10_karstheim_yeralti_dagi.webp",
       "category": "kingdom",
-      "poi_ids": ["r2_karstheim"],
+      "poi_ids": [
+        "r2_karstheim"
+      ],
       "ring": 2,
       "r_norm": 0.177,
       "theta_deg": 176.0,
@@ -121,7 +141,10 @@
       "plate_id": "plate_11_verdict_mesa",
       "file": "lore/visuals/11_verdict_mesa_kanyon.webp",
       "category": "kingdom",
-      "poi_ids": ["r2_verdict_mesa", "r2_four_disk_pit"],
+      "poi_ids": [
+        "r2_verdict_mesa",
+        "r2_four_disk_pit"
+      ],
       "ring": 2,
       "r_norm": 0.167,
       "theta_deg": -145.0,
@@ -132,7 +155,9 @@
       "plate_id": "plate_12_umbrawood",
       "file": "lore/visuals/12_umbrawood_obsidyen_bogaz.webp",
       "category": "kingdom",
-      "poi_ids": ["r2_umbrawood"],
+      "poi_ids": [
+        "r2_umbrawood"
+      ],
       "ring": 2,
       "r_norm": 0.198,
       "theta_deg": -118.0,
@@ -143,7 +168,9 @@
       "plate_id": "plate_13_ouroboria",
       "file": "lore/visuals/13_ouroboria_altin_akropol.webp",
       "category": "kingdom",
-      "poi_ids": ["r8_imperial_acropolis"],
+      "poi_ids": [
+        "r8_imperial_acropolis"
+      ],
       "ring": 8,
       "r_norm": 0.699,
       "theta_deg": 86.0,
@@ -154,7 +181,9 @@
       "plate_id": "plate_14_jackal_pyramid",
       "file": "lore/visuals/14_cakal_piramidi_bilge.webp",
       "category": "monument",
-      "poi_ids": ["r2_wonder_jackal_pyramid"],
+      "poi_ids": [
+        "r2_wonder_jackal_pyramid"
+      ],
       "ring": 2,
       "r_norm": 0.205,
       "theta_deg": -6.0,
@@ -165,7 +194,9 @@
       "plate_id": "plate_15_five_colossi",
       "file": "lore/visuals/15_bes_heykeller_can.webp",
       "category": "monument",
-      "poi_ids": ["r5_five_colossi_temple"],
+      "poi_ids": [
+        "r5_five_colossi_temple"
+      ],
       "ring": 5,
       "r_norm": 0.478,
       "theta_deg": -88.0,
@@ -176,7 +207,10 @@
       "plate_id": "plate_16_void_colossi",
       "file": "lore/visuals/16_on_sovalye_koprusu.webp",
       "category": "monument",
-      "poi_ids": ["r9_beanstalk_colossi_trail", "r9_silent_monogram_deck"],
+      "poi_ids": [
+        "r9_beanstalk_colossi_trail",
+        "r9_silent_monogram_deck"
+      ],
       "ring": 9,
       "r_norm": 0.785,
       "theta_deg": -135.0,
@@ -187,7 +221,10 @@
       "plate_id": "plate_17_petrified_hands",
       "file": "lore/visuals/17_taslasmis_eller_merdiven.webp",
       "category": "monument",
-      "poi_ids": ["r10_petrified_hands", "r10_abyssal_labyrinth_stairs"],
+      "poi_ids": [
+        "r10_petrified_hands",
+        "r10_abyssal_labyrinth_stairs"
+      ],
       "ring": 10,
       "r_norm": 0.975,
       "theta_deg": 42.0,
@@ -198,7 +235,9 @@
       "plate_id": "plate_18_amphitheater_siege",
       "file": "lore/visuals/18_kuzey_amfitiyatro_kusatmasi.webp",
       "category": "battlefield",
-      "poi_ids": ["r2_northern_amphitheater"],
+      "poi_ids": [
+        "r2_northern_amphitheater"
+      ],
       "ring": 2,
       "r_norm": 0.132,
       "theta_deg": -88.0,
@@ -209,7 +248,9 @@
       "plate_id": "plate_19_titan_drop",
       "file": "lore/visuals/19_iki_yuz_titan_indirmesi.webp",
       "category": "battlefield",
-      "poi_ids": ["r2_two_hundred_titan_drop"],
+      "poi_ids": [
+        "r2_two_hundred_titan_drop"
+      ],
       "ring": 2,
       "r_norm": 0.172,
       "theta_deg": 95.0,
@@ -220,7 +261,9 @@
       "plate_id": "plate_20_pelagia_battle",
       "file": "lore/visuals/20_pelagia_mercan_savasi.webp",
       "category": "battlefield",
-      "poi_ids": ["r2_pelagia"],
+      "poi_ids": [
+        "r2_pelagia"
+      ],
       "ring": 2,
       "r_norm": 0.195,
       "theta_deg": 128.0,
@@ -231,18 +274,22 @@
       "plate_id": "plate_21_orbital_cannons",
       "file": "lore/visuals/21_yorunge_bataryasi_kafatasi.webp",
       "category": "battlefield",
-      "poi_ids": ["r6_orbital_battery", "r8_erasure_citadel"],
+      "poi_ids": [
+        "r6_orbital_battery"
+      ],
       "ring": 6,
-      "r_norm": 0.635,
-      "theta_deg": -30.0,
-      "title_tr": "Yüz-Namlulu Çarklı Havan Bataryası ve Kafatası Hava Gemisi",
-      "caption_tr": "360 derece Dünya-Kenarı Çağlayanı kıyısındaki cetvel düzü taş yarımadada sıralanan nadir mucit işi pirinç çarklı ve ocaklı dev taş havan kuleleri; dumanlı barut güllelerinin hedefinde bez balonlu ve pervaneli taş-demir Kafatası Hava Gemisi."
+      "r_norm": 0.582,
+      "theta_deg": 91.7,
+      "title_tr": "Yüz-Namlulu Tekrarlayan Yörünge Eseri ve Senkronizasyon Viyadüğü",
+      "caption_tr": "Altıncı Halka'nın cetvelle kesilmiş doksan derecelik uçurum yarığında, beyaz kuvars-alaşım çift hatlı senkronizasyon viyadüğüne ve üst eşzamanlama borusuna kenetlenerek boşluğa uzanan seksen özdeş açık-kafes nadir mucit yörünge hızlandırıcısı; kızıl plazma kondansatörleri, mor odaklama halkaları ve mat-siyah karbon-obsidyen nişan kolları."
     },
     {
       "plate_id": "plate_22_hexmarket_train",
       "file": "lore/visuals/22_altigen_kapi_hayalet_katar.webp",
       "category": "trade_prison_arg",
-      "poi_ids": ["r2_hexmarket"],
+      "poi_ids": [
+        "r2_hexmarket"
+      ],
       "ring": 2,
       "r_norm": 0.162,
       "theta_deg": -72.0,
@@ -253,7 +300,9 @@
       "plate_id": "plate_23_three_ring_prison",
       "file": "lore/visuals/23_uc_halkali_zindan.webp",
       "category": "trade_prison_arg",
-      "poi_ids": ["r2_three_ring_prison"],
+      "poi_ids": [
+        "r2_three_ring_prison"
+      ],
       "ring": 2,
       "r_norm": 0.212,
       "theta_deg": -124.0,
@@ -264,12 +313,57 @@
       "plate_id": "plate_24_ice_wall_probe",
       "file": "lore/visuals/24_buzul_duvari_kara_kutu.webp",
       "category": "trade_prison_arg",
-      "poi_ids": ["r1_ice_wall", "r1_gate_east"],
+      "poi_ids": [
+        "r1_ice_wall",
+        "r1_gate_east"
+      ],
       "ring": 1,
       "r_norm": 0.114,
       "theta_deg": 0.0,
       "title_tr": "Büyük Buzul Duvarı, Donmuş Kalyon ve Altıgen Kayıt Sandığı",
       "caption_tr": "Dört yüz arşınlık saydam mavi buzul falezinin içinde siyah World Terror kül şeritleriyle birlikte donmuş kadim ahşap keşif kalyonu; bazalt çakıllı kıyıda kırık küreklerin yanında yeşil kristalli işlemeli kurşun-pirinç altıgen sandık."
+    },
+    {
+      "plate_id": "plate_25_cetvel_yarik_yorunge",
+      "file": "lore/visuals/25_cetvel_yarik_yorunge_dizisi.webp",
+      "category": "battlefield",
+      "poi_ids": [
+        "r6_orbital_battery",
+        "r6_stripe_barcodes_e"
+      ],
+      "ring": 6,
+      "r_norm": 0.582,
+      "theta_deg": 91.7,
+      "title_tr": "Cetvel Kıtalar Şerit Yarığı — Kuşbakışı Yörünge Eseri Dizisi",
+      "caption_tr": "Tek eksende donmuş yeşil, kızıl, toprak ve bazalt paralel arazi şeritlerini dik açıyla bölen ayna durgunluğundaki yarığın sağ kıyısı boyunca uzanan beyaz-alaşım senkronizasyon omurgası ve boşluğa konsol kollarla sarkan çok katmanlı nadir mucit yörünge modülleri."
+    },
+    {
+      "plate_id": "plate_26_farlands_yorunge_eseri",
+      "file": "lore/visuals/26_farlands_aski_yorunge_eseri.webp",
+      "category": "trade_prison_arg",
+      "poi_ids": [
+        "r4_pearl_cannon_gate",
+        "r4_north_wall"
+      ],
+      "ring": 4,
+      "r_norm": 0.322,
+      "theta_deg": -90.0,
+      "title_tr": "Kuzey Far Lands Petek Duvarı ve Asılı Yörünge-İnci Hızlandırıcı Eseri",
+      "caption_tr": "Solda ufuk güneşine ok gibi uzanan beyaz-alaşım senkronizasyon viyadüğü ile sağda yükselen delikli Far Lands balpeteği uçurumu arasında, durgun suyun üzerinde havada asılı duran çok katmanlı açık-kafes nadir mucit eseri; yatay mat-siyah hızlandırıcı kirişler ve mor-erguvan odaklama kapıları."
+    },
+    {
+      "plate_id": "plate_27_vitrifia_yorunge_darbesi",
+      "file": "lore/visuals/27_vitrifia_yorunge_darbesi.webp",
+      "category": "battlefield",
+      "poi_ids": [
+        "r3_vitrified_calderas",
+        "r8_erasure_citadel"
+      ],
+      "ring": 3,
+      "r_norm": 0.282,
+      "theta_deg": -176.5,
+      "title_tr": "Kadim Yörünge Eseri Ateşlemesi — Vitrifia Camlaşma Darbesi ve Kafatası Gemisi",
+      "caption_tr": "Uçurum kenarındaki açık-kafes nadir mucit yörünge hızlandırıcılarının stratosfere fırlattığı kızıl-erguvan yüksek enerji huzmesi; bulut halkalarını delip aşağıdaki ada atolünü erimiş yeşim camına çeviren dikey darbe sütunu ve yüksek sisten uzaklaşan taş-demir Kafatası Hava Gemisi."
     }
   ]
 }
