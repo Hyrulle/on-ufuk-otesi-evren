@@ -340,7 +340,8 @@ Hükümdarların beş yüz yıl boyunca aynı tahtta oturduğu ve tek bir suikas
 
 - **Tek Gerçek Bağ (`char_u16_eron`):** Hyrulle’ün yıllar önce paralı askerlerin elindeki bir fidye arabasından kurtardığı **Sükût-Taşıyan Eron**, onun şakacı ve mesafeli tavrının ardındaki tek gerçek dostudur. Şifre çözücü zekâsı ve sönük bakır feneriyle Eron, büyük güçlerin Hyrulle’ü doğrudan yenemediği zamanlarda üretilmesi imkânsız nadir **Nightosfer Bağ-Küresi** üzerinden hedef aldığı en hassas bağdır.
 - **Yedi Safhalı Ufuk Rotası:** *Bölüm I*’de *Hat 0*’da `03:17` kırağılı hayalet vagonu gören ve pazar meydanındaki **Bozkır-Kıran Bölüğü**’ne karşı *Karadüşüş* ile üç *rüzgâr kesesini* kullanan Hyrulle’ün yolu; *Verdict Mesa*’nın **Dört-Diskli Çukur** ve **Nizam Kanyonu** düellolarından (*Vaelor* ile karşılaşma), *Pelagia* ve *Karstheim*’ın **İstiridye Kasa**’sına, 6. Halka’daki **Yüz-Namlulu Batarya**’nın kayıp şifrelerinden **Ouroboria** kuşatmasına ve 9.–10. Halkalardaki **On Altın Şövalye** ile **Derin Ocak**’a uzanır.
-- **Roman Dizisi:** Tam uzunluktaki edebî metinler depoda `lore/roman/` dizini altında bölüm bölüm arşivlenir (`lore/roman/hyrulle_destani_bolum_01.md`).
+- **Kızıl-Kanyon Rakibi ve Çukur Naibi (`char_f17_vaelor`, `char_u17_taren`):** *Verdict Mesa*’nın batı yakasındaki **Kızıl-Kanyon Köprüsü**’nde saf kılıcı **Kızıl-Kesik** ve iki gümüş zırhlı savaş kurduyla bekleyen **Vaelor**, rehin pazarlığına girmeyen onurlu rakiptir; *Nizam Şehri*’nin gölge kâtiplerinden **Mühürdar Taren** ise yıkık sanılan **Üçüncü Altın Disk**’i gizlice açık tutarak *Kırk Yedinci Modül Anahtarı* peşine düşmüştür.
+- **Roman Dizisi:** Tam uzunluktaki edebî metinler depoda `lore/roman/` dizini altında bölüm bölüm arşivlenir (`lore/roman/hyrulle_destani_bolum_01.md`, `lore/roman/hyrulle_destani_bolum_02.md`).
 
 ---
 

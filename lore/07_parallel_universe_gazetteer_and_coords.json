@@ -58574,6 +58574,52 @@
           "clue_tr": "İskele babasına bırakılan sönük bakır fenerin tabanında yalnızca iki kelimelik kazıma var: \"İkinci kural.\""
         }
       ]
+    },
+    {
+      "id": "char_f17_vaelor",
+      "name_tr": "Vaelor — Kızıl-Kanyon'un Saf Kılıcı",
+      "epithet_tr": "Kızıl-Kesik'in Ustası ve Kanyon Köprüsü'nün Yalnız Muhafızı",
+      "status_type": "famous_vanished",
+      "era_tr": "Altıncı–Yedinci Çağ",
+      "known_region_tr": "Verdict Mesa · Kızıl-Kanyon Köprüsü",
+      "legend_tr": "Verdict Mesa'nın batı uçurumundaki dört burçlu Kızıl-Kanyon Kalesi'nin en dürüst ama en çetin kılıç ustası; aile yadigârı uzun çelik kılıcı Kızıl-Kesik ve gümüş perçinli zırhlı iki savaş kurduyla bilinir. Nizam Şehri kâtiplerinin rehin pazarlığına asla el sürmez; ancak köprüde karşılaştığı Gök-Yıkan Hyrulle ile şafak vakti giriştiği destansı düelloda karşılıklı saygı kazanıp Nizam mızrakçılarını tek başına durdurarak ona güneybatı yolunu açmıştır.",
+      "rumor_clues": [
+        {
+          "poi_id": "r2_verdict_mesa",
+          "district_name_tr": "Kızıl-Kanyon Köprüsü",
+          "building_name_tr": "Orta Kemer Kilit Taşı",
+          "clue_tr": "Çatlamış orta taşın üzerinde ağır bir çekiç darbesinin örümcek ağı izi ve doğuya bakan eşikte beş kırık uyarı okunun çentiği duruyor."
+        },
+        {
+          "poi_id": "ms_r2_hound_kennel_ruin",
+          "district_name_tr": "Güneybatı Yamaç",
+          "building_name_tr": "Zırhlı-Kurt Işınlama Burcu",
+          "clue_tr": "Mazgal taşlarının arkasında gümüş perçinli iki kurdun yattığı sıcak ot yatağı ve küt uçlu bir eğitim okuna sarılmış keten şerit parçası bulundu."
+        }
+      ]
+    },
+    {
+      "id": "char_u17_taren",
+      "name_tr": "Mühürdar Taren — Üçüncü Altın Disk Naibi",
+      "epithet_tr": "Dört-Diskli Çukur'un Gölge Tahsildarı",
+      "status_type": "unheard_enigma",
+      "era_tr": "Altıncı–Yedinci Çağ",
+      "known_region_tr": "Dört-Diskli Katman Çukuru · Verdict Mesa",
+      "legend_tr": "Görünmez Sendika'nın çöküşünden sonra Dört-Diskli Katman Çukuru'nun tamamen kapandığını bildiren resmî rapora kırık terazili mührünü basan, ancak yerin yüzlerce arşın altındaki Üçüncü Altın Disk'i gizlice açık tutan karanlık naib. Yarım altın yarım bazalt maskesiyle dış sislerden gelen Boşluk-Korosu ulaklarıyla pazarlık etmiş, Hyrulle'ün çukur baskınında maskesi çatlayıp tuz-mürekkebi yazılmış gizli sevkiyat belgesi elinden kaçmıştır.",
+      "rumor_clues": [
+        {
+          "poi_id": "r2_four_disk_pit",
+          "district_name_tr": "Üçüncü Altın Halka-Disk",
+          "building_name_tr": "Üçüncü Altın Disk Kürsüsü",
+          "clue_tr": "Çatlamış iki kristal kilit dikmesinin yanında altın kaplaması kırılmış yarım maske parçası ve yanık tuz-mürekkebi tozu seçiliyor."
+        },
+        {
+          "poi_id": "r2_verdict_mesa",
+          "district_name_tr": "Nizam Şehri Doğu Yakası",
+          "building_name_tr": "Nizam Şehri Gece Arşivi",
+          "clue_tr": "Dört eşmerkezli çemberli ve sağ terazi kolu kırık balmumu mühür kalıbının son kaydında Pelagia ile Karstheim güzergâhı işaretli."
+        }
+      ]
     }
   ],
   "v6_lakes": [

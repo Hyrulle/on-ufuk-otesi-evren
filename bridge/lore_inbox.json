@@ -279,6 +279,33 @@
         ],
         "visual_archive_note_for_map_chat": "manifest.json toplam pafta sayısı 24 -> 27 oldu (battlefield: 6, trade_prison_arg: 4, kingdom: 13, monument: 4). public/visuals/ dizinine 21, 25, 26 ve 27 numaralı .webp dosyaları kopyalanıp kulliyat.html filtre sayaçları güncellenebilir."
       }
+    },
+    {
+      "id": "lore_0009",
+      "ts": "2027-01-01T10:56:57Z",
+      "status": "pending",
+      "submitted_by": "lore-chat",
+      "type": "chronicle",
+      "title": "Hyrulle Destanı Bölüm II (Dört-Diskli Çukur ve Kızıl-Kanyon Köprüsü) + Vaelor ve Taren Şahsiyet Kayıtları",
+      "payload": {
+        "summary_tr": "Hyrulle Destanı Bölüm II (Dört-Diskli Çukur ve Kızıl-Kanyon Köprüsü) tam roman uzunluğunda (8.260 kelime, 6 sahne) yazıldı ve 2 yeni özel sahne görseli eklendi (lore/roman/visuals/). 08_yan_evren_kronikleri_ve_mikro_hikayeler.md Bölüm 3.8 ile gazetteer mysterious_figures listesi (char_f17_vaelor ve char_u17_taren -> toplam 34 şahsiyet, 17+17) güncellendi. Hiçbir POI koordinatı veya harita çizimi değişmedi.",
+        "map_render_change_required": false,
+        "coordinate_change_required": false,
+        "changed_files": [
+          "lore/roman/hyrulle_destani_bolum_02.md",
+          "lore/roman/visuals/02_01_dort_diskli_cukur.webp",
+          "lore/roman/visuals/02_02_kizil_kanyon_duellosu.webp",
+          "lore/08_yan_evren_kronikleri_ve_mikro_hikayeler.md",
+          "lore/07_parallel_universe_gazetteer_and_coords.json"
+        ],
+        "new_figures_added": [
+          "char_f17_vaelor",
+          "char_u17_taren"
+        ],
+        "novel_word_count": 8260,
+        "total_figures_count": 34,
+        "total_entries_count": 635
+      }
     }
   ]
 }
